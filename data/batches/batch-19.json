@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-ecmascript-046",
+  "question": "Что такое Pattern Matching?"
+ },
+ {
+  "id": "node-001",
+  "question": "Что такое Node.js?"
+ },
+ {
+  "id": "node-002",
+  "question": "Разница между Node.js и JavaScript?"
+ },
+ {
+  "id": "node-003",
+  "question": "Когда следует использовать Node.js?"
+ },
+ {
+  "id": "node-004",
+  "question": "Плюсы Node.js?"
+ },
+ {
+  "id": "node-005",
+  "question": "Как избежать Callback Hell?"
+ },
+ {
+  "id": "node-006",
+  "question": "Что такое `npm`?"
+ },
+ {
+  "id": "node-007",
+  "question": "Разница между `module.exports` и `exports`?"
+ },
+ {
+  "id": "node-008",
+  "question": "Что такое переменные окружения в Node.js? Как они используются?"
+ },
+ {
+  "id": "node-009",
+  "question": "Что такое REPL (Read-Eval-Print Loop) в Node.js?"
+ },
+ {
+  "id": "node-010",
+  "question": "Разница между ESM (ECMAScript Modules) и CJS (CommonJS) в Node.js?"
+ },
+ {
+  "id": "node-011",
+  "question": "Как принято работать с файлами в Node.js?"
+ },
+ {
+  "id": "node-012",
+  "question": "Что такое цикл событий (Event loop)?"
+ },
+ {
+  "id": "node-013",
+  "question": "Разница между асинхронной и неблокирующей функциями?"
+ },
+ {
+  "id": "node-014",
+  "question": "Преимущества однопоточного веб-сервера по сравнению с многопоточным?"
+ },
+ {
+  "id": "node-015",
+  "question": "Почему использование блокирующих или синхронных операций является плохой практикой в Node.js?"
+ },
+ {
+  "id": "node-016",
+  "question": "Что такое поток (Stream)? Типы потоков в Node.js?"
+ },
+ {
+  "id": "node-017",
+  "question": "Разница между `createReadStream()` и `readFile()`?"
+ },
+ {
+  "id": "node-018",
+  "question": "Что такое `EventEmitter` в Node.js? Особенности `EventEmitter`?"
+ },
+ {
+  "id": "node-019",
+  "question": "Что такое модуль `Cluster`?"
+ },
+ {
+  "id": "node-020",
+  "question": "Почему в модулях переменные верхнего уровня не являются глобальными?"
+ },
+ {
+  "id": "node-021",
+  "question": "Что такое циклические зависимости модулей в Node?"
+ },
+ {
+  "id": "node-022",
+  "question": "Как работает кэширование модулей в Node.js?"
+ },
+ {
+  "id": "node-023",
+  "question": "Типы стримов (Streams) в Node.js?"
+ },
+ {
+  "id": "node-024",
+  "question": "Объясните влияние блокирующих операций на Event Loop?"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "security-021",
+  "question": "Зачем используется запрос с методом `OPTIONS`?"
+ },
+ {
+  "id": "security-022",
+  "question": "Способы безопасной передачи конфиденциальных данных через API?"
+ },
+ {
+  "id": "security-023",
+  "question": "Как работает Same-Site атрибут у cookies?"
+ },
+ {
+  "id": "security-024",
+  "question": "Что такое OAuth 2.0? Как он работает на фронтенде?"
+ },
+ {
+  "id": "security-025",
+  "question": "Что такое OWASP (Open Web Application Security Project) Top 10?"
+ },
+ {
+  "id": "security-026",
+  "question": "Что такое \"распределённая система аутентификации\"?"
+ },
+ {
+  "id": "security-027",
+  "question": "Что такое CSP (Content Security Policy)?"
+ },
+ {
+  "id": "security-028",
+  "question": "Какие типы HTTP-заголовков могут быть полезны для обеспечения безопасности веб-приложений?"
+ },
+ {
+  "id": "security-029",
+  "question": "Что такое SRI (Subresource Integrity)? Как его использовать для улучшения безопасности?"
+ },
+ {
+  "id": "security-030",
+  "question": "Как можно защищаться от DDoS-атак (Distributed Denial of Service)?"
+ },
+ {
+  "id": "security-031",
+  "question": "Что такое обфускация кода? Зачем она может быть использована в JavaScript проектах?"
+ },
+ {
+  "id": "security-032",
+  "question": "Как защитить данные в LocalStorage от стороннего JavaScript?"
+ },
+ {
+  "id": "security-033",
+  "question": "Что такое Trusted Types?"
+ },
+ {
+  "id": "security-034",
+  "question": "Что такое Permissions Policy?"
+ },
+ {
+  "id": "security-035",
+  "question": "Как безопасно хранить токены на фронтенде?"
+ },
+ {
+  "id": "security-036",
+  "question": "Как работает HSTS (HTTP Strict Transport Security)?"
+ },
+ {
+  "id": "security-037",
+  "question": "Что такое OpenID Connect? Разница между OpenID Connect и OAuth 2.0?"
+ },
+ {
+  "id": "security-038",
+  "question": "Что такое CSP (Content Security Policy) nonce и как его использовать?"
+ },
+ {
+  "id": "security-039",
+  "question": "Какие принципы следует учитывать при разработке стратегии безопасности?"
+ },
+ {
+  "id": "soft-skills-001",
+  "question": "Что такое SDLC (Software Development Life Cycle)?"
+ },
+ {
+  "id": "soft-skills-002",
+  "question": "Что такое Agile?"
+ },
+ {
+  "id": "soft-skills-003",
+  "question": "Что такое функциональные и нефункциональные требования?"
+ },
+ {
+  "id": "soft-skills-004",
+  "question": "Что такое код ревью? Почему оно важно?"
+ },
+ {
+  "id": "soft-skills-005",
+  "question": "Что такое CI/CD (Continuous Integration/Continuous Delivery)?"
+ },
+ {
+  "id": "soft-skills-006",
+  "question": "Плюсы CI/CD (Continuous Integration/Continuous Delivery)?"
+ }
+]

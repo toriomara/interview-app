@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-core-043",
+  "question": "Как работают методы `.find()`, `.findIndex()` и `.indexOf()`?"
+ },
+ {
+  "id": "js-core-044",
+  "question": "Разница между методами `.push()`, `.pop()`, `.shift()` и `.unshift()`?"
+ },
+ {
+  "id": "js-core-045",
+  "question": "Как проверить, является ли значение массивом?"
+ },
+ {
+  "id": "js-core-046",
+  "question": "Что такое регулярное выражение (Regular expression)?"
+ },
+ {
+  "id": "js-core-047",
+  "question": "Что такое рекурсия?"
+ },
+ {
+  "id": "js-core-048",
+  "question": "Что значит текст `max call stack size exceeded` в консоли?"
+ },
+ {
+  "id": "js-core-049",
+  "question": "Типы таймеров в JavaScript?"
+ },
+ {
+  "id": "js-core-050",
+  "question": "Типы ошибок в JavaScript?"
+ },
+ {
+  "id": "js-core-051",
+  "question": "Каким образом можно обмениваться кодом между файлами?"
+ },
+ {
+  "id": "js-core-052",
+  "question": "Типы всплывающих окон в JavaScript?"
+ },
+ {
+  "id": "js-core-053",
+  "question": "Как сгенерировать случайное число в JavaScript?"
+ },
+ {
+  "id": "js-core-054",
+  "question": "Что такое функция-конструктор?"
+ },
+ {
+  "id": "js-core-055",
+  "question": "Что такое объектная обёртка (Wrapper objects)?"
+ },
+ {
+  "id": "js-core-056",
+  "question": "Как работает boxing/unboxing в JavaScript?"
+ },
+ {
+  "id": "js-core-057",
+  "question": "Почему `typeof null` возвращает `object`?"
+ },
+ {
+  "id": "js-core-058",
+  "question": "Плюсы и минусы использования `use strict`?"
+ },
+ {
+  "id": "js-core-059",
+  "question": "Типы функций по способности принимать другие функции?"
+ },
+ {
+  "id": "js-core-060",
+  "question": "Почему в JavaScript функции называют объектами первого класса?"
+ },
+ {
+  "id": "js-core-061",
+  "question": "Что такое каррирование (Currying)?"
+ },
+ {
+  "id": "js-core-062",
+  "question": "Что такое мемоизация? Реализуйте базовую логику функции для мемоизации?"
+ },
+ {
+  "id": "js-core-063",
+  "question": "Что такое цепочка вызовов функций (Chaining)? Как реализовать такой подход?"
+ },
+ {
+  "id": "js-core-064",
+  "question": "Что такое и как работает `debounce()` и `throttle()` в JavaScript?"
+ },
+ {
+  "id": "js-core-065",
+  "question": "Как передаются параметры в функцию: по ссылке или по значению?"
+ },
+ {
+  "id": "js-core-066",
+  "question": "Что такое прототипное наследование? Как создать объект без прототипа?"
+ },
+ {
+  "id": "js-core-067",
+  "question": "Почему расширение нативных JavaScript-объектов это плохая практика?"
+ }
+]

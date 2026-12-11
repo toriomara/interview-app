@@ -1,0 +1,6379 @@
+[
+  {
+    "id": "accessibility-001",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Что такое WCAG (Web Content Accessibility Guidelines)?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=457"
+  },
+  {
+    "id": "accessibility-002",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Основные принципы доступности?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=523"
+  },
+  {
+    "id": "accessibility-003",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Разница между usability и accessibility?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=304"
+  },
+  {
+    "id": "accessibility-004",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Что нужно учитывать при разработке доступного сайта?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=397"
+  },
+  {
+    "id": "accessibility-005",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Что такое скринридер?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=30"
+  },
+  {
+    "id": "accessibility-006",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Что такое ARIA-роли в веб приложении?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=131"
+  },
+  {
+    "id": "accessibility-007",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Какие HTML-атрибуты можно использовать для улучшения доступности?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=30"
+  },
+  {
+    "id": "accessibility-008",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Как структура заголовков (от `<h1>` до `<h6>`) влияет на доступность? Как правильно их использовать для улучшения навигации и доступности контента?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=23"
+  },
+  {
+    "id": "accessibility-009",
+    "topic": "accessibility",
+    "level": "junior",
+    "question": "Что такое `tabindex`? Как он влияет на порядок фокуса?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=343"
+  },
+  {
+    "id": "accessibility-010",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Уровни доступности?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=587"
+  },
+  {
+    "id": "accessibility-011",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Какие стандарты доступности следует учитывать при разработке?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=210"
+  },
+  {
+    "id": "accessibility-012",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Как скрыть содержимое тэга от скринридеров?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=672"
+  },
+  {
+    "id": "accessibility-013",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Как удалить семантику у элемента?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=725"
+  },
+  {
+    "id": "accessibility-014",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Разница между `role` и `aria-label` в контексте accessibility?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=431"
+  },
+  {
+    "id": "accessibility-015",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Как создать доступный список в HTML с помощью ARIA-ролей?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=298"
+  },
+  {
+    "id": "accessibility-016",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Какие правила следует соблюдать при работе с цветом для обеспечения лучшей доступности?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=107"
+  },
+  {
+    "id": "accessibility-017",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Какие рекомендации существуют для работы с мультимедиа-контентом для обеспечения лучшей доступности?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=204"
+  },
+  {
+    "id": "accessibility-018",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Что такое \"skip-links\" и как они используются для улучшения доступности?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=351"
+  },
+  {
+    "id": "accessibility-019",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Назовите средства и методы тестирования доступности?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=125"
+  },
+  {
+    "id": "accessibility-020",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Как тестировать доступность с помощью клавиатуры?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=545"
+  },
+  {
+    "id": "accessibility-021",
+    "topic": "accessibility",
+    "level": "middle",
+    "question": "Что такое prefers-color-scheme и как его использовать?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=618"
+  },
+  {
+    "id": "accessibility-022",
+    "topic": "accessibility",
+    "level": "senior",
+    "question": "Для чего используется атрибут `aria-roledescription`?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=791"
+  },
+  {
+    "id": "accessibility-023",
+    "topic": "accessibility",
+    "level": "senior",
+    "question": "Что такое focus trap и когда он нужен?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=412"
+  },
+  {
+    "id": "accessibility-024",
+    "topic": "accessibility",
+    "level": "senior",
+    "question": "Разница между `aria-hidden` и `display: none` с точки зрения доступности?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=466"
+  },
+  {
+    "id": "accessibility-025",
+    "topic": "accessibility",
+    "level": "senior",
+    "question": "Как правильно делать доступные модальные окна?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=409"
+  },
+  {
+    "id": "accessibility-026",
+    "topic": "accessibility",
+    "level": "senior",
+    "question": "Что такое live regions в ARIA (Accessible Rich Internet Applications)?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=480"
+  },
+  {
+    "id": "angular-001",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое Angular?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=765"
+  },
+  {
+    "id": "angular-002",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Разница между AngularJS и Angular?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=825"
+  },
+  {
+    "id": "angular-003",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Назовите плюсы использования Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=268"
+  },
+  {
+    "id": "angular-004",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Назовите минусы использования Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=345"
+  },
+  {
+    "id": "angular-005",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Назовите ключевые компоненты Angular?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=609"
+  },
+  {
+    "id": "angular-006",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Методы жизненного цикла Angular компонента?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=691"
+  },
+  {
+    "id": "angular-007",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Разница между `constructor` и `ngOnInit()`?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=824"
+  },
+  {
+    "id": "angular-008",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Разница между компонентом и модулем в Angular?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=326"
+  },
+  {
+    "id": "angular-009",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Разница между компонентом и директивой?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=675"
+  },
+  {
+    "id": "angular-010",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Как передать данные из дочернего компонента в родительский?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=552"
+  },
+  {
+    "id": "angular-011",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое template variable? Как её использовать?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=850"
+  },
+  {
+    "id": "angular-012",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое Data Binding в Angular?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=865"
+  },
+  {
+    "id": "angular-013",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Основные формы привязки данных в Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=789"
+  },
+  {
+    "id": "angular-014",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое интерполяция в Angular?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=433"
+  },
+  {
+    "id": "angular-015",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое директивы в Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=463"
+  },
+  {
+    "id": "angular-016",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое внедрение зависимостей (Dependency injection) в Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=412"
+  },
+  {
+    "id": "angular-017",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Как внедрить сервис в Angular приложение?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=814"
+  },
+  {
+    "id": "angular-018",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое роутинг и как его создать в Angular?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=364"
+  },
+  {
+    "id": "angular-019",
+    "topic": "angular",
+    "level": "junior",
+    "question": "Что такое `HttpClient`, перечислите его преимущества?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=738"
+  },
+  {
+    "id": "angular-020",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между умным и презентационным компонентами?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=718"
+  },
+  {
+    "id": "angular-021",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `@ViewChild()` и `@ContentChild()`?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=785"
+  },
+  {
+    "id": "angular-022",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Что такое View Encapsulation?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=654"
+  },
+  {
+    "id": "angular-023",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Для чего нужны директивы `<ng-template>`, `<ng-container>`, `<ng-content>`?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=532"
+  },
+  {
+    "id": "angular-024",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Для чего используется связка `ngFor` и `trackBy`?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=832"
+  },
+  {
+    "id": "angular-025",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Что такое пайп (Pipe) в Angular? Разница между чистыми и нечистыми пайпами?",
+    "video": "https://youtu.be/i96lHslBOIc?t=778"
+  },
+  {
+    "id": "angular-026",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Что такое Change Detection, как работает механизм Change Detection?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=674"
+  },
+  {
+    "id": "angular-027",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Стратегии обнаружения изменений в Angular?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=816"
+  },
+  {
+    "id": "angular-028",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Принцип работы `ChangeDetectionStrategy.onPush`?",
+    "video": "https://youtu.be/i96lHslBOIc?t=718"
+  },
+  {
+    "id": "angular-029",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между AOT (Ahead-of-Time) и JIT (Just-in-Time)?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=585"
+  },
+  {
+    "id": "angular-030",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Назовите преимущества AOT-компиляции?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=596"
+  },
+  {
+    "id": "angular-031",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Что такое Shared модуль?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=710"
+  },
+  {
+    "id": "angular-032",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `declarations`, `providers` и `import` в NgModule?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=564"
+  },
+  {
+    "id": "angular-033",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Типы стратегий загрузки в Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=828"
+  },
+  {
+    "id": "angular-034",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `RouterModule.forRoot()` и `RouterModule.forChild()`?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=593"
+  },
+  {
+    "id": "angular-035",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Как защитить компонент активируемый через роутер?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=375"
+  },
+  {
+    "id": "angular-036",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Когда нужно использовать стандартные (Template driven), а когда реактивные (Reactive) формы?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=754"
+  },
+  {
+    "id": "angular-037",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `NgForm`, `FormGroup`, и `FormControl`?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=651"
+  },
+  {
+    "id": "angular-038",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Как сделать компонент для показа сообщений об ошибках?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=488"
+  },
+  {
+    "id": "angular-039",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Что такое реактивное программирование? Как оно используется в Angular?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=635"
+  },
+  {
+    "id": "angular-040",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `Promise` и `Observable` в Angular?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=451"
+  },
+  {
+    "id": "angular-041",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `BehaviorSubject` и `Observable`?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=820"
+  },
+  {
+    "id": "angular-042",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Разница между `switchMap()`, `concatMap()` и `mergeMap()`?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=856"
+  },
+  {
+    "id": "angular-043",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Когда нужно использовать `ngrx/store`?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=652"
+  },
+  {
+    "id": "angular-044",
+    "topic": "angular",
+    "level": "middle",
+    "question": "Как можно хранить данные в Angular?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=713"
+  },
+  {
+    "id": "angular-045",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Что такое динамические компоненты в Angular?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=633"
+  },
+  {
+    "id": "angular-046",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Назовите последовательность действий для отображения динамического компонента?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=724"
+  },
+  {
+    "id": "angular-047",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Что такое пользовательский элемент (Custom element)? Как он работает?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=808"
+  },
+  {
+    "id": "angular-048",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Как трансформировать Angular-компоненты в пользовательские элементы?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=912"
+  },
+  {
+    "id": "angular-049",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Что такое `ngZone`?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=747"
+  },
+  {
+    "id": "angular-050",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Приведите хороший пример использования `NgZone` сервиса?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=410"
+  },
+  {
+    "id": "angular-051",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Почему импортировать сервис из SharedModule в lazy loaded модуль считается плохой практикой?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=781"
+  },
+  {
+    "id": "angular-052",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Жизненный цикл в Angular Router?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=469"
+  },
+  {
+    "id": "angular-053",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Разница между `BehaviorSubject`, `ReplaySubject` и `AsyncSubject`?",
+    "video": "https://youtu.be/i96lHslBOIc?t=653"
+  },
+  {
+    "id": "angular-054",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Как улучшить производительность Angular приложения?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=865"
+  },
+  {
+    "id": "angular-055",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Преимущества использования сервис-воркеров в Angular приложении?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=669"
+  },
+  {
+    "id": "angular-056",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Что такое платформа в Angular?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=757"
+  },
+  {
+    "id": "angular-057",
+    "topic": "angular",
+    "level": "senior",
+    "question": "Лучшие практики безопасности в Angular?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=709"
+  },
+  {
+    "id": "architecture-001",
+    "topic": "architecture",
+    "level": "junior",
+    "question": "Что такое MVC (Model-View-Controller)?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=181"
+  },
+  {
+    "id": "architecture-002",
+    "topic": "architecture",
+    "level": "junior",
+    "question": "Разница между однонаправленным потоком данных и двусторонней связью данных?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=845"
+  },
+  {
+    "id": "architecture-003",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое MVVM (Model-View-ViewModel)?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=489"
+  },
+  {
+    "id": "architecture-004",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое MVP (Model-View-Presenter)?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=581"
+  },
+  {
+    "id": "architecture-005",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Разница между монолитной и микросервисной архитектурами?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=436"
+  },
+  {
+    "id": "architecture-006",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Плюсы и минусы монолитной и микросервисной архитектур?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=506"
+  },
+  {
+    "id": "architecture-007",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое \"Server-less\" архитектура?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=222"
+  },
+  {
+    "id": "architecture-008",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое Flux?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=792"
+  },
+  {
+    "id": "architecture-009",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое Inversion of control?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=463"
+  },
+  {
+    "id": "architecture-010",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое Dependency injection?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=540"
+  },
+  {
+    "id": "architecture-011",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое Declarative UI? Какие фреймворки поддерживают этот подход?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=290"
+  },
+  {
+    "id": "architecture-012",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Разница между горизонтальным и вертикальным масштабированием?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=733"
+  },
+  {
+    "id": "architecture-013",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Что такое гексагональная архитектура (Hexagonal architecture)?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=677"
+  },
+  {
+    "id": "architecture-014",
+    "topic": "architecture",
+    "level": "middle",
+    "question": "Разница между оркестрацией (Orchestration) и хореографией (Choreography) в микросервисах?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=795"
+  },
+  {
+    "id": "architecture-015",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Недостатки паттерна MVW (Model-View-Whatever)?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=282"
+  },
+  {
+    "id": "architecture-016",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Виды архитектур приложений и их основные идеи?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=28"
+  },
+  {
+    "id": "architecture-017",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Всегда ли в сервис-ориентированной архитектуре (SOA) используется шина данных?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=164"
+  },
+  {
+    "id": "architecture-018",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Что такое DDD (Domain-Driven Design)?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=237"
+  },
+  {
+    "id": "architecture-019",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Что такое BFF (Backend for Frontend)?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=28"
+  },
+  {
+    "id": "architecture-020",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Что такое Micro Frontends? Подходы к реализации?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=89"
+  },
+  {
+    "id": "architecture-021",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Что такое EDA (Event-Driven Architecture)?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=201"
+  },
+  {
+    "id": "architecture-022",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Что такое CQRS (Command Query Responsibility Segregation) и как он применяется?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=267"
+  },
+  {
+    "id": "architecture-023",
+    "topic": "architecture",
+    "level": "senior",
+    "question": "Что такое FSD (Feature Sliced Design)?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=346"
+  },
+  {
+    "id": "architecture-024",
+    "topic": "architecture",
+    "level": "lead",
+    "question": "Какие паттерны разработки вы бы рекомендовали для улучшения масштабируемости веб-приложений?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=645"
+  },
+  {
+    "id": "browser-rendering-001",
+    "topic": "browser-rendering",
+    "level": "middle",
+    "question": "Назовите критические этапы рендеринга (Critical rendering path)?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=31"
+  },
+  {
+    "id": "browser-rendering-002",
+    "topic": "browser-rendering",
+    "level": "middle",
+    "question": "Разница между layout, painting и compositing?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=209"
+  },
+  {
+    "id": "browser-rendering-003",
+    "topic": "browser-rendering",
+    "level": "middle",
+    "question": "Почему важно минимизировать количество reflow и repaint в браузере? Как этого достигнуть?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=36"
+  },
+  {
+    "id": "browser-rendering-004",
+    "topic": "browser-rendering",
+    "level": "middle",
+    "question": "Расскажите о `IntersectionObserver`?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=28"
+  },
+  {
+    "id": "browser-rendering-005",
+    "topic": "browser-rendering",
+    "level": "middle",
+    "question": "Расскажите о методе `requestAnimationFrame()`?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=419"
+  },
+  {
+    "id": "browser-rendering-006",
+    "topic": "browser-rendering",
+    "level": "middle",
+    "question": "Расскажите про координаты в браузере?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=644"
+  },
+  {
+    "id": "browser-rendering-007",
+    "topic": "browser-rendering",
+    "level": "senior",
+    "question": "Разница между \"Render Blocking\" и \"Layout Thrashing\"?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=651"
+  },
+  {
+    "id": "css-001",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое CSS? И для чего он используется?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=251"
+  },
+  {
+    "id": "css-002",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое CSS-правило?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=228"
+  },
+  {
+    "id": "css-003",
+    "topic": "css",
+    "level": "junior",
+    "question": "Варианты добавления CSS-стилей на страницу?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=277"
+  },
+  {
+    "id": "css-004",
+    "topic": "css",
+    "level": "junior",
+    "question": "Как работают каскадность и наследование в CSS?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=432"
+  },
+  {
+    "id": "css-005",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое селектор? И какие селекторы существуют?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=282"
+  },
+  {
+    "id": "css-006",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое специфичность селектора? Как считать вес селектора?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=358"
+  },
+  {
+    "id": "css-007",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое перечисление селекторов?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=336"
+  },
+  {
+    "id": "css-008",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между классом и идентификатором в CSS?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=264"
+  },
+  {
+    "id": "css-009",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое псевдоэлементы? И для чего они используются?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=355"
+  },
+  {
+    "id": "css-010",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между псевдоклассами и псевдоэлементами?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=486"
+  },
+  {
+    "id": "css-011",
+    "topic": "css",
+    "level": "junior",
+    "question": "Для чего используется псевдокласс `:invalid`?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=370"
+  },
+  {
+    "id": "css-012",
+    "topic": "css",
+    "level": "junior",
+    "question": "Блочная модель CSS?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=410"
+  },
+  {
+    "id": "css-013",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между `margin` и `padding`?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=116"
+  },
+  {
+    "id": "css-014",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между `display: none` и `visibility: hidden`?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=139"
+  },
+  {
+    "id": "css-015",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между блочным и строчным (инлайновым) элементами?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=188"
+  },
+  {
+    "id": "css-016",
+    "topic": "css",
+    "level": "junior",
+    "question": "Расскажите про свойство `display` в CSS?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=436"
+  },
+  {
+    "id": "css-017",
+    "topic": "css",
+    "level": "junior",
+    "question": "Типы позиционирования в CSS?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=321"
+  },
+  {
+    "id": "css-018",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое плавающие элементы (Floats)? Как они работают?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=610"
+  },
+  {
+    "id": "css-019",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое и как работает CSS Flexbox?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=28"
+  },
+  {
+    "id": "css-020",
+    "topic": "css",
+    "level": "junior",
+    "question": "Расскажите о свойстве `flex` в контексте Flexbox?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=95"
+  },
+  {
+    "id": "css-021",
+    "topic": "css",
+    "level": "junior",
+    "question": "Особенности, или плюсы Flexbox?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=96"
+  },
+  {
+    "id": "css-022",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между Flexbox и CSS Grid?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=95"
+  },
+  {
+    "id": "css-023",
+    "topic": "css",
+    "level": "junior",
+    "question": "Какое CSS-свойство используется для изменения порядка отображения элементов без изменения их физического расположения в HTML-коде?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=442"
+  },
+  {
+    "id": "css-024",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между mobile-first и desktop-first подходами?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=126"
+  },
+  {
+    "id": "css-025",
+    "topic": "css",
+    "level": "junior",
+    "question": "Какие CSS-свойства используются для создания анимаций и плавных переходов?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=29"
+  },
+  {
+    "id": "css-026",
+    "topic": "css",
+    "level": "junior",
+    "question": "Как работают `transition` и `animation`? Разница между ними?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=526"
+  },
+  {
+    "id": "css-027",
+    "topic": "css",
+    "level": "junior",
+    "question": "Способы задания цвета в CSS?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=384"
+  },
+  {
+    "id": "css-028",
+    "topic": "css",
+    "level": "junior",
+    "question": "Расскажите о свойстве `pointer-events`?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=336"
+  },
+  {
+    "id": "css-029",
+    "topic": "css",
+    "level": "junior",
+    "question": "Расскажите о свойстве `outline`?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=498"
+  },
+  {
+    "id": "css-030",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое вендорные префиксы? И для чего они используются?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=234"
+  },
+  {
+    "id": "css-031",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между Reset.css и Normalize.css?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=445"
+  },
+  {
+    "id": "css-032",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое CSS-препроцессор?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=159"
+  },
+  {
+    "id": "css-033",
+    "topic": "css",
+    "level": "junior",
+    "question": "Какие CSS-препроцессоры вы знаете? Преимущества их использования?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=250"
+  },
+  {
+    "id": "css-034",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое BEM (Block Element Modifier) и как это помогает в CSS?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=28"
+  },
+  {
+    "id": "css-035",
+    "topic": "css",
+    "level": "junior",
+    "question": "Что такое CSS-спрайт? И для чего он используется?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=330"
+  },
+  {
+    "id": "css-036",
+    "topic": "css",
+    "level": "junior",
+    "question": "Разница между `em`, `rem`, `vw`, `vh`, `dvh`?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=326"
+  },
+  {
+    "id": "css-037",
+    "topic": "css",
+    "level": "middle",
+    "question": "Глобальные ключевые слова в CSS?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=224"
+  },
+  {
+    "id": "css-038",
+    "topic": "css",
+    "level": "middle",
+    "question": "Какие псевдоклассы были добавлены в CSS3?",
+    "video": "https://youtu.be/trriSYNrHw4?t=592"
+  },
+  {
+    "id": "css-039",
+    "topic": "css",
+    "level": "middle",
+    "question": "Расскажите о псевдоклассе `:has()`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=428"
+  },
+  {
+    "id": "css-040",
+    "topic": "css",
+    "level": "middle",
+    "question": "Что такое схлопывание границ (Margin collapsing)?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=30"
+  },
+  {
+    "id": "css-041",
+    "topic": "css",
+    "level": "middle",
+    "question": "Что такое `z-index`? Как формируется контекст наложения?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=102"
+  },
+  {
+    "id": "css-042",
+    "topic": "css",
+    "level": "middle",
+    "question": "Порядок наложения элементов (Stacking order) в CSS?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=204"
+  },
+  {
+    "id": "css-043",
+    "topic": "css",
+    "level": "middle",
+    "question": "В каком случае лучше использовать `translate()` вместо абсолютного позиционирования?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=543"
+  },
+  {
+    "id": "css-044",
+    "topic": "css",
+    "level": "middle",
+    "question": "Как можно реализовать адаптивный дизайн без медиа-запросов?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=161"
+  },
+  {
+    "id": "css-045",
+    "topic": "css",
+    "level": "middle",
+    "question": "Расскажите о свойстве `will-change`?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=371"
+  },
+  {
+    "id": "css-046",
+    "topic": "css",
+    "level": "middle",
+    "question": "Расскажите о медиафункции `prefers-reduced-motion`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=484"
+  },
+  {
+    "id": "css-047",
+    "topic": "css",
+    "level": "middle",
+    "question": "Какие фильтры есть в CSS?",
+    "video": "https://youtu.be/trriSYNrHw4?t=662"
+  },
+  {
+    "id": "css-048",
+    "topic": "css",
+    "level": "middle",
+    "question": "Для чего используется ключевое слово `currentColor` в CSS?",
+    "video": "https://youtu.be/trriSYNrHw4?t=549"
+  },
+  {
+    "id": "css-049",
+    "topic": "css",
+    "level": "middle",
+    "question": "Что такое CSS-атрибут (`attr`)?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=301"
+  },
+  {
+    "id": "css-050",
+    "topic": "css",
+    "level": "middle",
+    "question": "Почему не стоит использовать краткую запись свойств CSS?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=404"
+  },
+  {
+    "id": "css-051",
+    "topic": "css",
+    "level": "middle",
+    "question": "Проблемы использования `CSS-in-JS`? Как их решить?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=178"
+  },
+  {
+    "id": "css-052",
+    "topic": "css",
+    "level": "middle",
+    "question": "Плюсы и минусы методологии БЭМ?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=174"
+  },
+  {
+    "id": "css-053",
+    "topic": "css",
+    "level": "middle",
+    "question": "Как исправлять специфичные проблемы со стилями для разных браузеров?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=122"
+  },
+  {
+    "id": "css-054",
+    "topic": "css",
+    "level": "middle",
+    "question": "Что такое FOUC (Flash Of Unstyled Content)? Как его избежать?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=164"
+  },
+  {
+    "id": "css-055",
+    "topic": "css",
+    "level": "middle",
+    "question": "Что такое CSS nesting?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=371"
+  },
+  {
+    "id": "css-056",
+    "topic": "css",
+    "level": "middle",
+    "question": "Разница между `min()`, `max()` и `clamp()` в CSS?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=478"
+  },
+  {
+    "id": "css-057",
+    "topic": "css",
+    "level": "senior",
+    "question": "Назовите псевдоэлементы для подсветки текста?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=584"
+  },
+  {
+    "id": "css-058",
+    "topic": "css",
+    "level": "senior",
+    "question": "Что такое CSS containment? Как использовать свойство `contain`?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=198"
+  },
+  {
+    "id": "css-059",
+    "topic": "css",
+    "level": "senior",
+    "question": "Объясните концепцию CSS cascade layers (`@layer`)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=284"
+  },
+  {
+    "id": "css-060",
+    "topic": "css",
+    "level": "senior",
+    "question": "Что такое контейнерные запросы (Container queries)? Как они отличаются от медиа запросов (Media queries)?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=678"
+  },
+  {
+    "id": "css-061",
+    "topic": "css",
+    "level": "senior",
+    "question": "Что такое CSS container queries? Как они работают?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=383"
+  },
+  {
+    "id": "css-062",
+    "topic": "css",
+    "level": "senior",
+    "question": "Расскажите о свойстве `text-rendering`?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=35"
+  },
+  {
+    "id": "css-063",
+    "topic": "css",
+    "level": "senior",
+    "question": "Расскажите о свойстве `text-decoration-skip-ink`?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=156"
+  },
+  {
+    "id": "css-064",
+    "topic": "css",
+    "level": "senior",
+    "question": "Расскажите о свойстве `scrollbar-gutter`?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=29"
+  },
+  {
+    "id": "css-065",
+    "topic": "css",
+    "level": "senior",
+    "question": "Принципы и подходы для обеспечения масштабируемости и поддерживаемости CSS-кода?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=93"
+  },
+  {
+    "id": "css-066",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как создавать и поддерживать единый стиль CSS на больших проектах?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=576"
+  },
+  {
+    "id": "css-067",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как с помощью CSS определить, поддерживается ли свойство в браузере?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=32"
+  },
+  {
+    "id": "css-068",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как поддерживать страницы в браузерах с ограниченными функциями?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=75"
+  },
+  {
+    "id": "css-069",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как работает `@scope` в CSS?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=313"
+  },
+  {
+    "id": "css-070",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как работает `color-mix()` в CSS?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=428"
+  },
+  {
+    "id": "css-071",
+    "topic": "css",
+    "level": "senior",
+    "question": "Что такое логические свойства (Logical properties) в CSS?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=555"
+  },
+  {
+    "id": "css-072",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как работает CSS Houdini?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=128"
+  },
+  {
+    "id": "css-073",
+    "topic": "css",
+    "level": "senior",
+    "question": "Что такое CSS Anchor Positioning?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=208"
+  },
+  {
+    "id": "css-074",
+    "topic": "css",
+    "level": "senior",
+    "question": "Как работает view transitions API?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=266"
+  },
+  {
+    "id": "html-001",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое HTML и для чего он используется?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=39"
+  },
+  {
+    "id": "html-002",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое HTML-элемент? Какова его структура?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=34"
+  },
+  {
+    "id": "html-003",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое атрибуты в HTML? Как они используются в элементах?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=102"
+  },
+  {
+    "id": "html-004",
+    "topic": "html",
+    "level": "junior",
+    "question": "Какие глобальные атрибуты есть в HTML?",
+    "video": "https://youtu.be/trriSYNrHw4?t=360"
+  },
+  {
+    "id": "html-005",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое doctype? И для чего он используется?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=65"
+  },
+  {
+    "id": "html-006",
+    "topic": "html",
+    "level": "junior",
+    "question": "Опишите базовую структуру HTML-страницы?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=103"
+  },
+  {
+    "id": "html-007",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое валидация? И какие типы проверок HTML-документа вы знаете?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=39"
+  },
+  {
+    "id": "html-008",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое семантика? Какие семантические тэги вы знаете?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=149"
+  },
+  {
+    "id": "html-009",
+    "topic": "html",
+    "level": "junior",
+    "question": "Почему стоит использовать семантические тэги в верстке?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=229"
+  },
+  {
+    "id": "html-010",
+    "topic": "html",
+    "level": "junior",
+    "question": "Какие проблемы могут возникать при использовании `<div>` вместо семантических элементов?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=25"
+  },
+  {
+    "id": "html-011",
+    "topic": "html",
+    "level": "junior",
+    "question": "Разница между блочными и строчными элементами?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=29"
+  },
+  {
+    "id": "html-012",
+    "topic": "html",
+    "level": "junior",
+    "question": "Разница между `<article>` и `<section>`?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=232"
+  },
+  {
+    "id": "html-013",
+    "topic": "html",
+    "level": "junior",
+    "question": "Как семантически правильно сверстать картинку с подписью?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=67"
+  },
+  {
+    "id": "html-014",
+    "topic": "html",
+    "level": "junior",
+    "question": "Как семантически верно сверстать навигационное меню?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=376"
+  },
+  {
+    "id": "html-015",
+    "topic": "html",
+    "level": "junior",
+    "question": "Типы списков в HTML?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=29"
+  },
+  {
+    "id": "html-016",
+    "topic": "html",
+    "level": "junior",
+    "question": "Разница между тэгами `<strong>`, `<em>` и `<b>`, `<i>`?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=202"
+  },
+  {
+    "id": "html-017",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используются тэги `<sub>` и `<sup>`?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=491"
+  },
+  {
+    "id": "html-018",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое мета-тэги?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=205"
+  },
+  {
+    "id": "html-019",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что описывается в тэге `<head>`?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=252"
+  },
+  {
+    "id": "html-020",
+    "topic": "html",
+    "level": "junior",
+    "question": "Расскажите о мета-тэге с `name=\"viewport\"`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=36"
+  },
+  {
+    "id": "html-021",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое инлайновый стиль? Можно ли его переопределить?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=155"
+  },
+  {
+    "id": "html-022",
+    "topic": "html",
+    "level": "junior",
+    "question": "Есть ли у HTML-элементов свои дефолтные специфичные стили?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=181"
+  },
+  {
+    "id": "html-023",
+    "topic": "html",
+    "level": "junior",
+    "question": "Какой тэг использовать для того, чтобы сверстать кнопку?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=96"
+  },
+  {
+    "id": "html-024",
+    "topic": "html",
+    "level": "junior",
+    "question": "Разница между кнопкой и ссылкой в HTML?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=30"
+  },
+  {
+    "id": "html-025",
+    "topic": "html",
+    "level": "junior",
+    "question": "Типы `<input>` элементов в HTML?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=87"
+  },
+  {
+    "id": "html-026",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используется тэг `<label>`?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=338"
+  },
+  {
+    "id": "html-027",
+    "topic": "html",
+    "level": "junior",
+    "question": "Основные атрибуты HTML-форм? Как они влияют на отправку данных с веб-страницы?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=262"
+  },
+  {
+    "id": "html-028",
+    "topic": "html",
+    "level": "junior",
+    "question": "Опишите процесс валидации форм в HTML5?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=26"
+  },
+  {
+    "id": "html-029",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используется атрибут `pattern`?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=111"
+  },
+  {
+    "id": "html-030",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используется атрибут `autofocus`? Где он применяется?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=128"
+  },
+  {
+    "id": "html-031",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используются `data-`атрибуты?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=34"
+  },
+  {
+    "id": "html-032",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используется атрибут `alt` и зачем он нужен?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=230"
+  },
+  {
+    "id": "html-033",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое `<canvas>`? И для чего он используется?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=200"
+  },
+  {
+    "id": "html-034",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое `<svg>` и `<canvas>`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=287"
+  },
+  {
+    "id": "html-035",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используются тэги `<tr>`, `<th>`, `<td>`?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=306"
+  },
+  {
+    "id": "html-036",
+    "topic": "html",
+    "level": "junior",
+    "question": "Какие HTML-элементы используются для создания и форматирования таблиц? Какие атрибуты у них есть?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=361"
+  },
+  {
+    "id": "html-037",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое `<iframe>`?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=415"
+  },
+  {
+    "id": "html-038",
+    "topic": "html",
+    "level": "junior",
+    "question": "Для чего используются `<noscript>` и `<script>` в HTML?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=174"
+  },
+  {
+    "id": "html-039",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое атрибут `target`? Какие значения он принимает?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=30"
+  },
+  {
+    "id": "html-040",
+    "topic": "html",
+    "level": "junior",
+    "question": "Что такое поток документа?",
+    "video": "https://youtu.be/trriSYNrHw4?t=102"
+  },
+  {
+    "id": "html-041",
+    "topic": "html",
+    "level": "middle",
+    "question": "Если представить HTML5 как открытую веб-платформу, из каких блоков он состоит?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=28"
+  },
+  {
+    "id": "html-042",
+    "topic": "html",
+    "level": "middle",
+    "question": "Основные этапы проверок валидности HTML-документа?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=133"
+  },
+  {
+    "id": "html-043",
+    "topic": "html",
+    "level": "middle",
+    "question": "Расскажите о тэге `<samp>`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=309"
+  },
+  {
+    "id": "html-044",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего используется элемент `<datalist>`?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=178"
+  },
+  {
+    "id": "html-045",
+    "topic": "html",
+    "level": "middle",
+    "question": "Как можно сгруппировать опции внутри тэга `<select>`?",
+    "video": "https://youtu.be/trriSYNrHw4?t=304"
+  },
+  {
+    "id": "html-046",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего нужен атрибут `autocomplete`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=612"
+  },
+  {
+    "id": "html-047",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего используют атрибут `novalidate`?",
+    "video": "https://youtu.be/trriSYNrHw4?t=451"
+  },
+  {
+    "id": "html-048",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего используют атрибут `inputmode`?",
+    "video": "https://youtu.be/trriSYNrHw4?t=512"
+  },
+  {
+    "id": "html-049",
+    "topic": "html",
+    "level": "middle",
+    "question": "Что такое элемент `<output>` в HTML5?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=669"
+  },
+  {
+    "id": "html-050",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего используется элемент `<picture>`?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=189"
+  },
+  {
+    "id": "html-051",
+    "topic": "html",
+    "level": "middle",
+    "question": "Что такое `srcset`? Как работает `srcset`?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=254"
+  },
+  {
+    "id": "html-052",
+    "topic": "html",
+    "level": "middle",
+    "question": "Как можно изменить форму картинки или HTML-элемента?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=163"
+  },
+  {
+    "id": "html-053",
+    "topic": "html",
+    "level": "middle",
+    "question": "Разница между `<canvas>` и `<svg>`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=340"
+  },
+  {
+    "id": "html-054",
+    "topic": "html",
+    "level": "middle",
+    "question": "В каких случаях лучше использовать `<canvas>`, а в каких `<svg>`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=390"
+  },
+  {
+    "id": "html-055",
+    "topic": "html",
+    "level": "middle",
+    "question": "Плюсы и минусы `<canvas>` и `<svg>`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=443"
+  },
+  {
+    "id": "html-056",
+    "topic": "html",
+    "level": "middle",
+    "question": "Расскажите об особенностях стилизации `<svg>`?",
+    "video": "https://youtu.be/xIGp2FCxqj0?t=298"
+  },
+  {
+    "id": "html-057",
+    "topic": "html",
+    "level": "middle",
+    "question": "Плюсы и минусы использования `<iframe>`?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=120"
+  },
+  {
+    "id": "html-058",
+    "topic": "html",
+    "level": "middle",
+    "question": "Разница между `<iframe>` и `<embed>`?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=297"
+  },
+  {
+    "id": "html-059",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего используется тэг `<template>`?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=26"
+  },
+  {
+    "id": "html-060",
+    "topic": "html",
+    "level": "middle",
+    "question": "Для чего используется тэг `<dialog>` в HTML?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=235"
+  },
+  {
+    "id": "html-061",
+    "topic": "html",
+    "level": "middle",
+    "question": "Как можно скрыть элемент разметки не используя CSS и JavaScript?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=539"
+  },
+  {
+    "id": "html-062",
+    "topic": "html",
+    "level": "middle",
+    "question": "Разница между `<meter>` и `<progress>`?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=608"
+  },
+  {
+    "id": "html-063",
+    "topic": "html",
+    "level": "middle",
+    "question": "Что такое и зачем нужен атрибут `rel=\"nofollow\"` в HTML?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=703"
+  },
+  {
+    "id": "html-064",
+    "topic": "html",
+    "level": "middle",
+    "question": "Что такое ApplicationCache в HTML5?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=92"
+  },
+  {
+    "id": "html-065",
+    "topic": "html",
+    "level": "middle",
+    "question": "Способы улучшения производительности веб-страницы при использовании HTML?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=162"
+  },
+  {
+    "id": "html-066",
+    "topic": "html",
+    "level": "middle",
+    "question": "Как работает атрибут `loading=\"lazy\"` у изображений?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=145"
+  },
+  {
+    "id": "html-067",
+    "topic": "html",
+    "level": "senior",
+    "question": "Что такое категории контента в HTML5?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=105"
+  },
+  {
+    "id": "html-068",
+    "topic": "html",
+    "level": "senior",
+    "question": "Какие категории считаются основными категориями контента?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=167"
+  },
+  {
+    "id": "html-069",
+    "topic": "html",
+    "level": "senior",
+    "question": "Для чего используется атрибут `enterkeyhint`?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=256"
+  },
+  {
+    "id": "html-070",
+    "topic": "html",
+    "level": "senior",
+    "question": "Для чего используется атрибут `capture`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=376"
+  },
+  {
+    "id": "html-071",
+    "topic": "html",
+    "level": "senior",
+    "question": "Для чего используется атрибут `decoding`?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=150"
+  },
+  {
+    "id": "html-072",
+    "topic": "html",
+    "level": "senior",
+    "question": "Что такое свойство `valueAsNumber`?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=717"
+  },
+  {
+    "id": "html-073",
+    "topic": "html",
+    "level": "senior",
+    "question": "Что такое `<selectlist />` в HTML?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=27"
+  },
+  {
+    "id": "html-074",
+    "topic": "html",
+    "level": "senior",
+    "question": "Что такое `popover` API в HTML?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=77"
+  },
+  {
+    "id": "html-075",
+    "topic": "html",
+    "level": "senior",
+    "question": "Как работает атрибут `fetchpriority`?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=205"
+  },
+  {
+    "id": "html-076",
+    "topic": "html",
+    "level": "senior",
+    "question": "Как работает атрибут `inert` в HTML?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=265"
+  },
+  {
+    "id": "html-077",
+    "topic": "html",
+    "level": "senior",
+    "question": "Что такое DSD (Declarative Shadow DOM)?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=28"
+  },
+  {
+    "id": "html-078",
+    "topic": "html",
+    "level": "senior",
+    "question": "Что такое `blocking=\"render\"` атрибут у скриптов?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=75"
+  },
+  {
+    "id": "js-async-001",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Разница между синхронными и асинхронными функциями?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=681"
+  },
+  {
+    "id": "js-async-002",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Подходы при работе с асинхронным кодом?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=410"
+  },
+  {
+    "id": "js-async-003",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Плюсы и минусы асинхронного программирования в JavaScript?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=460"
+  },
+  {
+    "id": "js-async-004",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Что такое callback-функция? Что такое Callback Hell?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=348"
+  },
+  {
+    "id": "js-async-005",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Проблемы при использовании callback-функций?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=540"
+  },
+  {
+    "id": "js-async-006",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Что такое промисы (Promises)?",
+    "video": "https://youtu.be/G4iYlbilozM?t=371"
+  },
+  {
+    "id": "js-async-007",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Преимущества использовании промисов вместо колбэков?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=481"
+  },
+  {
+    "id": "js-async-008",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Разница между `Promise.all()`, `Promise.any()` и `Promise.race()`?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=782"
+  },
+  {
+    "id": "js-async-009",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Что такое `async/await`?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=417"
+  },
+  {
+    "id": "js-async-010",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Как выполнить несколько асинхронных операций последовательно?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=599"
+  },
+  {
+    "id": "js-async-011",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Что такое AJAX (Asynchronous JavaScript and XML)?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=547"
+  },
+  {
+    "id": "js-async-012",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Плюсы и минусы использования AJAX (Asynchronous JavaScript and XML)?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=352"
+  },
+  {
+    "id": "js-async-013",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Что такое `fetch()`? Как работает функция `fetch()`?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=713"
+  },
+  {
+    "id": "js-async-014",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Что такое JSON в JavaScript? Как его можно использовать?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=786"
+  },
+  {
+    "id": "js-async-015",
+    "topic": "js-async",
+    "level": "junior",
+    "question": "Какие есть состояния у промисов?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=345"
+  },
+  {
+    "id": "js-async-016",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Что такое цикл событий (Event loop) и как он работает?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=293"
+  },
+  {
+    "id": "js-async-017",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Разница между микро и макрозадачами в event loop?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=249"
+  },
+  {
+    "id": "js-async-018",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Как работает `setTimeout()` с нулевым таймером (0 ms)?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=802"
+  },
+  {
+    "id": "js-async-019",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Расскажите про статический метод `Promise.allSettled()`?",
+    "video": "https://youtu.be/trriSYNrHw4?t=896"
+  },
+  {
+    "id": "js-async-020",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Что делает `Promise.finally()`? Сценарий его применения?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=510"
+  },
+  {
+    "id": "js-async-021",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Какие проблемы может вызвать неправильное использование асинхронности в JavaScript?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=657"
+  },
+  {
+    "id": "js-async-022",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Что такое `AbortController`? Как его использовать?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=395"
+  },
+  {
+    "id": "js-async-023",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Разница между параллельным и конкурентным выполнением?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=528"
+  },
+  {
+    "id": "js-async-024",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Разница между `setTimeout()` и `setInterval()` с точки зрения Event Loop?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=642"
+  },
+  {
+    "id": "js-async-025",
+    "topic": "js-async",
+    "level": "middle",
+    "question": "Что такое `Promise.withResolvers()`?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=603"
+  },
+  {
+    "id": "js-async-026",
+    "topic": "js-async",
+    "level": "senior",
+    "question": "Расскажите о `queueMicrotask()`?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=330"
+  },
+  {
+    "id": "js-async-027",
+    "topic": "js-async",
+    "level": "senior",
+    "question": "Что такое асинхронный итератор (`AsyncIterator`)?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=591"
+  },
+  {
+    "id": "js-async-028",
+    "topic": "js-async",
+    "level": "senior",
+    "question": "Как работает `ReadableStream`?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=648"
+  },
+  {
+    "id": "js-async-029",
+    "topic": "js-async",
+    "level": "senior",
+    "question": "Что такое scheduler API в браузере?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=701"
+  },
+  {
+    "id": "js-browser-001",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Что такое DOM?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=471"
+  },
+  {
+    "id": "js-browser-002",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Типы узлов DOM-дерева?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=201"
+  },
+  {
+    "id": "js-browser-003",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Свойства для перемещения по DOM-дереву?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=245"
+  },
+  {
+    "id": "js-browser-004",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Методы поиска элементов в DOM?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=678"
+  },
+  {
+    "id": "js-browser-005",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Разница между `HTMLCollection` и `NodeList`?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=705"
+  },
+  {
+    "id": "js-browser-006",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Разница между `.innerHTML` и `.outerHTML`?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=621"
+  },
+  {
+    "id": "js-browser-007",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Как динамически добавить элемент на HTML-страницу?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=551"
+  },
+  {
+    "id": "js-browser-008",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Виды событий в JavaScript?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=318"
+  },
+  {
+    "id": "js-browser-009",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Как добавить обработчик события на DOM-элемент?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=425"
+  },
+  {
+    "id": "js-browser-010",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Как удалить обработчик события с DOM-элемента?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=505"
+  },
+  {
+    "id": "js-browser-011",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Что такое распространение события (Event propagation)?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=522"
+  },
+  {
+    "id": "js-browser-012",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Что такое делегирование событий (Event delegation)?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=576"
+  },
+  {
+    "id": "js-browser-013",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Разница между `e.preventDefault()` и `e.stopPropagation()`?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=650"
+  },
+  {
+    "id": "js-browser-014",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Разница между `event.target` и `event.currentTarget`?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=539"
+  },
+  {
+    "id": "js-browser-015",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Разница между событиями `input` и `change`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=607"
+  },
+  {
+    "id": "js-browser-016",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Разница между событиями `load` и `DOMContentLoaded`?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=627"
+  },
+  {
+    "id": "js-browser-017",
+    "topic": "js-browser",
+    "level": "junior",
+    "question": "Для чего используется метод `.focus()`?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=551"
+  },
+  {
+    "id": "js-browser-018",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Разница между attribute и property у DOM-элементов?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=659"
+  },
+  {
+    "id": "js-browser-019",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Сколько аргументов принимает `.addEventListener()`?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=538"
+  },
+  {
+    "id": "js-browser-020",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Разница между `.stopPropagation()` и `.stopImmediatePropagation()`?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=580"
+  },
+  {
+    "id": "js-browser-021",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Как узнать об использовании метода `event.preventDefault()`?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=443"
+  },
+  {
+    "id": "js-browser-022",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Как можно создавать пользовательское событие (Custom events) в JavaScript?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=277"
+  },
+  {
+    "id": "js-browser-023",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Что такое BOM (Browser Object Model)?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=448"
+  },
+  {
+    "id": "js-browser-024",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Для чего используется свойство `window.navigator`?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=493"
+  },
+  {
+    "id": "js-browser-025",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Какие есть ограничения у `window.close()`?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=149"
+  },
+  {
+    "id": "js-browser-026",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Как использовать media выражения в JavaScript?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=30"
+  },
+  {
+    "id": "js-browser-027",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Расскажите о `URLSearchParams`?",
+    "video": "https://youtu.be/hL5yFo9Pms4?t=98"
+  },
+  {
+    "id": "js-browser-028",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Для чего используется свойство `.forms`?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=616"
+  },
+  {
+    "id": "js-browser-029",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Для чего используется свойство `.dataset`?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=680"
+  },
+  {
+    "id": "js-browser-030",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Для чего используется метод `.scrollIntoView()`?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=682"
+  },
+  {
+    "id": "js-browser-031",
+    "topic": "js-browser",
+    "level": "middle",
+    "question": "Что такое frame budget и почему важно укладываться в 16ms?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=346"
+  },
+  {
+    "id": "js-browser-032",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Разница между методами `.submit()` и `.requestSubmit()`?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=90"
+  },
+  {
+    "id": "js-browser-033",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Разница между feature detection, feature inference и анализом строки user-agent?",
+    "video": "https://youtu.be/G4iYlbilozM?t=568"
+  },
+  {
+    "id": "js-browser-034",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Что такое Shadow DOM? Как он связан с веб-компонентами (Web components)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=601"
+  },
+  {
+    "id": "js-browser-035",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Как браузер строит CSSOM (CSS Object Model)?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=30"
+  },
+  {
+    "id": "js-browser-036",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Разница между compositor thread и main thread?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=91"
+  },
+  {
+    "id": "js-browser-037",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Как работает GPU acceleration в браузере?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=214"
+  },
+  {
+    "id": "js-browser-038",
+    "topic": "js-browser",
+    "level": "senior",
+    "question": "Как работает prerender в браузере?",
+    "video": "https://youtu.be/zvUhdDSaZxs?t=279"
+  },
+  {
+    "id": "js-core-001",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Типы данных в JavaScript?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=471"
+  },
+  {
+    "id": "js-core-002",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между примитивом и объектом?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=791"
+  },
+  {
+    "id": "js-core-003",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "JavaScript статически, или динамически типизированный язык?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=98"
+  },
+  {
+    "id": "js-core-004",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между `null` и `undefined`?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=511"
+  },
+  {
+    "id": "js-core-005",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое `NaN`? Как определить, что значение равно `NaN`?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=266"
+  },
+  {
+    "id": "js-core-006",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между `==` и `===` (нестрогое/строгое равенство)?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=529"
+  },
+  {
+    "id": "js-core-007",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между явным и неявным преобразованием (Implicit and explicit coercion)?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=232"
+  },
+  {
+    "id": "js-core-008",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Как превратить любой тип данных в булевый? Перечислите ложные значения в JavaScript?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=368"
+  },
+  {
+    "id": "js-core-009",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Для чего используется оператор двойного отрицания (`!!`)?",
+    "video": "https://youtu.be/G4iYlbilozM?t=26"
+  },
+  {
+    "id": "js-core-010",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Почему в JavaScript `0.1 + 0.2 !== 0.3`?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=604"
+  },
+  {
+    "id": "js-core-011",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Типы операторов в JavaScript?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=30"
+  },
+  {
+    "id": "js-core-012",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Операторы \"И\" и \"ИЛИ\" (`&&` и `||`)?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=617"
+  },
+  {
+    "id": "js-core-013",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Для чего используется оператор остатка (`%`)?",
+    "video": "https://youtu.be/G4iYlbilozM?t=88"
+  },
+  {
+    "id": "js-core-014",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое выражения (Expression) и инструкции (Statement) в JavaScript?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=706"
+  },
+  {
+    "id": "js-core-015",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое `switch/case`? Правила использования `switch/case`?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=600"
+  },
+  {
+    "id": "js-core-016",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое Strict mode в JavaScript?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=577"
+  },
+  {
+    "id": "js-core-017",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое область видимости (Scope)?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=282"
+  },
+  {
+    "id": "js-core-018",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое поднятие (Hoisting)?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=552"
+  },
+  {
+    "id": "js-core-019",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое необъявленная переменная?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=236"
+  },
+  {
+    "id": "js-core-020",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Правила задания имён для переменных и функций в JavaScript?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=173"
+  },
+  {
+    "id": "js-core-021",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между параметром и аргументом функции?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=144"
+  },
+  {
+    "id": "js-core-022",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между function declaration и function expression?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=632"
+  },
+  {
+    "id": "js-core-023",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое IIFE (Immediately Invoked Function Expression)?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=396"
+  },
+  {
+    "id": "js-core-024",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое псевдомассив `arguments`?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=442"
+  },
+  {
+    "id": "js-core-025",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое функции высшего порядка (Higher order functions)?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=426"
+  },
+  {
+    "id": "js-core-026",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое чистая функция?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=401"
+  },
+  {
+    "id": "js-core-027",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что обозначает `this` в JavaScript?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=507"
+  },
+  {
+    "id": "js-core-028",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между `.call()`, `.apply()` и `.bind()`?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=548"
+  },
+  {
+    "id": "js-core-029",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое замыкание (Closure)?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=284"
+  },
+  {
+    "id": "js-core-030",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Как в JavaScript создать объект?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=83"
+  },
+  {
+    "id": "js-core-031",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Для чего используется ключевое слово `new`?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=125"
+  },
+  {
+    "id": "js-core-032",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Типы объектов JavaScript?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=595"
+  },
+  {
+    "id": "js-core-033",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое прототип (Prototype) объекта в JavaScript?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=287"
+  },
+  {
+    "id": "js-core-034",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Как определить наличие свойства в объекте?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=226"
+  },
+  {
+    "id": "js-core-035",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между оператором `in` и методом `.hasOwnProperty()`?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=102"
+  },
+  {
+    "id": "js-core-036",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между `typeof` и `instanceof`?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=835"
+  },
+  {
+    "id": "js-core-037",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Почему результат сравнения двух объектов это `false`?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=100"
+  },
+  {
+    "id": "js-core-038",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Методы строк в JavaScript?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=415"
+  },
+  {
+    "id": "js-core-039",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Методы массивов в JavaScript?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=538"
+  },
+  {
+    "id": "js-core-040",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между `.forEach()` и `.map()`?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=456"
+  },
+  {
+    "id": "js-core-041",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между `.some()` и `.every()`?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=762"
+  },
+  {
+    "id": "js-core-042",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между методами `.slice()` и `.splice()`?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=679"
+  },
+  {
+    "id": "js-core-043",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Как работают методы `.find()`, `.findIndex()` и `.indexOf()`?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=488"
+  },
+  {
+    "id": "js-core-044",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Разница между методами `.push()`, `.pop()`, `.shift()` и `.unshift()`?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=385"
+  },
+  {
+    "id": "js-core-045",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Как проверить, является ли значение массивом?",
+    "video": "https://youtu.be/G4iYlbilozM?t=68"
+  },
+  {
+    "id": "js-core-046",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое регулярное выражение (Regular expression)?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=146"
+  },
+  {
+    "id": "js-core-047",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое рекурсия?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=220"
+  },
+  {
+    "id": "js-core-048",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что значит текст `max call stack size exceeded` в консоли?",
+    "video": "https://youtu.be/ia3VPHMESnY?t=781"
+  },
+  {
+    "id": "js-core-049",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Типы таймеров в JavaScript?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=690"
+  },
+  {
+    "id": "js-core-050",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Типы ошибок в JavaScript?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=754"
+  },
+  {
+    "id": "js-core-051",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Каким образом можно обмениваться кодом между файлами?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=744"
+  },
+  {
+    "id": "js-core-052",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Типы всплывающих окон в JavaScript?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=515"
+  },
+  {
+    "id": "js-core-053",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Как сгенерировать случайное число в JavaScript?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=801"
+  },
+  {
+    "id": "js-core-054",
+    "topic": "js-core",
+    "level": "junior",
+    "question": "Что такое функция-конструктор?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=363"
+  },
+  {
+    "id": "js-core-055",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое объектная обёртка (Wrapper objects)?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=26"
+  },
+  {
+    "id": "js-core-056",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Как работает boxing/unboxing в JavaScript?",
+    "video": "https://youtu.be/G4iYlbilozM?t=149"
+  },
+  {
+    "id": "js-core-057",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Почему `typeof null` возвращает `object`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=638"
+  },
+  {
+    "id": "js-core-058",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Плюсы и минусы использования `use strict`?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=549"
+  },
+  {
+    "id": "js-core-059",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Типы функций по способности принимать другие функции?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=726"
+  },
+  {
+    "id": "js-core-060",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Почему в JavaScript функции называют объектами первого класса?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=624"
+  },
+  {
+    "id": "js-core-061",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое каррирование (Currying)?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=295"
+  },
+  {
+    "id": "js-core-062",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое мемоизация? Реализуйте базовую логику функции для мемоизации?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=30"
+  },
+  {
+    "id": "js-core-063",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое цепочка вызовов функций (Chaining)? Как реализовать такой подход?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=200"
+  },
+  {
+    "id": "js-core-064",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое и как работает `debounce()` и `throttle()` в JavaScript?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=104"
+  },
+  {
+    "id": "js-core-065",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Как передаются параметры в функцию: по ссылке или по значению?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=280"
+  },
+  {
+    "id": "js-core-066",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое прототипное наследование? Как создать объект без прототипа?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=154"
+  },
+  {
+    "id": "js-core-067",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Почему расширение нативных JavaScript-объектов это плохая практика?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=202"
+  },
+  {
+    "id": "js-core-068",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Как работает метод `Object.create()`?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=28"
+  },
+  {
+    "id": "js-core-069",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Разница между `Object` и `Map`?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=214"
+  },
+  {
+    "id": "js-core-070",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Разница между `Object.freeze()` и `Object.seal()`?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=374"
+  },
+  {
+    "id": "js-core-071",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Для чего используется метод `Object.seal()`?",
+    "video": "https://youtu.be/nbWY5W-9OEo?t=354"
+  },
+  {
+    "id": "js-core-072",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Разница между глубокой (Deep) и поверхностной (Shallow) копиями объекта? Как сделать каждую из них?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=125"
+  },
+  {
+    "id": "js-core-073",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Разница между host-объектами и нативными объектами?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=484"
+  },
+  {
+    "id": "js-core-074",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Плюсы и минусы иммутабельности? Как достичь иммутабельности в JavaScript?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=445"
+  },
+  {
+    "id": "js-core-075",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Как можно создать объекты с приватными свойствами и методами в JavaScript?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=507"
+  },
+  {
+    "id": "js-core-076",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Для чего применяется метод `Array.from()`?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=328"
+  },
+  {
+    "id": "js-core-077",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Назовите способы преобразования массива в объект?",
+    "video": "https://youtu.be/lZNWrW39ELM?t=389"
+  },
+  {
+    "id": "js-core-078",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Какие методы используются в регулярных выражениях?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=495"
+  },
+  {
+    "id": "js-core-079",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Как работает \"сборщик мусора\" в JavaScript?",
+    "video": "https://youtu.be/trriSYNrHw4?t=786"
+  },
+  {
+    "id": "js-core-080",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое утечки памяти?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=815"
+  },
+  {
+    "id": "js-core-081",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Методы перехвата и обработки ошибок в веб-приложениях?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=574"
+  },
+  {
+    "id": "js-core-082",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое полифил (Polyfill)?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=557"
+  },
+  {
+    "id": "js-core-083",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Парадигмы программирования в JavaScript?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=653"
+  },
+  {
+    "id": "js-core-084",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Почему глобальные переменные в JavaScript считаются \"антипаттерном\"?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=670"
+  },
+  {
+    "id": "js-core-085",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Можно ли в JavaScript создать собственный тип ошибки (Custom error type)?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=302"
+  },
+  {
+    "id": "js-core-086",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое тегированные шаблонные литералы (Tagged template literals)?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=832"
+  },
+  {
+    "id": "js-core-087",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Разница между `eval()` и `new Function()`?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=405"
+  },
+  {
+    "id": "js-core-088",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое with statement и почему его не используют?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=466"
+  },
+  {
+    "id": "js-core-089",
+    "topic": "js-core",
+    "level": "middle",
+    "question": "Что такое Labeled statements в JavaScript?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=528"
+  },
+  {
+    "id": "js-core-090",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Как в JavaScript работают декораторы? Как они могут быть использованы для модификации поведения классов и методов?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=188"
+  },
+  {
+    "id": "js-core-091",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Зачем нужен конструктор `Proxy`?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=690"
+  },
+  {
+    "id": "js-core-092",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Что такое хвостовая рекурсия? Оптимизация рекурсии?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=30"
+  },
+  {
+    "id": "js-core-093",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Как работает контекст выполнения (Execution context) в JavaScript?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=704"
+  },
+  {
+    "id": "js-core-094",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Назовите основные типы утечек памяти в JavaScript?",
+    "video": "https://youtu.be/3NGkctg4lsE?t=874"
+  },
+  {
+    "id": "js-core-095",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Что такое `WeakRef`?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=635"
+  },
+  {
+    "id": "js-core-096",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Как работает `FinalizationRegistry`?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=690"
+  },
+  {
+    "id": "js-core-097",
+    "topic": "js-core",
+    "level": "senior",
+    "question": "Что такое `Atomics` и `SharedArrayBuffer`?",
+    "video": "https://youtu.be/jOQEynkKgKA?t=759"
+  },
+  {
+    "id": "js-ecmascript-001",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Что такое ECMAScript? Разница между ECMAScript и JavaScript?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=336"
+  },
+  {
+    "id": "js-ecmascript-002",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Разница между `let`, `const` и `var`?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=361"
+  },
+  {
+    "id": "js-ecmascript-003",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Можно ли изменить значение определённое через `const`?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=407"
+  },
+  {
+    "id": "js-ecmascript-004",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Что такое временная мёртвая зона (Temporal dead zone)?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=478"
+  },
+  {
+    "id": "js-ecmascript-005",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Разница между обычными функциями и стрелочными?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=347"
+  },
+  {
+    "id": "js-ecmascript-006",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Что такое ES6-модули?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=494"
+  },
+  {
+    "id": "js-ecmascript-007",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Разница между Rest и Spread операторами?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=183"
+  },
+  {
+    "id": "js-ecmascript-008",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Что такое деструктуризация?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=241"
+  },
+  {
+    "id": "js-ecmascript-009",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Что такое шаблонные литералы (Template literals)?",
+    "video": "https://youtu.be/G4iYlbilozM?t=254"
+  },
+  {
+    "id": "js-ecmascript-010",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Как работают дефолтные параметры в ES6?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=507"
+  },
+  {
+    "id": "js-ecmascript-011",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Что такое оператор нулевого слияния (`??`)?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=242"
+  },
+  {
+    "id": "js-ecmascript-012",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Разница между оператором нулевого слияния (`??`) и оператором \"ИЛИ\" (`||`)?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=304"
+  },
+  {
+    "id": "js-ecmascript-013",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Расскажите об операторе Optional Chaining (`?.`)?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=568"
+  },
+  {
+    "id": "js-ecmascript-014",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Назовите основные методы и свойства работы с коллекцией `Map`?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=382"
+  },
+  {
+    "id": "js-ecmascript-015",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Назовите основные методы и свойства работы с коллекцией `Set`?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=443"
+  },
+  {
+    "id": "js-ecmascript-016",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Как осуществить перебор элементов в коллекциях `Map` и `Set`?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=509"
+  },
+  {
+    "id": "js-ecmascript-017",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Для чего используется цикл `for...of`?",
+    "video": "https://youtu.be/G4iYlbilozM?t=223"
+  },
+  {
+    "id": "js-ecmascript-018",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Разница между `for...of` и `for...in`?",
+    "video": "https://youtu.be/1kzbNflP_YA?t=755"
+  },
+  {
+    "id": "js-ecmascript-019",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Разница между методом `Object.freeze()` и `const`?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=429"
+  },
+  {
+    "id": "js-ecmascript-020",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Расскажите о методах `.keys()`, `.values()`, `.entries()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=127"
+  },
+  {
+    "id": "js-ecmascript-021",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Для чего используется метод `.includes()`?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=666"
+  },
+  {
+    "id": "js-ecmascript-022",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Для чего используются методы `.startsWith()` и `.endsWith()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=394"
+  },
+  {
+    "id": "js-ecmascript-023",
+    "topic": "js-ecmascript",
+    "level": "junior",
+    "question": "Как в JavaScript удалять пробельные символы в начале и в конце строки?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=508"
+  },
+  {
+    "id": "js-ecmascript-024",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Разница между ES6-классами и конструкторами функций?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=155"
+  },
+  {
+    "id": "js-ecmascript-025",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое приватные аксессоры?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=850"
+  },
+  {
+    "id": "js-ecmascript-026",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое символ (`Symbol`) в ES6?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=571"
+  },
+  {
+    "id": "js-ecmascript-027",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое `BigInt` в ES2020 и для чего он используется?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=562"
+  },
+  {
+    "id": "js-ecmascript-028",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое оператор логического присваивания?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=693"
+  },
+  {
+    "id": "js-ecmascript-029",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое `Set`, `Map`, `WeakMap` и `WeakSet`?",
+    "video": "https://youtu.be/G4iYlbilozM?t=288"
+  },
+  {
+    "id": "js-ecmascript-030",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое итераторы?",
+    "video": "https://youtu.be/trriSYNrHw4?t=836"
+  },
+  {
+    "id": "js-ecmascript-031",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Для чего используется метод `.fromEntries()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=188"
+  },
+  {
+    "id": "js-ecmascript-032",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Для чего используются методы `.flat()` и `.flatMap()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=236"
+  },
+  {
+    "id": "js-ecmascript-033",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Для чего используются методы `.padStart()` и `.padEnd()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=329"
+  },
+  {
+    "id": "js-ecmascript-034",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Для чего используется метод `.replaceAll()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=632"
+  },
+  {
+    "id": "js-ecmascript-035",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Как увеличить читаемость больших чисел?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=783"
+  },
+  {
+    "id": "js-ecmascript-036",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Какие нововведения были представлены в ECMAScript 2021 (ES12)?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=634"
+  },
+  {
+    "id": "js-ecmascript-037",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое структурированное клонирование (`structuredClone()`)?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=413"
+  },
+  {
+    "id": "js-ecmascript-038",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое top-level await?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=44"
+  },
+  {
+    "id": "js-ecmascript-039",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое Temporal API?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=161"
+  },
+  {
+    "id": "js-ecmascript-040",
+    "topic": "js-ecmascript",
+    "level": "middle",
+    "question": "Что такое Array grouping (`Object.groupBy()`)?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=231"
+  },
+  {
+    "id": "js-ecmascript-041",
+    "topic": "js-ecmascript",
+    "level": "senior",
+    "question": "Что такое генераторы? Когда стоит использовать генераторы?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=476"
+  },
+  {
+    "id": "js-ecmascript-042",
+    "topic": "js-ecmascript",
+    "level": "senior",
+    "question": "Для чего используется метод `.getOwnPropertyDescriptors()`?",
+    "video": "https://youtu.be/OA63L1eQ6pA?t=61"
+  },
+  {
+    "id": "js-ecmascript-043",
+    "topic": "js-ecmascript",
+    "level": "senior",
+    "question": "Что такое `Proxy` и `Reflect`?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=336"
+  },
+  {
+    "id": "js-ecmascript-044",
+    "topic": "js-ecmascript",
+    "level": "senior",
+    "question": "Что такое well-known symbols и зачем они нужны?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=101"
+  },
+  {
+    "id": "js-ecmascript-045",
+    "topic": "js-ecmascript",
+    "level": "senior",
+    "question": "Что такое Iterator helpers?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=277"
+  },
+  {
+    "id": "js-ecmascript-046",
+    "topic": "js-ecmascript",
+    "level": "senior",
+    "question": "Что такое Pattern Matching?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=347"
+  },
+  {
+    "id": "node-001",
+    "topic": "node",
+    "level": "junior",
+    "question": "Что такое Node.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=697"
+  },
+  {
+    "id": "node-002",
+    "topic": "node",
+    "level": "junior",
+    "question": "Разница между Node.js и JavaScript?",
+    "video": "https://youtu.be/ad34hPJ273k?t=746"
+  },
+  {
+    "id": "node-003",
+    "topic": "node",
+    "level": "junior",
+    "question": "Когда следует использовать Node.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=815"
+  },
+  {
+    "id": "node-004",
+    "topic": "node",
+    "level": "junior",
+    "question": "Плюсы Node.js?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=264"
+  },
+  {
+    "id": "node-005",
+    "topic": "node",
+    "level": "junior",
+    "question": "Как избежать Callback Hell?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=746"
+  },
+  {
+    "id": "node-006",
+    "topic": "node",
+    "level": "junior",
+    "question": "Что такое `npm`?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=447"
+  },
+  {
+    "id": "node-007",
+    "topic": "node",
+    "level": "junior",
+    "question": "Разница между `module.exports` и `exports`?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=505"
+  },
+  {
+    "id": "node-008",
+    "topic": "node",
+    "level": "junior",
+    "question": "Что такое переменные окружения в Node.js? Как они используются?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=439"
+  },
+  {
+    "id": "node-009",
+    "topic": "node",
+    "level": "junior",
+    "question": "Что такое REPL (Read-Eval-Print Loop) в Node.js?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=660"
+  },
+  {
+    "id": "node-010",
+    "topic": "node",
+    "level": "junior",
+    "question": "Разница между ESM (ECMAScript Modules) и CJS (CommonJS) в Node.js?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=199"
+  },
+  {
+    "id": "node-011",
+    "topic": "node",
+    "level": "junior",
+    "question": "Как принято работать с файлами в Node.js?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=411"
+  },
+  {
+    "id": "node-012",
+    "topic": "node",
+    "level": "middle",
+    "question": "Что такое цикл событий (Event loop)?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=307"
+  },
+  {
+    "id": "node-013",
+    "topic": "node",
+    "level": "middle",
+    "question": "Разница между асинхронной и неблокирующей функциями?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=375"
+  },
+  {
+    "id": "node-014",
+    "topic": "node",
+    "level": "middle",
+    "question": "Преимущества однопоточного веб-сервера по сравнению с многопоточным?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=435"
+  },
+  {
+    "id": "node-015",
+    "topic": "node",
+    "level": "middle",
+    "question": "Почему использование блокирующих или синхронных операций является плохой практикой в Node.js?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=390"
+  },
+  {
+    "id": "node-016",
+    "topic": "node",
+    "level": "middle",
+    "question": "Что такое поток (Stream)? Типы потоков в Node.js?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=516"
+  },
+  {
+    "id": "node-017",
+    "topic": "node",
+    "level": "middle",
+    "question": "Разница между `createReadStream()` и `readFile()`?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=602"
+  },
+  {
+    "id": "node-018",
+    "topic": "node",
+    "level": "middle",
+    "question": "Что такое `EventEmitter` в Node.js? Особенности `EventEmitter`?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=457"
+  },
+  {
+    "id": "node-019",
+    "topic": "node",
+    "level": "middle",
+    "question": "Что такое модуль `Cluster`?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=842"
+  },
+  {
+    "id": "node-020",
+    "topic": "node",
+    "level": "middle",
+    "question": "Почему в модулях переменные верхнего уровня не являются глобальными?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=554"
+  },
+  {
+    "id": "node-021",
+    "topic": "node",
+    "level": "middle",
+    "question": "Что такое циклические зависимости модулей в Node?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=611"
+  },
+  {
+    "id": "node-022",
+    "topic": "node",
+    "level": "middle",
+    "question": "Как работает кэширование модулей в Node.js?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=268"
+  },
+  {
+    "id": "node-023",
+    "topic": "node",
+    "level": "middle",
+    "question": "Типы стримов (Streams) в Node.js?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=496"
+  },
+  {
+    "id": "node-024",
+    "topic": "node",
+    "level": "middle",
+    "question": "Объясните влияние блокирующих операций на Event Loop?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=575"
+  },
+  {
+    "id": "node-025",
+    "topic": "node",
+    "level": "senior",
+    "question": "Что такое CPS (Continuation-Passing Style)?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=707"
+  },
+  {
+    "id": "node-026",
+    "topic": "node",
+    "level": "senior",
+    "question": "Подходы к масштабированию Node.js приложения?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=358"
+  },
+  {
+    "id": "node-027",
+    "topic": "node",
+    "level": "senior",
+    "question": "Что такое libuv?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=29"
+  },
+  {
+    "id": "node-028",
+    "topic": "node",
+    "level": "senior",
+    "question": "Как работает Worker Threads в Node.js?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=81"
+  },
+  {
+    "id": "node-029",
+    "topic": "node",
+    "level": "senior",
+    "question": "Разница между Cluster и Worker Threads?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=137"
+  },
+  {
+    "id": "node-030",
+    "topic": "node",
+    "level": "senior",
+    "question": "Что такое `process.nextTick()`?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=311"
+  },
+  {
+    "id": "node-031",
+    "topic": "node",
+    "level": "senior",
+    "question": "Worker threads - преимущества? Что происходит при передаче данных в worker thread?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=648"
+  },
+  {
+    "id": "oop-fp-001",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Основные принципы ООП?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=538"
+  },
+  {
+    "id": "oop-fp-002",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Что такое статический метод класса (`static`)? Как осуществляется его вызов?",
+    "video": "https://youtu.be/G4iYlbilozM?t=641"
+  },
+  {
+    "id": "oop-fp-003",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "В чём заключаются особенности геттеров и сеттеров?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=315"
+  },
+  {
+    "id": "oop-fp-004",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Что такое функциональное программирование?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=410"
+  },
+  {
+    "id": "oop-fp-005",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Плюсы функционального программирования?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=247"
+  },
+  {
+    "id": "oop-fp-006",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Разница между императивным и декларативным подходами программирования?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=316"
+  },
+  {
+    "id": "oop-fp-007",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Что такое паттерн, или шаблон проектирования?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=216"
+  },
+  {
+    "id": "oop-fp-008",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Разница между функцией и методом?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=645"
+  },
+  {
+    "id": "oop-fp-009",
+    "topic": "oop-fp",
+    "level": "junior",
+    "question": "Разница между императивным и декларативным подходами на практических примерах?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=606"
+  },
+  {
+    "id": "oop-fp-010",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое SOLID?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=603"
+  },
+  {
+    "id": "oop-fp-011",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Какие принципы можно использовать вместе с наследованием?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=119"
+  },
+  {
+    "id": "oop-fp-012",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Какие ещё принципы кроме SOLID вы знаете?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=156"
+  },
+  {
+    "id": "oop-fp-013",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Разница между классовым и прототипным наследованием?",
+    "video": "https://youtu.be/rWEsjNWBoIE?t=751"
+  },
+  {
+    "id": "oop-fp-014",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Разница между композицией и наследованием?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=29"
+  },
+  {
+    "id": "oop-fp-015",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое композиция в контексте JavaScript?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=31"
+  },
+  {
+    "id": "oop-fp-016",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое агрегация в ООП?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=744"
+  },
+  {
+    "id": "oop-fp-017",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Типы полиморфизма?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=135"
+  },
+  {
+    "id": "oop-fp-018",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое дескрипторы свойств объектов?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=237"
+  },
+  {
+    "id": "oop-fp-019",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Как работает механизм прототипов в JavaScript?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=85"
+  },
+  {
+    "id": "oop-fp-020",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Основные принципы функционального программирования?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=149"
+  },
+  {
+    "id": "oop-fp-021",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое каррирование (Currying)?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=681"
+  },
+  {
+    "id": "oop-fp-022",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Разница между ООП и ФП в JavaScript?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=191"
+  },
+  {
+    "id": "oop-fp-023",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Плюсы и минусы ФП и ООП?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=327"
+  },
+  {
+    "id": "oop-fp-024",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Разница между процедурным и функциональным программированием?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=711"
+  },
+  {
+    "id": "oop-fp-025",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Типы паттернов?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=266"
+  },
+  {
+    "id": "oop-fp-026",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое GoF-паттерны?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=426"
+  },
+  {
+    "id": "oop-fp-027",
+    "topic": "oop-fp",
+    "level": "middle",
+    "question": "Что такое point-free style?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=812"
+  },
+  {
+    "id": "oop-fp-028",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Разница между агрегацией и композицией?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=610"
+  },
+  {
+    "id": "oop-fp-029",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Можно ли в JavaScript реализовать абстрактный класс и как это сделать?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=31"
+  },
+  {
+    "id": "oop-fp-030",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое реактивное программирование?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=304"
+  },
+  {
+    "id": "oop-fp-031",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Плюсы и минусы реактивного программирования?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=370"
+  },
+  {
+    "id": "oop-fp-032",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое GRASP-паттерны?",
+    "video": "https://youtu.be/J6CgOSKFOlw?t=511"
+  },
+  {
+    "id": "oop-fp-033",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое паттерн \"обратный плагин\" (Reverse-plugin pattern)? Когда его стоит использовать?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=510"
+  },
+  {
+    "id": "oop-fp-034",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое монада в функциональном программировании?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=425"
+  },
+  {
+    "id": "oop-fp-035",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое Either монада и как она помогает в обработке ошибок?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=493"
+  },
+  {
+    "id": "oop-fp-036",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое functor?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=552"
+  },
+  {
+    "id": "oop-fp-037",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое принцип \"Tell, Don't Ask\"?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=650"
+  },
+  {
+    "id": "oop-fp-038",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое trampolining в контексте рекурсии?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=772"
+  },
+  {
+    "id": "oop-fp-039",
+    "topic": "oop-fp",
+    "level": "senior",
+    "question": "Что такое lens в функциональном программировании?",
+    "video": "https://youtu.be/LEo0dFN87sY?t=849"
+  },
+  {
+    "id": "performance-001",
+    "topic": "performance",
+    "level": "junior",
+    "question": "Разница между `<script>`, `<script async>` и `<script defer>`?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=77"
+  },
+  {
+    "id": "performance-002",
+    "topic": "performance",
+    "level": "junior",
+    "question": "Как работает lazy loading для компонентов?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=28"
+  },
+  {
+    "id": "performance-003",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Почему хорошей практикой считается располагать `<link>` для подключения CSS-стилей внутри тэга `<head>`, а `<script>` для подключения JavaScript ставить перед закрывающимся тэгом `</body>`?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=30"
+  },
+  {
+    "id": "performance-004",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Что такое Core Web Vitals? Какие основные метрики туда входят?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=214"
+  },
+  {
+    "id": "performance-005",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Расскажите о метриках Core Web Vitals?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=314"
+  },
+  {
+    "id": "performance-006",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Способы уменьшения времени загрузки веб-страницы?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=678"
+  },
+  {
+    "id": "performance-007",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Как оптимизировать загрузку изображений для улучшения производительности?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=145"
+  },
+  {
+    "id": "performance-008",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Как реализовать отложенную загрузку изображений?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=540"
+  },
+  {
+    "id": "performance-009",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Методы оптимизации загрузки шрифтов?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=220"
+  },
+  {
+    "id": "performance-010",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Что такое и как работает коэффициент сжатия (Compression ratio) в контексте веб-разработки?",
+    "video": "https://youtu.be/PI1X5oFHou8?t=835"
+  },
+  {
+    "id": "performance-011",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Что такое bundle splitting и как его настроить?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=92"
+  },
+  {
+    "id": "performance-012",
+    "topic": "performance",
+    "level": "middle",
+    "question": "Как работает атрибут sizes для оптимизации загрузки изображений?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=143"
+  },
+  {
+    "id": "performance-013",
+    "topic": "performance",
+    "level": "senior",
+    "question": "Разница между `preload`, `prefetch`, `preconnect` и `prerender`?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=410"
+  },
+  {
+    "id": "performance-014",
+    "topic": "performance",
+    "level": "senior",
+    "question": "Для чего нужен паттерн PRPL (Push, Render, Pre-cache, Lazy-load)?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=519"
+  },
+  {
+    "id": "performance-015",
+    "topic": "performance",
+    "level": "senior",
+    "question": "Что такое TTI (Time to Interactive)? Как его измерить и улучшить?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=578"
+  },
+  {
+    "id": "performance-016",
+    "topic": "performance",
+    "level": "senior",
+    "question": "Что такое Back/Forward Cache (bfcache)?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=213"
+  },
+  {
+    "id": "performance-017",
+    "topic": "performance",
+    "level": "senior",
+    "question": "Как работает `PerformanceObserver` и какие типы записей он поддерживает?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=274"
+  },
+  {
+    "id": "practical-tasks-001",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция проверки палиндрома?",
+    "video": "https://youtu.be/ycYp7CYOnO0?t=683"
+  },
+  {
+    "id": "practical-tasks-002",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция поиска самого короткого слова?",
+    "video": "https://youtu.be/G7hLwudGWL4?t=764"
+  },
+  {
+    "id": "practical-tasks-003",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция создания инициалов?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=632"
+  },
+  {
+    "id": "practical-tasks-004",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция суммирования всех цифр числа?",
+    "video": "https://youtu.be/CjdCxxqObaM?t=764"
+  },
+  {
+    "id": "practical-tasks-005",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция поиска минимального и максимального значений в массиве?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=670"
+  },
+  {
+    "id": "practical-tasks-006",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция создания набора дубликатов символов строки?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=736"
+  },
+  {
+    "id": "practical-tasks-007",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция возврата индексов заглавных букв строки?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=767"
+  },
+  {
+    "id": "practical-tasks-008",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция вывода чисел от 1 до n (n - передаваемый аргумент)",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=746"
+  },
+  {
+    "id": "practical-tasks-009",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция возврата уникальных значений из нескольких массивов?",
+    "video": "https://youtu.be/G4iYlbilozM?t=752"
+  },
+  {
+    "id": "practical-tasks-010",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция форматирования цифр в телефонный номер?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=742"
+  },
+  {
+    "id": "practical-tasks-011",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция поиска гласных букв в строке?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=807"
+  },
+  {
+    "id": "practical-tasks-012",
+    "topic": "practical-tasks",
+    "level": "junior",
+    "question": "Функция трансформации букв в заглавный регистр?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=744"
+  },
+  {
+    "id": "react-001",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое React?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=638"
+  },
+  {
+    "id": "react-002",
+    "topic": "react",
+    "level": "junior",
+    "question": "Перечислите особенности React?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=671"
+  },
+  {
+    "id": "react-003",
+    "topic": "react",
+    "level": "junior",
+    "question": "Назовите преимущества использования React?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=170"
+  },
+  {
+    "id": "react-004",
+    "topic": "react",
+    "level": "junior",
+    "question": "Является ли React реактивным?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=291"
+  },
+  {
+    "id": "react-005",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое JSX (JavaScript XML)?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=571"
+  },
+  {
+    "id": "react-006",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между JSX (JavaScript XML) и HTML?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=799"
+  },
+  {
+    "id": "react-007",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между элементом и компонентом?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=663"
+  },
+  {
+    "id": "react-008",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между классовым и функциональным компонентами?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=664"
+  },
+  {
+    "id": "react-009",
+    "topic": "react",
+    "level": "junior",
+    "question": "Методы жизненного цикла компонента в React?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=35"
+  },
+  {
+    "id": "react-010",
+    "topic": "react",
+    "level": "junior",
+    "question": "Стадии жизненного цикла компонента в React?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=173"
+  },
+  {
+    "id": "react-011",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между состоянием (`state`) и пропсами (`props`)?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=621"
+  },
+  {
+    "id": "react-012",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое \"бурение пропсов\" (Prop drilling)? Как его избежать?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=532"
+  },
+  {
+    "id": "react-013",
+    "topic": "react",
+    "level": "junior",
+    "question": "Как работает пропс `children` в React?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=160"
+  },
+  {
+    "id": "react-014",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое поднятие состояния вверх (Lifting state up)?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=700"
+  },
+  {
+    "id": "react-015",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое Virtual DOM? Как он работает с React?",
+    "video": "https://youtu.be/7TvS0iKR3_c?t=740"
+  },
+  {
+    "id": "react-016",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое React хуки (Hooks)?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=475"
+  },
+  {
+    "id": "react-017",
+    "topic": "react",
+    "level": "junior",
+    "question": "Преимущества хуков?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=819"
+  },
+  {
+    "id": "react-018",
+    "topic": "react",
+    "level": "junior",
+    "question": "Правила (ограничения) использования хуков?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=873"
+  },
+  {
+    "id": "react-019",
+    "topic": "react",
+    "level": "junior",
+    "question": "Как реализовать однократное выполнение операции при начальном рендеринге?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=321"
+  },
+  {
+    "id": "react-020",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое условный рендеринг (Conditional rendering)? Как его выполнить?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=224"
+  },
+  {
+    "id": "react-021",
+    "topic": "react",
+    "level": "junior",
+    "question": "Для чего нужен атрибут `key` при рендере списков?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=526"
+  },
+  {
+    "id": "react-022",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое фрагмент (`Fragment`)? Почему фрагмент лучше, чем `div`?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=730"
+  },
+  {
+    "id": "react-023",
+    "topic": "react",
+    "level": "junior",
+    "question": "Как отрендерить HTML-код в React-компоненте?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=572"
+  },
+  {
+    "id": "react-024",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое контекст (`Context`)?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=390"
+  },
+  {
+    "id": "react-025",
+    "topic": "react",
+    "level": "junior",
+    "question": "Что такое React-ссылка (`ref`)? Как создать ссылку?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=69"
+  },
+  {
+    "id": "react-026",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между контролируемым (Controlled) и неконтролируемым (Uncontrolled) компонентами в React?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=250"
+  },
+  {
+    "id": "react-027",
+    "topic": "react",
+    "level": "junior",
+    "question": "Как в React реализовать двустороннее связывание данных?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=355"
+  },
+  {
+    "id": "react-028",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между React Router и обычной маршрутизацией?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=710"
+  },
+  {
+    "id": "react-029",
+    "topic": "react",
+    "level": "junior",
+    "question": "Разница между `React` и `ReactDOM`?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=305"
+  },
+  {
+    "id": "react-030",
+    "topic": "react",
+    "level": "middle",
+    "question": "Разница между компонентом и контейнером?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=370"
+  },
+  {
+    "id": "react-031",
+    "topic": "react",
+    "level": "middle",
+    "question": "Разница между рендерингом и монтированием?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=149"
+  },
+  {
+    "id": "react-032",
+    "topic": "react",
+    "level": "middle",
+    "question": "Как React обрабатывает или ограничивает использование пропсов определенного типа?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=413"
+  },
+  {
+    "id": "react-033",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое обратный поток данных в React?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=211"
+  },
+  {
+    "id": "react-034",
+    "topic": "react",
+    "level": "middle",
+    "question": "Разница между теневым (Shadow DOM) и виртуальным (Virtual DOM) домом?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=112"
+  },
+  {
+    "id": "react-035",
+    "topic": "react",
+    "level": "middle",
+    "question": "Недостатки хуков?",
+    "video": "https://youtu.be/__neFkxAO9s?t=793"
+  },
+  {
+    "id": "react-036",
+    "topic": "react",
+    "level": "middle",
+    "question": "Разница между `useEffect()` и `componentDidMount()`?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=754"
+  },
+  {
+    "id": "react-037",
+    "topic": "react",
+    "level": "middle",
+    "question": "Расскажите о хуках `useCallback()`, `useMemo()`, `useImperativeHandle()`, `useLayoutEffect()`?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=449"
+  },
+  {
+    "id": "react-038",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое `useReducer()`?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=257"
+  },
+  {
+    "id": "react-039",
+    "topic": "react",
+    "level": "middle",
+    "question": "Разница между `memo()` и `useMemo()`?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=166"
+  },
+  {
+    "id": "react-040",
+    "topic": "react",
+    "level": "middle",
+    "question": "Зачем в `setState()` нужно передавать функцию?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=627"
+  },
+  {
+    "id": "react-041",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что делает метод `shouldComponentUpdate()`?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=748"
+  },
+  {
+    "id": "react-042",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое `PureComponent`?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=581"
+  },
+  {
+    "id": "react-043",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое компонент высшего порядка (Higher-order component, HOC)?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=637"
+  },
+  {
+    "id": "react-044",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое компонент-переключатель (Switching component)?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=265"
+  },
+  {
+    "id": "react-045",
+    "topic": "react",
+    "level": "middle",
+    "question": "Какие типы данных может возвращать `render`?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=90"
+  },
+  {
+    "id": "react-046",
+    "topic": "react",
+    "level": "middle",
+    "question": "Разница между `createElement()` и `cloneElement()`?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=816"
+  },
+  {
+    "id": "react-047",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое портал (`Portal`)?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=342"
+  },
+  {
+    "id": "react-048",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое строгий режим в React? Его преимущества?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=469"
+  },
+  {
+    "id": "react-049",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое предохранители (Error boundaries)?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=36"
+  },
+  {
+    "id": "react-050",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое \"ленивая\" (Lazy) функция?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=103"
+  },
+  {
+    "id": "react-051",
+    "topic": "react",
+    "level": "middle",
+    "question": "Как использовать `React.lazy()` и `React.Suspense` для запуска кода приложения?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=281"
+  },
+  {
+    "id": "react-052",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое синтетические события (SyntheticEvent) в React?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=235"
+  },
+  {
+    "id": "react-053",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое события указателя (Pointer events)?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=239"
+  },
+  {
+    "id": "react-054",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое \"опрос\" (Polling)? Как его реализовать в React?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=597"
+  },
+  {
+    "id": "react-055",
+    "topic": "react",
+    "level": "middle",
+    "question": "Какие хуки были добавлены в React Router версии 5?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=765"
+  },
+  {
+    "id": "react-056",
+    "topic": "react",
+    "level": "middle",
+    "question": "Как передавать пропсы в React Router?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=841"
+  },
+  {
+    "id": "react-057",
+    "topic": "react",
+    "level": "middle",
+    "question": "Техники оптимизации перформанса React?",
+    "video": "https://youtu.be/__neFkxAO9s?t=606"
+  },
+  {
+    "id": "react-058",
+    "topic": "react",
+    "level": "middle",
+    "question": "Для чего предназначен метод `registerServiceWorker()` в React?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=665"
+  },
+  {
+    "id": "react-059",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что такое Reselect и как он работает?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=847"
+  },
+  {
+    "id": "react-060",
+    "topic": "react",
+    "level": "middle",
+    "question": "Как создать и использовать кастомные хуки (Custom hooks)?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=742"
+  },
+  {
+    "id": "react-061",
+    "topic": "react",
+    "level": "middle",
+    "question": "Что значит \"статичность массива\" в контексте ключей React?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=814"
+  },
+  {
+    "id": "react-062",
+    "topic": "react",
+    "level": "middle",
+    "question": "Можно ли хранить в ref данные, помимо ссылок на DOM-элементы?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=713"
+  },
+  {
+    "id": "react-063",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое React Reconciliation?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=271"
+  },
+  {
+    "id": "react-064",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое React Fiber?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=689"
+  },
+  {
+    "id": "react-065",
+    "topic": "react",
+    "level": "senior",
+    "question": "Назовите основную цель React Fiber?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=30"
+  },
+  {
+    "id": "react-066",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое инверсия наследования (Inheritance inversion)?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=301"
+  },
+  {
+    "id": "react-067",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое распределённый компонент?",
+    "video": "https://youtu.be/GZUy2i6QN7o?t=386"
+  },
+  {
+    "id": "react-068",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое \"Hydration\" в контексте серверного рендеринга React-приложений?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=567"
+  },
+  {
+    "id": "react-069",
+    "topic": "react",
+    "level": "senior",
+    "question": "Лучшие практики безопасности в React?",
+    "video": "https://youtu.be/__neFkxAO9s?t=694"
+  },
+  {
+    "id": "react-070",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое `ReactDOMServer`?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=763"
+  },
+  {
+    "id": "react-071",
+    "topic": "react",
+    "level": "senior",
+    "question": "Как изменилась мемоизация в React 19?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=674"
+  },
+  {
+    "id": "react-072",
+    "topic": "react",
+    "level": "senior",
+    "question": "Как работает алгоритм Fiber?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=634"
+  },
+  {
+    "id": "react-073",
+    "topic": "react",
+    "level": "senior",
+    "question": "Как работает `useTransition()`?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=28"
+  },
+  {
+    "id": "react-074",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое серверные компоненты в React?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=147"
+  },
+  {
+    "id": "react-075",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое Concurrent Mode в React?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=210"
+  },
+  {
+    "id": "react-076",
+    "topic": "react",
+    "level": "senior",
+    "question": "Как работает optimistic updates с `useOptimistic()`?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=276"
+  },
+  {
+    "id": "react-077",
+    "topic": "react",
+    "level": "senior",
+    "question": "Как работает React Compiler (React Forget)?",
+    "video": "https://youtu.be/Md9j72atmE4?t=308"
+  },
+  {
+    "id": "react-078",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое Tearing в контексте React?",
+    "video": "https://youtu.be/Md9j72atmE4?t=372"
+  },
+  {
+    "id": "react-079",
+    "topic": "react",
+    "level": "senior",
+    "question": "Что такое `use()` хук в React 19?",
+    "video": "https://youtu.be/Md9j72atmE4?t=442"
+  },
+  {
+    "id": "react-080",
+    "topic": "react",
+    "level": "senior",
+    "question": "Как работают Server Actions в React?",
+    "video": "https://youtu.be/Md9j72atmE4?t=497"
+  },
+  {
+    "id": "security-001",
+    "topic": "security",
+    "level": "junior",
+    "question": "Какие основные угрозы безопасности могут возникать на веб-страницах?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=38"
+  },
+  {
+    "id": "security-002",
+    "topic": "security",
+    "level": "junior",
+    "question": "Разница между идентификацией, аутентификацией, авторизацией?",
+    "video": "https://youtu.be/-mWa7erZu64?t=735"
+  },
+  {
+    "id": "security-003",
+    "topic": "security",
+    "level": "junior",
+    "question": "Что такое same-origin policy в контексте JavaScript?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=612"
+  },
+  {
+    "id": "security-004",
+    "topic": "security",
+    "level": "junior",
+    "question": "Что такое межсайтовый скриптинг (XSS)?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=292"
+  },
+  {
+    "id": "security-005",
+    "topic": "security",
+    "level": "middle",
+    "question": "Что такое принцип наименьших привилегий (POLP)?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=349"
+  },
+  {
+    "id": "security-006",
+    "topic": "security",
+    "level": "middle",
+    "question": "Методы повышения безопасности веб-приложений?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=347"
+  },
+  {
+    "id": "security-007",
+    "topic": "security",
+    "level": "middle",
+    "question": "Виды аутентификации?",
+    "video": "https://youtu.be/-mWa7erZu64?t=770"
+  },
+  {
+    "id": "security-008",
+    "topic": "security",
+    "level": "middle",
+    "question": "Что такое токены JWT (JSON Web Token)? Как их можно использовать для аутентификации пользователей?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=771"
+  },
+  {
+    "id": "security-009",
+    "topic": "security",
+    "level": "middle",
+    "question": "Что такое безопасные (Secure) и `HttpOnly` cookies?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=158"
+  },
+  {
+    "id": "security-010",
+    "topic": "security",
+    "level": "middle",
+    "question": "Какие меры безопасности следует принять при работе с cookie на стороне клиента?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=799"
+  },
+  {
+    "id": "security-011",
+    "topic": "security",
+    "level": "middle",
+    "question": "Лучшие практики при работе с веб-хранилищем?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=632"
+  },
+  {
+    "id": "security-012",
+    "topic": "security",
+    "level": "middle",
+    "question": "Что такое SSL/TLS (Secure Sockets Layer/Transport Layer Security)? Зачем они используются в веб-разработке?",
+    "video": "https://youtu.be/-mWa7erZu64?t=663"
+  },
+  {
+    "id": "security-013",
+    "topic": "security",
+    "level": "middle",
+    "question": "Что такое CORS (Cross-Origin Resource Sharing)?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=360"
+  },
+  {
+    "id": "security-014",
+    "topic": "security",
+    "level": "middle",
+    "question": "Подходы для междоменных запросов в JavaScript?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=511"
+  },
+  {
+    "id": "security-015",
+    "topic": "security",
+    "level": "middle",
+    "question": "Как можно защищаться от межсайтового скриптинга (XSS)?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=596"
+  },
+  {
+    "id": "security-016",
+    "topic": "security",
+    "level": "middle",
+    "question": "Как можно защищаться от CSRF-атак (Cross-Site Request Forgery)?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=509"
+  },
+  {
+    "id": "security-017",
+    "topic": "security",
+    "level": "middle",
+    "question": "Как можно защититься от кликджекинг-атак (Clickjacking)?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=845"
+  },
+  {
+    "id": "security-018",
+    "topic": "security",
+    "level": "middle",
+    "question": "Разница между обфускацией и минификацией кода?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=514"
+  },
+  {
+    "id": "security-019",
+    "topic": "security",
+    "level": "middle",
+    "question": "Какие настройки сервера требуются для CORS (Cross-Origin Resource Sharing)?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=29"
+  },
+  {
+    "id": "security-020",
+    "topic": "security",
+    "level": "middle",
+    "question": "Как реализуется авторизация на фронтенде?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=112"
+  },
+  {
+    "id": "security-021",
+    "topic": "security",
+    "level": "middle",
+    "question": "Зачем используется запрос с методом `OPTIONS`?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=293"
+  },
+  {
+    "id": "security-022",
+    "topic": "security",
+    "level": "middle",
+    "question": "Способы безопасной передачи конфиденциальных данных через API?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=535"
+  },
+  {
+    "id": "security-023",
+    "topic": "security",
+    "level": "middle",
+    "question": "Как работает Same-Site атрибут у cookies?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=667"
+  },
+  {
+    "id": "security-024",
+    "topic": "security",
+    "level": "middle",
+    "question": "Что такое OAuth 2.0? Как он работает на фронтенде?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=585"
+  },
+  {
+    "id": "security-025",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое OWASP (Open Web Application Security Project) Top 10?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=419"
+  },
+  {
+    "id": "security-026",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое \"распределённая система аутентификации\"?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=793"
+  },
+  {
+    "id": "security-027",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое CSP (Content Security Policy)?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=231"
+  },
+  {
+    "id": "security-028",
+    "topic": "security",
+    "level": "senior",
+    "question": "Какие типы HTTP-заголовков могут быть полезны для обеспечения безопасности веб-приложений?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=164"
+  },
+  {
+    "id": "security-029",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое SRI (Subresource Integrity)? Как его использовать для улучшения безопасности?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=736"
+  },
+  {
+    "id": "security-030",
+    "topic": "security",
+    "level": "senior",
+    "question": "Как можно защищаться от DDoS-атак (Distributed Denial of Service)?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=407"
+  },
+  {
+    "id": "security-031",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое обфускация кода? Зачем она может быть использована в JavaScript проектах?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=442"
+  },
+  {
+    "id": "security-032",
+    "topic": "security",
+    "level": "senior",
+    "question": "Как защитить данные в LocalStorage от стороннего JavaScript?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=203"
+  },
+  {
+    "id": "security-033",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое Trusted Types?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=475"
+  },
+  {
+    "id": "security-034",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое Permissions Policy?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=701"
+  },
+  {
+    "id": "security-035",
+    "topic": "security",
+    "level": "senior",
+    "question": "Как безопасно хранить токены на фронтенде?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=751"
+  },
+  {
+    "id": "security-036",
+    "topic": "security",
+    "level": "senior",
+    "question": "Как работает HSTS (HTTP Strict Transport Security)?",
+    "video": "https://youtu.be/x3ZAkbEd2SA?t=820"
+  },
+  {
+    "id": "security-037",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое OpenID Connect? Разница между OpenID Connect и OAuth 2.0?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=655"
+  },
+  {
+    "id": "security-038",
+    "topic": "security",
+    "level": "senior",
+    "question": "Что такое CSP (Content Security Policy) nonce и как его использовать?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=711"
+  },
+  {
+    "id": "security-039",
+    "topic": "security",
+    "level": "lead",
+    "question": "Какие принципы следует учитывать при разработке стратегии безопасности?",
+    "video": "https://youtu.be/RKFu0MC1aUs?t=246"
+  },
+  {
+    "id": "soft-skills-001",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Что такое SDLC (Software Development Life Cycle)?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=49"
+  },
+  {
+    "id": "soft-skills-002",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Что такое Agile?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=135"
+  },
+  {
+    "id": "soft-skills-003",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Что такое функциональные и нефункциональные требования?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=526"
+  },
+  {
+    "id": "soft-skills-004",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Что такое код ревью? Почему оно важно?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=217"
+  },
+  {
+    "id": "soft-skills-005",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Что такое CI/CD (Continuous Integration/Continuous Delivery)?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=307"
+  },
+  {
+    "id": "soft-skills-006",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Плюсы CI/CD (Continuous Integration/Continuous Delivery)?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=376"
+  },
+  {
+    "id": "soft-skills-007",
+    "topic": "soft-skills",
+    "level": "junior",
+    "question": "Методологии разработки ПО?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=702"
+  },
+  {
+    "id": "soft-skills-008",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Разница между POC (Proof of Concept), Prototype и MVP (Minimum Viable Product)?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=607"
+  },
+  {
+    "id": "soft-skills-009",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Разница между DoD (Definition of Done) и DoR (Definition of Ready)?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=625"
+  },
+  {
+    "id": "soft-skills-010",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Почему критерии DoD (Definition of Done) и DoR (Definition of Ready) важны для проекта?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=709"
+  },
+  {
+    "id": "soft-skills-011",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Что такое технический долг?",
+    "video": "https://youtu.be/nTE4qvSvxXY?t=440"
+  },
+  {
+    "id": "soft-skills-012",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Какие подходы к оформлению кода и документированию вы считаете лучшими для JavaScript проектов?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=751"
+  },
+  {
+    "id": "soft-skills-013",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Опишите суть методологии GitFlow?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=811"
+  },
+  {
+    "id": "soft-skills-014",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Как оценивается сложность задач и планируются сроки их выполнения?",
+    "video": "https://youtu.be/9o_PsbrnOyI?t=822"
+  },
+  {
+    "id": "soft-skills-015",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Основные виды документаций в проекте?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=738"
+  },
+  {
+    "id": "soft-skills-016",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Что такое эстимация (Estimation)? Какие техники оценки задач вы знаете?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=778"
+  },
+  {
+    "id": "soft-skills-017",
+    "topic": "soft-skills",
+    "level": "middle",
+    "question": "Как проводить эффективное code review?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=868"
+  },
+  {
+    "id": "soft-skills-018",
+    "topic": "soft-skills",
+    "level": "senior",
+    "question": "Кто такой стейкхолдер (Stakeholder)? Расскажите о матрице RACI (Responsible, Accountable, Consulted, Informed)?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=767"
+  },
+  {
+    "id": "soft-skills-019",
+    "topic": "soft-skills",
+    "level": "senior",
+    "question": "Разница между менторингом и коучингом?",
+    "video": "https://youtu.be/DZjIcc6KdjE?t=857"
+  },
+  {
+    "id": "soft-skills-020",
+    "topic": "soft-skills",
+    "level": "senior",
+    "question": "Как приоритизировать эпики и истории (Story)?",
+    "video": "https://youtu.be/21-v1wNlTT4?t=840"
+  },
+  {
+    "id": "state-management-001",
+    "topic": "state-management",
+    "level": "junior",
+    "question": "Что такое Redux? Ключевые принципы Redux?",
+    "video": "https://youtu.be/RpcB5jnJvcI?t=886"
+  },
+  {
+    "id": "state-management-002",
+    "topic": "state-management",
+    "level": "junior",
+    "question": "Ключевые концепции Redux?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=408"
+  },
+  {
+    "id": "state-management-003",
+    "topic": "state-management",
+    "level": "junior",
+    "question": "Что такое \"единственный источник истины\" (Single source of truth)?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=517"
+  },
+  {
+    "id": "state-management-004",
+    "topic": "state-management",
+    "level": "junior",
+    "question": "Что такое редьюсер (Reducer)?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=573"
+  },
+  {
+    "id": "state-management-005",
+    "topic": "state-management",
+    "level": "junior",
+    "question": "Как выглядит поток данных в Redux-приложении?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=706"
+  },
+  {
+    "id": "state-management-006",
+    "topic": "state-management",
+    "level": "junior",
+    "question": "Разница между React State и Redux State?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=638"
+  },
+  {
+    "id": "state-management-007",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Разница между Redux и Flux?",
+    "video": "https://youtu.be/81yRgVQ1ciM?t=819"
+  },
+  {
+    "id": "state-management-008",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Плюсы и минусы Redux?",
+    "video": "https://youtu.be/HBSAjY-xh3k?t=767"
+  },
+  {
+    "id": "state-management-009",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Какие библиотеки для управления состоянием вы знаете, кроме Redux?",
+    "video": "https://youtu.be/CkX3nbEHcJ0?t=815"
+  },
+  {
+    "id": "state-management-010",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Разница между Vuex и Redux?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=316"
+  },
+  {
+    "id": "state-management-011",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Разница между Zustand и Redux?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=640"
+  },
+  {
+    "id": "state-management-012",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Разница между Pinia и Vuex?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=709"
+  },
+  {
+    "id": "state-management-013",
+    "topic": "state-management",
+    "level": "middle",
+    "question": "Как работает Redux Toolkit? Разница между Redux Toolkit и чистым Redux?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=781"
+  },
+  {
+    "id": "state-management-014",
+    "topic": "state-management",
+    "level": "senior",
+    "question": "Что такое MobX и как работает принцип observable/reaction?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=859"
+  },
+  {
+    "id": "testing-001",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Какие бывают виды тестирования?",
+    "video": "https://youtu.be/i96lHslBOIc?t=47"
+  },
+  {
+    "id": "testing-002",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Что такое White/Black/Grey Box-тестирование?",
+    "video": "https://youtu.be/__neFkxAO9s?t=30"
+  },
+  {
+    "id": "testing-003",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Что такое Fake в unit тестировании?",
+    "video": "https://youtu.be/i96lHslBOIc?t=126"
+  },
+  {
+    "id": "testing-004",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Что такое Stub в unit тестировании?",
+    "video": "https://youtu.be/i96lHslBOIc?t=194"
+  },
+  {
+    "id": "testing-005",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Что такое Mock в unit тестировании?",
+    "video": "https://youtu.be/i96lHslBOIc?t=234"
+  },
+  {
+    "id": "testing-006",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Разница между Mock и Stub?",
+    "video": "https://youtu.be/i96lHslBOIc?t=299"
+  },
+  {
+    "id": "testing-007",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Какие инструменты тестирования вы знаете?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=556"
+  },
+  {
+    "id": "testing-008",
+    "topic": "testing",
+    "level": "junior",
+    "question": "Как тестировать асинхронный код?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=403"
+  },
+  {
+    "id": "testing-009",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Что такое Testing Trophy?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=28"
+  },
+  {
+    "id": "testing-010",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Что такое принцип FIRST (Fast, Independent, Repeatable, Self-validating, Timely) в тестировании?",
+    "video": "https://youtu.be/hJDqYohmzL8?t=95"
+  },
+  {
+    "id": "testing-011",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Как можно оценить качество тестирования?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=471"
+  },
+  {
+    "id": "testing-012",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Что такое UI-тестирование? Назовите подходы UI-тестирования?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=372"
+  },
+  {
+    "id": "testing-013",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Что такое snapshot тестирование?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=351"
+  },
+  {
+    "id": "testing-014",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Разница между shallow и mount рендерингом в тестах?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=456"
+  },
+  {
+    "id": "testing-015",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Как тестировать кастомные хуки в React?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=518"
+  },
+  {
+    "id": "testing-016",
+    "topic": "testing",
+    "level": "middle",
+    "question": "Как тестировать компоненты с контекстом (Context)?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=569"
+  },
+  {
+    "id": "testing-017",
+    "topic": "testing",
+    "level": "senior",
+    "question": "Разница между TDD (Test-Driven Development) и BDD (Behavior-Driven Development)?",
+    "video": "https://youtu.be/__neFkxAO9s?t=247"
+  },
+  {
+    "id": "testing-018",
+    "topic": "testing",
+    "level": "senior",
+    "question": "Что такое Quality Gates?",
+    "video": "https://youtu.be/__neFkxAO9s?t=145"
+  },
+  {
+    "id": "tools-001",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Какие основные задачи выполняет Webpack при сборке проекта?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=641"
+  },
+  {
+    "id": "tools-002",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Что такое бандл (Bundle)? Как он используется во Frontend разработке?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=723"
+  },
+  {
+    "id": "tools-003",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Что такое Babel? Для чего он используется?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=680"
+  },
+  {
+    "id": "tools-004",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Что такое статический анализ кода?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=695"
+  },
+  {
+    "id": "tools-005",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Что такое Git CLI?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=749"
+  },
+  {
+    "id": "tools-006",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Какие проблемы могут возникнуть при работе с Git?",
+    "video": "https://youtu.be/Sw4BlFLj2dg?t=775"
+  },
+  {
+    "id": "tools-007",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Что такое пулреквест и как его сделать на GitHub?",
+    "video": "https://youtu.be/zcF-CVtXSBI?t=746"
+  },
+  {
+    "id": "tools-008",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Разница между `git pull` и `git merge`?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=770"
+  },
+  {
+    "id": "tools-009",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Что такое ESLint и как его настроить?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=870"
+  },
+  {
+    "id": "tools-010",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Как строится работа с системами контроля версий, например Git?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=611"
+  },
+  {
+    "id": "tools-011",
+    "topic": "tools",
+    "level": "junior",
+    "question": "Разница между `git pull` и `git fetch`?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=728"
+  },
+  {
+    "id": "tools-012",
+    "topic": "tools",
+    "level": "middle",
+    "question": "Как работает Webpack? Какие основные концепции в нем существуют?",
+    "video": "https://youtu.be/t0sdlbA6yA8?t=761"
+  },
+  {
+    "id": "tools-013",
+    "topic": "tools",
+    "level": "middle",
+    "question": "Что такое tree shaking? Для чего используется tree shaking?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=599"
+  },
+  {
+    "id": "tools-014",
+    "topic": "tools",
+    "level": "middle",
+    "question": "Что такое stylelint? Назовите особенности stylelint?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=644"
+  },
+  {
+    "id": "tools-015",
+    "topic": "tools",
+    "level": "middle",
+    "question": "Как объединить несколько последних коммитов в один?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=816"
+  },
+  {
+    "id": "tools-016",
+    "topic": "tools",
+    "level": "middle",
+    "question": "Разница между Vite и Webpack?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=725"
+  },
+  {
+    "id": "tools-017",
+    "topic": "tools",
+    "level": "middle",
+    "question": "Как работает `git bisect`?",
+    "video": "https://youtu.be/O5VEqIcc2X8?t=680"
+  },
+  {
+    "id": "tools-018",
+    "topic": "tools",
+    "level": "senior",
+    "question": "Что такое Module Federation?",
+    "video": "https://youtu.be/V0RxOrWWOdE?t=805"
+  },
+  {
+    "id": "typescript-001",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Что такое TypeScript?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=669"
+  },
+  {
+    "id": "typescript-002",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Основные компоненты TypeScript?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=730"
+  },
+  {
+    "id": "typescript-003",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Назовите особенности TypeScript?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=796"
+  },
+  {
+    "id": "typescript-004",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Плюсы использования TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=529"
+  },
+  {
+    "id": "typescript-005",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Минусы использования TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=613"
+  },
+  {
+    "id": "typescript-006",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Можно ли использовать TypeScript в серверной разработке?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=199"
+  },
+  {
+    "id": "typescript-007",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Типы в TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=391"
+  },
+  {
+    "id": "typescript-008",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Разница между типом (`type`) и интерфейсом (`interface`)?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=121"
+  },
+  {
+    "id": "typescript-009",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Разница между типами \"Объединение\" (`|`) и \"Пересечение\" (`&`)?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=193"
+  },
+  {
+    "id": "typescript-010",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Что такое общие типы (`generic`) в TypeScript?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=29"
+  },
+  {
+    "id": "typescript-011",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Что такое утилитарные типы в TypeScript (Utility types)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=471"
+  },
+  {
+    "id": "typescript-012",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Что такое сужение типов (Type narrowing)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=537"
+  },
+  {
+    "id": "typescript-013",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Что такое перечисление (`enum`)?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=168"
+  },
+  {
+    "id": "typescript-014",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Какие элементы ООП поддерживаются в TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=688"
+  },
+  {
+    "id": "typescript-015",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Модификаторы доступа в TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=749"
+  },
+  {
+    "id": "typescript-016",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Как TypeScript поддерживает необязательные и дефолтные параметры в функции?",
+    "video": "https://youtu.be/VYQl2GhbCUs?t=102"
+  },
+  {
+    "id": "typescript-017",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Какие области видимости доступны в TypeScript?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=101"
+  },
+  {
+    "id": "typescript-018",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Как вы отлавливаете ошибки в TypeScript коде?",
+    "video": "https://youtu.be/DQ0BLu6rZYc?t=802"
+  },
+  {
+    "id": "typescript-019",
+    "topic": "typescript",
+    "level": "junior",
+    "question": "Как работает type guards в TypeScript?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=521"
+  },
+  {
+    "id": "typescript-020",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Разница между абстрактным классом (Abstract class) и интерфейсом (Interface)?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=436"
+  },
+  {
+    "id": "typescript-021",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Разница между типами `void`, `never` и `unknown`?",
+    "video": "https://youtu.be/__neFkxAO9s?t=883"
+  },
+  {
+    "id": "typescript-022",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Разница между `any` и `unknown` в TypeScript?",
+    "video": "https://youtu.be/F2DHz6_y8LY?t=662"
+  },
+  {
+    "id": "typescript-023",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Для чего в TypeScript используется `NoImplicitAny`?",
+    "video": "https://youtu.be/54C3u9aCtoU?t=123"
+  },
+  {
+    "id": "typescript-024",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое декораторы в TypeScript?",
+    "video": "https://youtu.be/3kvKFfPteFg?t=872"
+  },
+  {
+    "id": "typescript-025",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Поддерживает ли TypeScript перегрузку функций?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=77"
+  },
+  {
+    "id": "typescript-026",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Разница между внутренним (Internal module) и внешним модулями (External module)?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=807"
+  },
+  {
+    "id": "typescript-027",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Для чего в TypeScript используют ключевое слово `declare`?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=281"
+  },
+  {
+    "id": "typescript-028",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое внешние объявления переменных (Ambient declaration) в TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=339"
+  },
+  {
+    "id": "typescript-029",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое `.map` файл, как и зачем его использовать?",
+    "video": "https://youtu.be/OMQzqLyINnI?t=146"
+  },
+  {
+    "id": "typescript-030",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое JSX (JavaScript XML) в TypeScript? Какие режимы JSX поддерживает TypeScript?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=212"
+  },
+  {
+    "id": "typescript-031",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Как работает TypeScript в браузере?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=453"
+  },
+  {
+    "id": "typescript-032",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Для чего нужны `d.ts` файлы?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=601"
+  },
+  {
+    "id": "typescript-033",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое `satisfies` оператор в TypeScript?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=440"
+  },
+  {
+    "id": "typescript-034",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое const assertion (`as const`)?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=478"
+  },
+  {
+    "id": "typescript-035",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое шаблонные литеральные типы (Template literal types)?",
+    "video": "https://youtu.be/Md9j72atmE4?t=26"
+  },
+  {
+    "id": "typescript-036",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Что такое дискриминируемые объединения (Discriminated unions)?",
+    "video": "https://youtu.be/Md9j72atmE4?t=77"
+  },
+  {
+    "id": "typescript-037",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Как работают сопоставленные типы (Mapped types)?",
+    "video": "https://youtu.be/Md9j72atmE4?t=129"
+  },
+  {
+    "id": "typescript-038",
+    "topic": "typescript",
+    "level": "middle",
+    "question": "Как работает проверка исчерпываемости (Exhaustiveness checking) в TypeScript?",
+    "video": "https://youtu.be/Md9j72atmE4?t=245"
+  },
+  {
+    "id": "typescript-039",
+    "topic": "typescript",
+    "level": "senior",
+    "question": "Что такое директивы с тремя наклонными чертами (Triple-slash directives), их типы?",
+    "video": "https://youtu.be/TOn-1RrowKE?t=269"
+  },
+  {
+    "id": "typescript-040",
+    "topic": "typescript",
+    "level": "senior",
+    "question": "Для чего нужны миксины в TypeScript?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=476"
+  },
+  {
+    "id": "typescript-041",
+    "topic": "typescript",
+    "level": "senior",
+    "question": "Где могут быть полезны Conditional Types?",
+    "video": "https://youtu.be/t36qUdDLaH4?t=534"
+  },
+  {
+    "id": "typescript-042",
+    "topic": "typescript",
+    "level": "senior",
+    "question": "Как работает infer в условных типах?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=531"
+  },
+  {
+    "id": "typescript-043",
+    "topic": "typescript",
+    "level": "senior",
+    "question": "Как работает вариантность (Variance) в TypeScript? Что такое ковариантность и контравариантность?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=574"
+  },
+  {
+    "id": "typescript-044",
+    "topic": "typescript",
+    "level": "senior",
+    "question": "Что такое номинальные типы (Branded types)? Зачем они нужны?",
+    "video": "https://youtu.be/Md9j72atmE4?t=175"
+  },
+  {
+    "id": "vue-001",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое Vue.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=34"
+  },
+  {
+    "id": "vue-002",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Перечислите особенности Vue.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=78"
+  },
+  {
+    "id": "vue-003",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Перечислите преимущества Vue.js?",
+    "video": "https://youtu.be/i96lHslBOIc?t=474"
+  },
+  {
+    "id": "vue-004",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что общего у React и Vue.js?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=172"
+  },
+  {
+    "id": "vue-005",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое SFC (Single-File Component)? Какие проблемы он решает?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=30"
+  },
+  {
+    "id": "vue-006",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое компонент?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=46"
+  },
+  {
+    "id": "vue-007",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Назовите хуки жизненного цикла компонента во Vue.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=133"
+  },
+  {
+    "id": "vue-008",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Опишите жизненный цикл компонента во Vue.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=185"
+  },
+  {
+    "id": "vue-009",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое пропсы? Типы пропсов?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=82"
+  },
+  {
+    "id": "vue-010",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Разница между локальной и глобальной регистрацией компонента?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=162"
+  },
+  {
+    "id": "vue-011",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Перечислите варианты коммуникации компонентов во Vue.js?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=355"
+  },
+  {
+    "id": "vue-012",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое слот (`<slot>`) во Vue.js?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=598"
+  },
+  {
+    "id": "vue-013",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое вычисляемые свойства?",
+    "video": "https://youtu.be/ad34hPJ273k?t=508"
+  },
+  {
+    "id": "vue-014",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое условные директивы (Conditional directives)?",
+    "video": "https://youtu.be/ad34hPJ273k?t=339"
+  },
+  {
+    "id": "vue-015",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Разница между директивами `v-show` и `v-if`?",
+    "video": "https://youtu.be/ad34hPJ273k?t=439"
+  },
+  {
+    "id": "vue-016",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Какие модификаторы поддерживаются в модели (`v-model`)?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=448"
+  },
+  {
+    "id": "vue-017",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Какие модификаторы событий предоставляет Vue.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=555"
+  },
+  {
+    "id": "vue-018",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Какие модификаторы кнопок предоставляет Vue.js?",
+    "video": "https://youtu.be/ad34hPJ273k?t=636"
+  },
+  {
+    "id": "vue-019",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Какие модификаторы кнопок мыши предоставляет Vue.js?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=28"
+  },
+  {
+    "id": "vue-020",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое Vue Router? Назовите его особенности?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=164"
+  },
+  {
+    "id": "vue-021",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое вложенные роуты (Routes)?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=227"
+  },
+  {
+    "id": "vue-022",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое Vuex?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=83"
+  },
+  {
+    "id": "vue-023",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое Vue CLI?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=32"
+  },
+  {
+    "id": "vue-024",
+    "topic": "vue",
+    "level": "junior",
+    "question": "Что такое `<script setup />` синтаксис во Vue 3?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=343"
+  },
+  {
+    "id": "vue-025",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Разница между React и Vue.js?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=211"
+  },
+  {
+    "id": "vue-026",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Разница между Angular и Vue.js?",
+    "video": "https://youtu.be/R76_xPjzUd8?t=290"
+  },
+  {
+    "id": "vue-027",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Как реализована реактивность во Vue 2 и Vue 3?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=107"
+  },
+  {
+    "id": "vue-028",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Какие хуки предоставляют директивы?",
+    "video": "https://youtu.be/i96lHslBOIc?t=338"
+  },
+  {
+    "id": "vue-029",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое аргументы директивных хуков?",
+    "video": "https://youtu.be/i96lHslBOIc?t=384"
+  },
+  {
+    "id": "vue-030",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое миксины Vue.js?",
+    "video": "https://youtu.be/b-jHHEBj7KM?t=209"
+  },
+  {
+    "id": "vue-031",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое фильтры? Как создать цепочку фильтров?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=276"
+  },
+  {
+    "id": "vue-032",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое плагины? Какие возможности дают плагины для Vue.js?",
+    "video": "https://youtu.be/jti2FWFqtmk?t=527"
+  },
+  {
+    "id": "vue-033",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое рендер-функция (Render function)? Преимущества рендер-функции?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=349"
+  },
+  {
+    "id": "vue-034",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое динамические (`<keep-alive>`) компоненты?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=424"
+  },
+  {
+    "id": "vue-035",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое асинхронные компоненты?",
+    "video": "https://youtu.be/DgevxmyzymQ?t=510"
+  },
+  {
+    "id": "vue-036",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое `vue-loader`?",
+    "video": "https://youtu.be/i96lHslBOIc?t=594"
+  },
+  {
+    "id": "vue-037",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Как работает `<Teleport />` во Vue 3?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=393"
+  },
+  {
+    "id": "vue-038",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Как работает `defineModel()` во Vue 3?",
+    "video": "https://youtu.be/Md9j72atmE4?t=564"
+  },
+  {
+    "id": "vue-039",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Как работает `provide()` и `inject()` во Vue 3?",
+    "video": "https://youtu.be/Md9j72atmE4?t=669"
+  },
+  {
+    "id": "vue-040",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Что такое composables? Разница между composables и миксинами?",
+    "video": "https://youtu.be/Md9j72atmE4?t=717"
+  },
+  {
+    "id": "vue-041",
+    "topic": "vue",
+    "level": "middle",
+    "question": "Разница между `watchEffect()` и `watch()`?",
+    "video": "https://youtu.be/Md9j72atmE4?t=783"
+  },
+  {
+    "id": "vue-042",
+    "topic": "vue",
+    "level": "senior",
+    "question": "Что такое `<Suspense />` во Vue 3?",
+    "video": "https://youtu.be/Md9j72atmE4?t=620"
+  },
+  {
+    "id": "web-technologies-001",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое HTTP?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=422"
+  },
+  {
+    "id": "web-technologies-002",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Из чего состоит HTTP-запрос?",
+    "video": "https://youtu.be/w-vUj0gHGgg?t=483"
+  },
+  {
+    "id": "web-technologies-003",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Какие методы может иметь HTTP-запрос?",
+    "video": "https://youtu.be/G4iYlbilozM?t=419"
+  },
+  {
+    "id": "web-technologies-004",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Разница между `GET` и `POST` запросами?",
+    "video": "https://youtu.be/V39eEU9Pwv0?t=742"
+  },
+  {
+    "id": "web-technologies-005",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Разница между HTTP и HTTPS?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=31"
+  },
+  {
+    "id": "web-technologies-006",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое HTTP cookie? Для чего они используются?",
+    "video": "https://youtu.be/G4iYlbilozM?t=488"
+  },
+  {
+    "id": "web-technologies-007",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое IP-адрес?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=720"
+  },
+  {
+    "id": "web-technologies-008",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Разница между URI (Uniform Resource Identifier) и URL?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=844"
+  },
+  {
+    "id": "web-technologies-009",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое REST (Representational State Transfer)?",
+    "video": "https://youtu.be/ovV8GhIkzBE?t=352"
+  },
+  {
+    "id": "web-technologies-010",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое REST (Representational State Transfer) и RESTful API?",
+    "video": "https://youtu.be/__neFkxAO9s?t=334"
+  },
+  {
+    "id": "web-technologies-011",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое API?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=98"
+  },
+  {
+    "id": "web-technologies-012",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Разница между JSON и XML?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=28"
+  },
+  {
+    "id": "web-technologies-013",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое веб-хранилище (Web storage)?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=406"
+  },
+  {
+    "id": "web-technologies-014",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Разница между `cookie`, `sessionStorage` и `localStorage`?",
+    "video": "https://youtu.be/nvktMVFM0_M?t=604"
+  },
+  {
+    "id": "web-technologies-015",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое CSR (Client-Side Rendering)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=697"
+  },
+  {
+    "id": "web-technologies-016",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое SSR (Server-Side Rendering)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=811"
+  },
+  {
+    "id": "web-technologies-017",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "SSR (Server-Side Rendering) и CSR (Client-Side Rendering) плюсы и минусы?",
+    "video": "https://youtu.be/3bC0orWHc5g?t=579"
+  },
+  {
+    "id": "web-technologies-018",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое SSG (Static Site Generation)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=931"
+  },
+  {
+    "id": "web-technologies-019",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Почему очищать кэш важно? Как это можно сделать?",
+    "video": "https://youtu.be/N1wPX5Z4HKE?t=30"
+  },
+  {
+    "id": "web-technologies-020",
+    "topic": "web-technologies",
+    "level": "junior",
+    "question": "Что такое кроссбраузерность?",
+    "video": "https://youtu.be/kx3dR6ztICU?t=90"
+  },
+  {
+    "id": "web-technologies-021",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между `PUT` и `POST` запросами?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=29"
+  },
+  {
+    "id": "web-technologies-022",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между HTTP/1 и HTTP/2?",
+    "video": "https://youtu.be/-mWa7erZu64?t=265"
+  },
+  {
+    "id": "web-technologies-023",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое \"трёхстороннее рукопожатие\" (Triple handshake)?",
+    "video": "https://youtu.be/__neFkxAO9s?t=409"
+  },
+  {
+    "id": "web-technologies-024",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между протоколами TCP (Transmission Control Protocol) и UDP (User Datagram Protocol)?",
+    "video": "https://youtu.be/trriSYNrHw4?t=234"
+  },
+  {
+    "id": "web-technologies-025",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое OSI-модель?",
+    "video": "https://youtu.be/-mWa7erZu64?t=461"
+  },
+  {
+    "id": "web-technologies-026",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "На каком уровне модели OSI (Open Systems Interconnection) находится HTTP?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=27"
+  },
+  {
+    "id": "web-technologies-027",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Какие этапы происходят после ввода URL в браузере?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=99"
+  },
+  {
+    "id": "web-technologies-028",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между host и domain?",
+    "video": "https://youtu.be/70VnuTXi4Wk?t=779"
+  },
+  {
+    "id": "web-technologies-029",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Механизм установки сеанса между клиентом и сервером?",
+    "video": "https://youtu.be/-mWa7erZu64?t=570"
+  },
+  {
+    "id": "web-technologies-030",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Принципы REST-архитектуры?",
+    "video": "https://youtu.be/-mWa7erZu64?t=159"
+  },
+  {
+    "id": "web-technologies-031",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между SOAP (Simple Object Access Protocol) и REST (Representational State Transfer) API?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=280"
+  },
+  {
+    "id": "web-technologies-032",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое CDN (Content Delivery Network)?",
+    "video": "https://youtu.be/ngyOYuTrUk8?t=152"
+  },
+  {
+    "id": "web-technologies-033",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое WebSocket? В чём принцип его работы?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=237"
+  },
+  {
+    "id": "web-technologies-034",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Как работает JSONP (JSON with Padding)?",
+    "video": "https://youtu.be/trriSYNrHw4?t=178"
+  },
+  {
+    "id": "web-technologies-035",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое `IndexedDB` в браузере? Преимущества `IndexedDB`?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=653"
+  },
+  {
+    "id": "web-technologies-036",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое History API в браузере?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=352"
+  },
+  {
+    "id": "web-technologies-037",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое Web Workers?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=811"
+  },
+  {
+    "id": "web-technologies-038",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое ISR (Incremental Static Regeneration)?",
+    "video": "https://youtu.be/Uc378Fmc5vw?t=1043"
+  },
+  {
+    "id": "web-technologies-039",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое прогрессивный рендеринг?",
+    "video": "https://youtu.be/IooJ3P2VUYs?t=26"
+  },
+  {
+    "id": "web-technologies-040",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое PWA (Progressive Web Application)?",
+    "video": "https://youtu.be/XtQPrt8G0n8?t=76"
+  },
+  {
+    "id": "web-technologies-041",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое веб-компоненты и какие технологии в них используются?",
+    "video": "https://youtu.be/G4iYlbilozM?t=704"
+  },
+  {
+    "id": "web-technologies-042",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между адаптивным (Adaptive) и отзывчивым (Responsive) дизайнами?",
+    "video": "https://youtu.be/1eIRTdgzHtw?t=233"
+  },
+  {
+    "id": "web-technologies-043",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Разница между Progressive Enhancement и Graceful Degradation?",
+    "video": "https://youtu.be/rlWgI7AvV18?t=286"
+  },
+  {
+    "id": "web-technologies-044",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Особенности разработки мультиязычных сайтов?",
+    "video": "https://youtu.be/yvOXvZ8aEFo?t=82"
+  },
+  {
+    "id": "web-technologies-045",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое SEO? Для чего оно нужно и как достигается?",
+    "video": "https://youtu.be/Ezrd2uOq-44?t=208"
+  },
+  {
+    "id": "web-technologies-046",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Что такое Composition API? Разница между Composition API и Options API?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=272"
+  },
+  {
+    "id": "web-technologies-047",
+    "topic": "web-technologies",
+    "level": "middle",
+    "question": "Как работает поиск DNS (Domain Name System lookup)?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=382"
+  },
+  {
+    "id": "web-technologies-048",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Как работает мультиплексирование в HTTP/2?",
+    "video": "https://youtu.be/-mWa7erZu64?t=378"
+  },
+  {
+    "id": "web-technologies-049",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое HTTP/3? Особенности HTTP/3?",
+    "video": "https://youtu.be/Tx5ABBxYs-Y?t=415"
+  },
+  {
+    "id": "web-technologies-050",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое модель зрелости Ричардсона?",
+    "video": "https://youtu.be/-mWa7erZu64?t=30"
+  },
+  {
+    "id": "web-technologies-051",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Основные уровни модели зрелости Ричардсона?",
+    "video": "https://youtu.be/-mWa7erZu64?t=73"
+  },
+  {
+    "id": "web-technologies-052",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Разница между Long-Polling, WebSockets и Server-Sent Events?",
+    "video": "https://youtu.be/xZLxdts7ZW4?t=98"
+  },
+  {
+    "id": "web-technologies-053",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое Server push? Как он улучшает производительность страниц?",
+    "video": "https://youtu.be/NxPUaFAIyL0?t=353"
+  },
+  {
+    "id": "web-technologies-054",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое Service Workers?",
+    "video": "https://youtu.be/V-m0sQ-hW58?t=727"
+  },
+  {
+    "id": "web-technologies-055",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое Web Worklet?",
+    "video": "https://youtu.be/__neFkxAO9s?t=521"
+  },
+  {
+    "id": "web-technologies-056",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Разница между gRPC и REST (Representational State Transfer)?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=27"
+  },
+  {
+    "id": "web-technologies-057",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое WebRTC (Web Real-Time Communication)?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=116"
+  },
+  {
+    "id": "web-technologies-058",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое WASM (WebAssembly)?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=161"
+  },
+  {
+    "id": "web-technologies-059",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое QUIC-протокол?",
+    "video": "https://youtu.be/zqTSZCbgUI4?t=216"
+  },
+  {
+    "id": "web-technologies-060",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Что такое `Cache-Control` заголовок и его директивы?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=440"
+  },
+  {
+    "id": "web-technologies-061",
+    "topic": "web-technologies",
+    "level": "senior",
+    "question": "Как работают SSE (Server-Sent Events) на практике?",
+    "video": "https://youtu.be/L0fhVDXVQQM?t=512"
+  }
+]

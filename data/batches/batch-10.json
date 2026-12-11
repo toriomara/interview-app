@@ -1,0 +1,102 @@
+[
+ {
+  "id": "html-063",
+  "question": "Что такое и зачем нужен атрибут `rel=\"nofollow\"` в HTML?"
+ },
+ {
+  "id": "html-064",
+  "question": "Что такое ApplicationCache в HTML5?"
+ },
+ {
+  "id": "html-065",
+  "question": "Способы улучшения производительности веб-страницы при использовании HTML?"
+ },
+ {
+  "id": "html-066",
+  "question": "Как работает атрибут `loading=\"lazy\"` у изображений?"
+ },
+ {
+  "id": "html-067",
+  "question": "Что такое категории контента в HTML5?"
+ },
+ {
+  "id": "html-068",
+  "question": "Какие категории считаются основными категориями контента?"
+ },
+ {
+  "id": "html-069",
+  "question": "Для чего используется атрибут `enterkeyhint`?"
+ },
+ {
+  "id": "html-070",
+  "question": "Для чего используется атрибут `capture`?"
+ },
+ {
+  "id": "html-071",
+  "question": "Для чего используется атрибут `decoding`?"
+ },
+ {
+  "id": "html-072",
+  "question": "Что такое свойство `valueAsNumber`?"
+ },
+ {
+  "id": "html-073",
+  "question": "Что такое `<selectlist />` в HTML?"
+ },
+ {
+  "id": "html-074",
+  "question": "Что такое `popover` API в HTML?"
+ },
+ {
+  "id": "html-075",
+  "question": "Как работает атрибут `fetchpriority`?"
+ },
+ {
+  "id": "html-076",
+  "question": "Как работает атрибут `inert` в HTML?"
+ },
+ {
+  "id": "html-077",
+  "question": "Что такое DSD (Declarative Shadow DOM)?"
+ },
+ {
+  "id": "html-078",
+  "question": "Что такое `blocking=\"render\"` атрибут у скриптов?"
+ },
+ {
+  "id": "js-async-001",
+  "question": "Разница между синхронными и асинхронными функциями?"
+ },
+ {
+  "id": "js-async-002",
+  "question": "Подходы при работе с асинхронным кодом?"
+ },
+ {
+  "id": "js-async-003",
+  "question": "Плюсы и минусы асинхронного программирования в JavaScript?"
+ },
+ {
+  "id": "js-async-004",
+  "question": "Что такое callback-функция? Что такое Callback Hell?"
+ },
+ {
+  "id": "js-async-005",
+  "question": "Проблемы при использовании callback-функций?"
+ },
+ {
+  "id": "js-async-006",
+  "question": "Что такое промисы (Promises)?"
+ },
+ {
+  "id": "js-async-007",
+  "question": "Преимущества использовании промисов вместо колбэков?"
+ },
+ {
+  "id": "js-async-008",
+  "question": "Разница между `Promise.all()`, `Promise.any()` и `Promise.race()`?"
+ },
+ {
+  "id": "js-async-009",
+  "question": "Что такое `async/await`?"
+ }
+]

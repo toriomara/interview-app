@@ -1,0 +1,102 @@
+[
+ {
+  "id": "web-technologies-026",
+  "question": "На каком уровне модели OSI (Open Systems Interconnection) находится HTTP?"
+ },
+ {
+  "id": "web-technologies-027",
+  "question": "Какие этапы происходят после ввода URL в браузере?"
+ },
+ {
+  "id": "web-technologies-028",
+  "question": "Разница между host и domain?"
+ },
+ {
+  "id": "web-technologies-029",
+  "question": "Механизм установки сеанса между клиентом и сервером?"
+ },
+ {
+  "id": "web-technologies-030",
+  "question": "Принципы REST-архитектуры?"
+ },
+ {
+  "id": "web-technologies-031",
+  "question": "Разница между SOAP (Simple Object Access Protocol) и REST (Representational State Transfer) API?"
+ },
+ {
+  "id": "web-technologies-032",
+  "question": "Что такое CDN (Content Delivery Network)?"
+ },
+ {
+  "id": "web-technologies-033",
+  "question": "Что такое WebSocket? В чём принцип его работы?"
+ },
+ {
+  "id": "web-technologies-034",
+  "question": "Как работает JSONP (JSON with Padding)?"
+ },
+ {
+  "id": "web-technologies-035",
+  "question": "Что такое `IndexedDB` в браузере? Преимущества `IndexedDB`?"
+ },
+ {
+  "id": "web-technologies-036",
+  "question": "Что такое History API в браузере?"
+ },
+ {
+  "id": "web-technologies-037",
+  "question": "Что такое Web Workers?"
+ },
+ {
+  "id": "web-technologies-038",
+  "question": "Что такое ISR (Incremental Static Regeneration)?"
+ },
+ {
+  "id": "web-technologies-039",
+  "question": "Что такое прогрессивный рендеринг?"
+ },
+ {
+  "id": "web-technologies-040",
+  "question": "Что такое PWA (Progressive Web Application)?"
+ },
+ {
+  "id": "web-technologies-041",
+  "question": "Что такое веб-компоненты и какие технологии в них используются?"
+ },
+ {
+  "id": "web-technologies-042",
+  "question": "Разница между адаптивным (Adaptive) и отзывчивым (Responsive) дизайнами?"
+ },
+ {
+  "id": "web-technologies-043",
+  "question": "Разница между Progressive Enhancement и Graceful Degradation?"
+ },
+ {
+  "id": "web-technologies-044",
+  "question": "Особенности разработки мультиязычных сайтов?"
+ },
+ {
+  "id": "web-technologies-045",
+  "question": "Что такое SEO? Для чего оно нужно и как достигается?"
+ },
+ {
+  "id": "web-technologies-046",
+  "question": "Что такое Composition API? Разница между Composition API и Options API?"
+ },
+ {
+  "id": "web-technologies-047",
+  "question": "Как работает поиск DNS (Domain Name System lookup)?"
+ },
+ {
+  "id": "web-technologies-048",
+  "question": "Как работает мультиплексирование в HTTP/2?"
+ },
+ {
+  "id": "web-technologies-049",
+  "question": "Что такое HTTP/3? Особенности HTTP/3?"
+ },
+ {
+  "id": "web-technologies-050",
+  "question": "Что такое модель зрелости Ричардсона?"
+ }
+]

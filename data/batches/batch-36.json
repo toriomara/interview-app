@@ -1,0 +1,46 @@
+[
+ {
+  "id": "web-technologies-051",
+  "question": "Основные уровни модели зрелости Ричардсона?"
+ },
+ {
+  "id": "web-technologies-052",
+  "question": "Разница между Long-Polling, WebSockets и Server-Sent Events?"
+ },
+ {
+  "id": "web-technologies-053",
+  "question": "Что такое Server push? Как он улучшает производительность страниц?"
+ },
+ {
+  "id": "web-technologies-054",
+  "question": "Что такое Service Workers?"
+ },
+ {
+  "id": "web-technologies-055",
+  "question": "Что такое Web Worklet?"
+ },
+ {
+  "id": "web-technologies-056",
+  "question": "Разница между gRPC и REST (Representational State Transfer)?"
+ },
+ {
+  "id": "web-technologies-057",
+  "question": "Что такое WebRTC (Web Real-Time Communication)?"
+ },
+ {
+  "id": "web-technologies-058",
+  "question": "Что такое WASM (WebAssembly)?"
+ },
+ {
+  "id": "web-technologies-059",
+  "question": "Что такое QUIC-протокол?"
+ },
+ {
+  "id": "web-technologies-060",
+  "question": "Что такое `Cache-Control` заголовок и его директивы?"
+ },
+ {
+  "id": "web-technologies-061",
+  "question": "Как работают SSE (Server-Sent Events) на практике?"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "react-026",
+  "question": "Разница между контролируемым (Controlled) и неконтролируемым (Uncontrolled) компонентами в React?"
+ },
+ {
+  "id": "react-027",
+  "question": "Как в React реализовать двустороннее связывание данных?"
+ },
+ {
+  "id": "react-028",
+  "question": "Разница между React Router и обычной маршрутизацией?"
+ },
+ {
+  "id": "react-029",
+  "question": "Разница между `React` и `ReactDOM`?"
+ },
+ {
+  "id": "react-030",
+  "question": "Разница между компонентом и контейнером?"
+ },
+ {
+  "id": "react-031",
+  "question": "Разница между рендерингом и монтированием?"
+ },
+ {
+  "id": "react-032",
+  "question": "Как React обрабатывает или ограничивает использование пропсов определенного типа?"
+ },
+ {
+  "id": "react-033",
+  "question": "Что такое обратный поток данных в React?"
+ },
+ {
+  "id": "react-034",
+  "question": "Разница между теневым (Shadow DOM) и виртуальным (Virtual DOM) домом?"
+ },
+ {
+  "id": "react-035",
+  "question": "Недостатки хуков?"
+ },
+ {
+  "id": "react-036",
+  "question": "Разница между `useEffect()` и `componentDidMount()`?"
+ },
+ {
+  "id": "react-037",
+  "question": "Расскажите о хуках `useCallback()`, `useMemo()`, `useImperativeHandle()`, `useLayoutEffect()`?"
+ },
+ {
+  "id": "react-038",
+  "question": "Что такое `useReducer()`?"
+ },
+ {
+  "id": "react-039",
+  "question": "Разница между `memo()` и `useMemo()`?"
+ },
+ {
+  "id": "react-040",
+  "question": "Зачем в `setState()` нужно передавать функцию?"
+ },
+ {
+  "id": "react-041",
+  "question": "Что делает метод `shouldComponentUpdate()`?"
+ },
+ {
+  "id": "react-042",
+  "question": "Что такое `PureComponent`?"
+ },
+ {
+  "id": "react-043",
+  "question": "Что такое компонент высшего порядка (Higher-order component, HOC)?"
+ },
+ {
+  "id": "react-044",
+  "question": "Что такое компонент-переключатель (Switching component)?"
+ },
+ {
+  "id": "react-045",
+  "question": "Какие типы данных может возвращать `render`?"
+ },
+ {
+  "id": "react-046",
+  "question": "Разница между `createElement()` и `cloneElement()`?"
+ },
+ {
+  "id": "react-047",
+  "question": "Что такое портал (`Portal`)?"
+ },
+ {
+  "id": "react-048",
+  "question": "Что такое строгий режим в React? Его преимущества?"
+ },
+ {
+  "id": "react-049",
+  "question": "Что такое предохранители (Error boundaries)?"
+ },
+ {
+  "id": "react-050",
+  "question": "Что такое \"ленивая\" (Lazy) функция?"
+ }
+]

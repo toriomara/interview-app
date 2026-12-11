@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-async-010",
+  "question": "Как выполнить несколько асинхронных операций последовательно?"
+ },
+ {
+  "id": "js-async-011",
+  "question": "Что такое AJAX (Asynchronous JavaScript and XML)?"
+ },
+ {
+  "id": "js-async-012",
+  "question": "Плюсы и минусы использования AJAX (Asynchronous JavaScript and XML)?"
+ },
+ {
+  "id": "js-async-013",
+  "question": "Что такое `fetch()`? Как работает функция `fetch()`?"
+ },
+ {
+  "id": "js-async-014",
+  "question": "Что такое JSON в JavaScript? Как его можно использовать?"
+ },
+ {
+  "id": "js-async-015",
+  "question": "Какие есть состояния у промисов?"
+ },
+ {
+  "id": "js-async-016",
+  "question": "Что такое цикл событий (Event loop) и как он работает?"
+ },
+ {
+  "id": "js-async-017",
+  "question": "Разница между микро и макрозадачами в event loop?"
+ },
+ {
+  "id": "js-async-018",
+  "question": "Как работает `setTimeout()` с нулевым таймером (0 ms)?"
+ },
+ {
+  "id": "js-async-019",
+  "question": "Расскажите про статический метод `Promise.allSettled()`?"
+ },
+ {
+  "id": "js-async-020",
+  "question": "Что делает `Promise.finally()`? Сценарий его применения?"
+ },
+ {
+  "id": "js-async-021",
+  "question": "Какие проблемы может вызвать неправильное использование асинхронности в JavaScript?"
+ },
+ {
+  "id": "js-async-022",
+  "question": "Что такое `AbortController`? Как его использовать?"
+ },
+ {
+  "id": "js-async-023",
+  "question": "Разница между параллельным и конкурентным выполнением?"
+ },
+ {
+  "id": "js-async-024",
+  "question": "Разница между `setTimeout()` и `setInterval()` с точки зрения Event Loop?"
+ },
+ {
+  "id": "js-async-025",
+  "question": "Что такое `Promise.withResolvers()`?"
+ },
+ {
+  "id": "js-async-026",
+  "question": "Расскажите о `queueMicrotask()`?"
+ },
+ {
+  "id": "js-async-027",
+  "question": "Что такое асинхронный итератор (`AsyncIterator`)?"
+ },
+ {
+  "id": "js-async-028",
+  "question": "Как работает `ReadableStream`?"
+ },
+ {
+  "id": "js-async-029",
+  "question": "Что такое scheduler API в браузере?"
+ },
+ {
+  "id": "js-browser-001",
+  "question": "Что такое DOM?"
+ },
+ {
+  "id": "js-browser-002",
+  "question": "Типы узлов DOM-дерева?"
+ },
+ {
+  "id": "js-browser-003",
+  "question": "Свойства для перемещения по DOM-дереву?"
+ },
+ {
+  "id": "js-browser-004",
+  "question": "Методы поиска элементов в DOM?"
+ },
+ {
+  "id": "js-browser-005",
+  "question": "Разница между `HTMLCollection` и `NodeList`?"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-core-093",
+  "question": "Как работает контекст выполнения (Execution context) в JavaScript?"
+ },
+ {
+  "id": "js-core-094",
+  "question": "Назовите основные типы утечек памяти в JavaScript?"
+ },
+ {
+  "id": "js-core-095",
+  "question": "Что такое `WeakRef`?"
+ },
+ {
+  "id": "js-core-096",
+  "question": "Как работает `FinalizationRegistry`?"
+ },
+ {
+  "id": "js-core-097",
+  "question": "Что такое `Atomics` и `SharedArrayBuffer`?"
+ },
+ {
+  "id": "js-ecmascript-001",
+  "question": "Что такое ECMAScript? Разница между ECMAScript и JavaScript?"
+ },
+ {
+  "id": "js-ecmascript-002",
+  "question": "Разница между `let`, `const` и `var`?"
+ },
+ {
+  "id": "js-ecmascript-003",
+  "question": "Можно ли изменить значение определённое через `const`?"
+ },
+ {
+  "id": "js-ecmascript-004",
+  "question": "Что такое временная мёртвая зона (Temporal dead zone)?"
+ },
+ {
+  "id": "js-ecmascript-005",
+  "question": "Разница между обычными функциями и стрелочными?"
+ },
+ {
+  "id": "js-ecmascript-006",
+  "question": "Что такое ES6-модули?"
+ },
+ {
+  "id": "js-ecmascript-007",
+  "question": "Разница между Rest и Spread операторами?"
+ },
+ {
+  "id": "js-ecmascript-008",
+  "question": "Что такое деструктуризация?"
+ },
+ {
+  "id": "js-ecmascript-009",
+  "question": "Что такое шаблонные литералы (Template literals)?"
+ },
+ {
+  "id": "js-ecmascript-010",
+  "question": "Как работают дефолтные параметры в ES6?"
+ },
+ {
+  "id": "js-ecmascript-011",
+  "question": "Что такое оператор нулевого слияния (`??`)?"
+ },
+ {
+  "id": "js-ecmascript-012",
+  "question": "Разница между оператором нулевого слияния (`??`) и оператором \"ИЛИ\" (`||`)?"
+ },
+ {
+  "id": "js-ecmascript-013",
+  "question": "Расскажите об операторе Optional Chaining (`?.`)?"
+ },
+ {
+  "id": "js-ecmascript-014",
+  "question": "Назовите основные методы и свойства работы с коллекцией `Map`?"
+ },
+ {
+  "id": "js-ecmascript-015",
+  "question": "Назовите основные методы и свойства работы с коллекцией `Set`?"
+ },
+ {
+  "id": "js-ecmascript-016",
+  "question": "Как осуществить перебор элементов в коллекциях `Map` и `Set`?"
+ },
+ {
+  "id": "js-ecmascript-017",
+  "question": "Для чего используется цикл `for...of`?"
+ },
+ {
+  "id": "js-ecmascript-018",
+  "question": "Разница между `for...of` и `for...in`?"
+ },
+ {
+  "id": "js-ecmascript-019",
+  "question": "Разница между методом `Object.freeze()` и `const`?"
+ },
+ {
+  "id": "js-ecmascript-020",
+  "question": "Расскажите о методах `.keys()`, `.values()`, `.entries()`?"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "typescript-037",
+  "question": "Как работают сопоставленные типы (Mapped types)?"
+ },
+ {
+  "id": "typescript-038",
+  "question": "Как работает проверка исчерпываемости (Exhaustiveness checking) в TypeScript?"
+ },
+ {
+  "id": "typescript-039",
+  "question": "Что такое директивы с тремя наклонными чертами (Triple-slash directives), их типы?"
+ },
+ {
+  "id": "typescript-040",
+  "question": "Для чего нужны миксины в TypeScript?"
+ },
+ {
+  "id": "typescript-041",
+  "question": "Где могут быть полезны Conditional Types?"
+ },
+ {
+  "id": "typescript-042",
+  "question": "Как работает infer в условных типах?"
+ },
+ {
+  "id": "typescript-043",
+  "question": "Как работает вариантность (Variance) в TypeScript? Что такое ковариантность и контравариантность?"
+ },
+ {
+  "id": "typescript-044",
+  "question": "Что такое номинальные типы (Branded types)? Зачем они нужны?"
+ },
+ {
+  "id": "vue-001",
+  "question": "Что такое Vue.js?"
+ },
+ {
+  "id": "vue-002",
+  "question": "Перечислите особенности Vue.js?"
+ },
+ {
+  "id": "vue-003",
+  "question": "Перечислите преимущества Vue.js?"
+ },
+ {
+  "id": "vue-004",
+  "question": "Что общего у React и Vue.js?"
+ },
+ {
+  "id": "vue-005",
+  "question": "Что такое SFC (Single-File Component)? Какие проблемы он решает?"
+ },
+ {
+  "id": "vue-006",
+  "question": "Что такое компонент?"
+ },
+ {
+  "id": "vue-007",
+  "question": "Назовите хуки жизненного цикла компонента во Vue.js?"
+ },
+ {
+  "id": "vue-008",
+  "question": "Опишите жизненный цикл компонента во Vue.js?"
+ },
+ {
+  "id": "vue-009",
+  "question": "Что такое пропсы? Типы пропсов?"
+ },
+ {
+  "id": "vue-010",
+  "question": "Разница между локальной и глобальной регистрацией компонента?"
+ },
+ {
+  "id": "vue-011",
+  "question": "Перечислите варианты коммуникации компонентов во Vue.js?"
+ },
+ {
+  "id": "vue-012",
+  "question": "Что такое слот (`<slot>`) во Vue.js?"
+ },
+ {
+  "id": "vue-013",
+  "question": "Что такое вычисляемые свойства?"
+ },
+ {
+  "id": "vue-014",
+  "question": "Что такое условные директивы (Conditional directives)?"
+ },
+ {
+  "id": "vue-015",
+  "question": "Разница между директивами `v-show` и `v-if`?"
+ },
+ {
+  "id": "vue-016",
+  "question": "Какие модификаторы поддерживаются в модели (`v-model`)?"
+ },
+ {
+  "id": "vue-017",
+  "question": "Какие модификаторы событий предоставляет Vue.js?"
+ }
+]

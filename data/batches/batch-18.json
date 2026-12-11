@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-ecmascript-021",
+  "question": "Для чего используется метод `.includes()`?"
+ },
+ {
+  "id": "js-ecmascript-022",
+  "question": "Для чего используются методы `.startsWith()` и `.endsWith()`?"
+ },
+ {
+  "id": "js-ecmascript-023",
+  "question": "Как в JavaScript удалять пробельные символы в начале и в конце строки?"
+ },
+ {
+  "id": "js-ecmascript-024",
+  "question": "Разница между ES6-классами и конструкторами функций?"
+ },
+ {
+  "id": "js-ecmascript-025",
+  "question": "Что такое приватные аксессоры?"
+ },
+ {
+  "id": "js-ecmascript-026",
+  "question": "Что такое символ (`Symbol`) в ES6?"
+ },
+ {
+  "id": "js-ecmascript-027",
+  "question": "Что такое `BigInt` в ES2020 и для чего он используется?"
+ },
+ {
+  "id": "js-ecmascript-028",
+  "question": "Что такое оператор логического присваивания?"
+ },
+ {
+  "id": "js-ecmascript-029",
+  "question": "Что такое `Set`, `Map`, `WeakMap` и `WeakSet`?"
+ },
+ {
+  "id": "js-ecmascript-030",
+  "question": "Что такое итераторы?"
+ },
+ {
+  "id": "js-ecmascript-031",
+  "question": "Для чего используется метод `.fromEntries()`?"
+ },
+ {
+  "id": "js-ecmascript-032",
+  "question": "Для чего используются методы `.flat()` и `.flatMap()`?"
+ },
+ {
+  "id": "js-ecmascript-033",
+  "question": "Для чего используются методы `.padStart()` и `.padEnd()`?"
+ },
+ {
+  "id": "js-ecmascript-034",
+  "question": "Для чего используется метод `.replaceAll()`?"
+ },
+ {
+  "id": "js-ecmascript-035",
+  "question": "Как увеличить читаемость больших чисел?"
+ },
+ {
+  "id": "js-ecmascript-036",
+  "question": "Какие нововведения были представлены в ECMAScript 2021 (ES12)?"
+ },
+ {
+  "id": "js-ecmascript-037",
+  "question": "Что такое структурированное клонирование (`structuredClone()`)?"
+ },
+ {
+  "id": "js-ecmascript-038",
+  "question": "Что такое top-level await?"
+ },
+ {
+  "id": "js-ecmascript-039",
+  "question": "Что такое Temporal API?"
+ },
+ {
+  "id": "js-ecmascript-040",
+  "question": "Что такое Array grouping (`Object.groupBy()`)?"
+ },
+ {
+  "id": "js-ecmascript-041",
+  "question": "Что такое генераторы? Когда стоит использовать генераторы?"
+ },
+ {
+  "id": "js-ecmascript-042",
+  "question": "Для чего используется метод `.getOwnPropertyDescriptors()`?"
+ },
+ {
+  "id": "js-ecmascript-043",
+  "question": "Что такое `Proxy` и `Reflect`?"
+ },
+ {
+  "id": "js-ecmascript-044",
+  "question": "Что такое well-known symbols и зачем они нужны?"
+ },
+ {
+  "id": "js-ecmascript-045",
+  "question": "Что такое Iterator helpers?"
+ }
+]

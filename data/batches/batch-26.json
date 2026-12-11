@@ -1,0 +1,102 @@
+[
+ {
+  "id": "react-076",
+  "question": "Как работает optimistic updates с `useOptimistic()`?"
+ },
+ {
+  "id": "react-077",
+  "question": "Как работает React Compiler (React Forget)?"
+ },
+ {
+  "id": "react-078",
+  "question": "Что такое Tearing в контексте React?"
+ },
+ {
+  "id": "react-079",
+  "question": "Что такое `use()` хук в React 19?"
+ },
+ {
+  "id": "react-080",
+  "question": "Как работают Server Actions в React?"
+ },
+ {
+  "id": "security-001",
+  "question": "Какие основные угрозы безопасности могут возникать на веб-страницах?"
+ },
+ {
+  "id": "security-002",
+  "question": "Разница между идентификацией, аутентификацией, авторизацией?"
+ },
+ {
+  "id": "security-003",
+  "question": "Что такое same-origin policy в контексте JavaScript?"
+ },
+ {
+  "id": "security-004",
+  "question": "Что такое межсайтовый скриптинг (XSS)?"
+ },
+ {
+  "id": "security-005",
+  "question": "Что такое принцип наименьших привилегий (POLP)?"
+ },
+ {
+  "id": "security-006",
+  "question": "Методы повышения безопасности веб-приложений?"
+ },
+ {
+  "id": "security-007",
+  "question": "Виды аутентификации?"
+ },
+ {
+  "id": "security-008",
+  "question": "Что такое токены JWT (JSON Web Token)? Как их можно использовать для аутентификации пользователей?"
+ },
+ {
+  "id": "security-009",
+  "question": "Что такое безопасные (Secure) и `HttpOnly` cookies?"
+ },
+ {
+  "id": "security-010",
+  "question": "Какие меры безопасности следует принять при работе с cookie на стороне клиента?"
+ },
+ {
+  "id": "security-011",
+  "question": "Лучшие практики при работе с веб-хранилищем?"
+ },
+ {
+  "id": "security-012",
+  "question": "Что такое SSL/TLS (Secure Sockets Layer/Transport Layer Security)? Зачем они используются в веб-разработке?"
+ },
+ {
+  "id": "security-013",
+  "question": "Что такое CORS (Cross-Origin Resource Sharing)?"
+ },
+ {
+  "id": "security-014",
+  "question": "Подходы для междоменных запросов в JavaScript?"
+ },
+ {
+  "id": "security-015",
+  "question": "Как можно защищаться от межсайтового скриптинга (XSS)?"
+ },
+ {
+  "id": "security-016",
+  "question": "Как можно защищаться от CSRF-атак (Cross-Site Request Forgery)?"
+ },
+ {
+  "id": "security-017",
+  "question": "Как можно защититься от кликджекинг-атак (Clickjacking)?"
+ },
+ {
+  "id": "security-018",
+  "question": "Разница между обфускацией и минификацией кода?"
+ },
+ {
+  "id": "security-019",
+  "question": "Какие настройки сервера требуются для CORS (Cross-Origin Resource Sharing)?"
+ },
+ {
+  "id": "security-020",
+  "question": "Как реализуется авторизация на фронтенде?"
+ }
+]

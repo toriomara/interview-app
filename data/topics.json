@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "accessibility",
+    "title": "♿ Accessibility"
+  },
+  {
+    "slug": "angular",
+    "title": "🅰️ Angular"
+  },
+  {
+    "slug": "architecture",
+    "title": "🏛️ Architecture"
+  },
+  {
+    "slug": "browser-rendering",
+    "title": "🖥️ Browser Rendering"
+  },
+  {
+    "slug": "css",
+    "title": "🎨 CSS"
+  },
+  {
+    "slug": "html",
+    "title": "📑 HTML"
+  },
+  {
+    "slug": "js-async",
+    "title": "⛓️‍💥 Async JS"
+  },
+  {
+    "slug": "js-browser",
+    "title": "🧭 JS in Browser"
+  },
+  {
+    "slug": "js-core",
+    "title": "⚙️ JavaScript"
+  },
+  {
+    "slug": "js-ecmascript",
+    "title": "📜 ECMAScript"
+  },
+  {
+    "slug": "node",
+    "title": "🟢 Node.js"
+  },
+  {
+    "slug": "oop-fp",
+    "title": "🧩 OOP & FP"
+  },
+  {
+    "slug": "performance",
+    "title": "🚀 Performance"
+  },
+  {
+    "slug": "practical-tasks",
+    "title": "💡 Practical Tasks"
+  },
+  {
+    "slug": "react",
+    "title": "⚛️ React"
+  },
+  {
+    "slug": "security",
+    "title": "🔒 Security"
+  },
+  {
+    "slug": "soft-skills",
+    "title": "🤝 Soft Skills"
+  },
+  {
+    "slug": "state-management",
+    "title": "📦 State Management"
+  },
+  {
+    "slug": "testing",
+    "title": "🪲 Testing"
+  },
+  {
+    "slug": "tools",
+    "title": "🛠️ Tools"
+  },
+  {
+    "slug": "typescript",
+    "title": "💎 TypeScript"
+  },
+  {
+    "slug": "vue",
+    "title": "✳️ Vue.js"
+  },
+  {
+    "slug": "web-technologies",
+    "title": "🌐 Web Technologies"
+  }
+]

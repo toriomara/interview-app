@@ -1,0 +1,102 @@
+[
+ {
+  "id": "accessibility-026",
+  "question": "Что такое live regions в ARIA (Accessible Rich Internet Applications)?"
+ },
+ {
+  "id": "angular-001",
+  "question": "Что такое Angular?"
+ },
+ {
+  "id": "angular-002",
+  "question": "Разница между AngularJS и Angular?"
+ },
+ {
+  "id": "angular-003",
+  "question": "Назовите плюсы использования Angular?"
+ },
+ {
+  "id": "angular-004",
+  "question": "Назовите минусы использования Angular?"
+ },
+ {
+  "id": "angular-005",
+  "question": "Назовите ключевые компоненты Angular?"
+ },
+ {
+  "id": "angular-006",
+  "question": "Методы жизненного цикла Angular компонента?"
+ },
+ {
+  "id": "angular-007",
+  "question": "Разница между `constructor` и `ngOnInit()`?"
+ },
+ {
+  "id": "angular-008",
+  "question": "Разница между компонентом и модулем в Angular?"
+ },
+ {
+  "id": "angular-009",
+  "question": "Разница между компонентом и директивой?"
+ },
+ {
+  "id": "angular-010",
+  "question": "Как передать данные из дочернего компонента в родительский?"
+ },
+ {
+  "id": "angular-011",
+  "question": "Что такое template variable? Как её использовать?"
+ },
+ {
+  "id": "angular-012",
+  "question": "Что такое Data Binding в Angular?"
+ },
+ {
+  "id": "angular-013",
+  "question": "Основные формы привязки данных в Angular?"
+ },
+ {
+  "id": "angular-014",
+  "question": "Что такое интерполяция в Angular?"
+ },
+ {
+  "id": "angular-015",
+  "question": "Что такое директивы в Angular?"
+ },
+ {
+  "id": "angular-016",
+  "question": "Что такое внедрение зависимостей (Dependency injection) в Angular?"
+ },
+ {
+  "id": "angular-017",
+  "question": "Как внедрить сервис в Angular приложение?"
+ },
+ {
+  "id": "angular-018",
+  "question": "Что такое роутинг и как его создать в Angular?"
+ },
+ {
+  "id": "angular-019",
+  "question": "Что такое `HttpClient`, перечислите его преимущества?"
+ },
+ {
+  "id": "angular-020",
+  "question": "Разница между умным и презентационным компонентами?"
+ },
+ {
+  "id": "angular-021",
+  "question": "Разница между `@ViewChild()` и `@ContentChild()`?"
+ },
+ {
+  "id": "angular-022",
+  "question": "Что такое View Encapsulation?"
+ },
+ {
+  "id": "angular-023",
+  "question": "Для чего нужны директивы `<ng-template>`, `<ng-container>`, `<ng-content>`?"
+ },
+ {
+  "id": "angular-024",
+  "question": "Для чего используется связка `ngFor` и `trackBy`?"
+ }
+]

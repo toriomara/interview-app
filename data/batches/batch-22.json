@@ -1,0 +1,102 @@
+[
+ {
+  "id": "performance-005",
+  "question": "Расскажите о метриках Core Web Vitals?"
+ },
+ {
+  "id": "performance-006",
+  "question": "Способы уменьшения времени загрузки веб-страницы?"
+ },
+ {
+  "id": "performance-007",
+  "question": "Как оптимизировать загрузку изображений для улучшения производительности?"
+ },
+ {
+  "id": "performance-008",
+  "question": "Как реализовать отложенную загрузку изображений?"
+ },
+ {
+  "id": "performance-009",
+  "question": "Методы оптимизации загрузки шрифтов?"
+ },
+ {
+  "id": "performance-010",
+  "question": "Что такое и как работает коэффициент сжатия (Compression ratio) в контексте веб-разработки?"
+ },
+ {
+  "id": "performance-011",
+  "question": "Что такое bundle splitting и как его настроить?"
+ },
+ {
+  "id": "performance-012",
+  "question": "Как работает атрибут sizes для оптимизации загрузки изображений?"
+ },
+ {
+  "id": "performance-013",
+  "question": "Разница между `preload`, `prefetch`, `preconnect` и `prerender`?"
+ },
+ {
+  "id": "performance-014",
+  "question": "Для чего нужен паттерн PRPL (Push, Render, Pre-cache, Lazy-load)?"
+ },
+ {
+  "id": "performance-015",
+  "question": "Что такое TTI (Time to Interactive)? Как его измерить и улучшить?"
+ },
+ {
+  "id": "performance-016",
+  "question": "Что такое Back/Forward Cache (bfcache)?"
+ },
+ {
+  "id": "performance-017",
+  "question": "Как работает `PerformanceObserver` и какие типы записей он поддерживает?"
+ },
+ {
+  "id": "practical-tasks-001",
+  "question": "Функция проверки палиндрома?"
+ },
+ {
+  "id": "practical-tasks-002",
+  "question": "Функция поиска самого короткого слова?"
+ },
+ {
+  "id": "practical-tasks-003",
+  "question": "Функция создания инициалов?"
+ },
+ {
+  "id": "practical-tasks-004",
+  "question": "Функция суммирования всех цифр числа?"
+ },
+ {
+  "id": "practical-tasks-005",
+  "question": "Функция поиска минимального и максимального значений в массиве?"
+ },
+ {
+  "id": "practical-tasks-006",
+  "question": "Функция создания набора дубликатов символов строки?"
+ },
+ {
+  "id": "practical-tasks-007",
+  "question": "Функция возврата индексов заглавных букв строки?"
+ },
+ {
+  "id": "practical-tasks-008",
+  "question": "Функция вывода чисел от 1 до n (n - передаваемый аргумент)"
+ },
+ {
+  "id": "practical-tasks-009",
+  "question": "Функция возврата уникальных значений из нескольких массивов?"
+ },
+ {
+  "id": "practical-tasks-010",
+  "question": "Функция форматирования цифр в телефонный номер?"
+ },
+ {
+  "id": "practical-tasks-011",
+  "question": "Функция поиска гласных букв в строке?"
+ },
+ {
+  "id": "practical-tasks-012",
+  "question": "Функция трансформации букв в заглавный регистр?"
+ }
+]

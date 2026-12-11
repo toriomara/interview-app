@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-browser-006",
+  "question": "Разница между `.innerHTML` и `.outerHTML`?"
+ },
+ {
+  "id": "js-browser-007",
+  "question": "Как динамически добавить элемент на HTML-страницу?"
+ },
+ {
+  "id": "js-browser-008",
+  "question": "Виды событий в JavaScript?"
+ },
+ {
+  "id": "js-browser-009",
+  "question": "Как добавить обработчик события на DOM-элемент?"
+ },
+ {
+  "id": "js-browser-010",
+  "question": "Как удалить обработчик события с DOM-элемента?"
+ },
+ {
+  "id": "js-browser-011",
+  "question": "Что такое распространение события (Event propagation)?"
+ },
+ {
+  "id": "js-browser-012",
+  "question": "Что такое делегирование событий (Event delegation)?"
+ },
+ {
+  "id": "js-browser-013",
+  "question": "Разница между `e.preventDefault()` и `e.stopPropagation()`?"
+ },
+ {
+  "id": "js-browser-014",
+  "question": "Разница между `event.target` и `event.currentTarget`?"
+ },
+ {
+  "id": "js-browser-015",
+  "question": "Разница между событиями `input` и `change`?"
+ },
+ {
+  "id": "js-browser-016",
+  "question": "Разница между событиями `load` и `DOMContentLoaded`?"
+ },
+ {
+  "id": "js-browser-017",
+  "question": "Для чего используется метод `.focus()`?"
+ },
+ {
+  "id": "js-browser-018",
+  "question": "Разница между attribute и property у DOM-элементов?"
+ },
+ {
+  "id": "js-browser-019",
+  "question": "Сколько аргументов принимает `.addEventListener()`?"
+ },
+ {
+  "id": "js-browser-020",
+  "question": "Разница между `.stopPropagation()` и `.stopImmediatePropagation()`?"
+ },
+ {
+  "id": "js-browser-021",
+  "question": "Как узнать об использовании метода `event.preventDefault()`?"
+ },
+ {
+  "id": "js-browser-022",
+  "question": "Как можно создавать пользовательское событие (Custom events) в JavaScript?"
+ },
+ {
+  "id": "js-browser-023",
+  "question": "Что такое BOM (Browser Object Model)?"
+ },
+ {
+  "id": "js-browser-024",
+  "question": "Для чего используется свойство `window.navigator`?"
+ },
+ {
+  "id": "js-browser-025",
+  "question": "Какие есть ограничения у `window.close()`?"
+ },
+ {
+  "id": "js-browser-026",
+  "question": "Как использовать media выражения в JavaScript?"
+ },
+ {
+  "id": "js-browser-027",
+  "question": "Расскажите о `URLSearchParams`?"
+ },
+ {
+  "id": "js-browser-028",
+  "question": "Для чего используется свойство `.forms`?"
+ },
+ {
+  "id": "js-browser-029",
+  "question": "Для чего используется свойство `.dataset`?"
+ },
+ {
+  "id": "js-browser-030",
+  "question": "Для чего используется метод `.scrollIntoView()`?"
+ }
+]

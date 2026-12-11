@@ -1,0 +1,102 @@
+[
+ {
+  "id": "architecture-018",
+  "question": "Что такое DDD (Domain-Driven Design)?"
+ },
+ {
+  "id": "architecture-019",
+  "question": "Что такое BFF (Backend for Frontend)?"
+ },
+ {
+  "id": "architecture-020",
+  "question": "Что такое Micro Frontends? Подходы к реализации?"
+ },
+ {
+  "id": "architecture-021",
+  "question": "Что такое EDA (Event-Driven Architecture)?"
+ },
+ {
+  "id": "architecture-022",
+  "question": "Что такое CQRS (Command Query Responsibility Segregation) и как он применяется?"
+ },
+ {
+  "id": "architecture-023",
+  "question": "Что такое FSD (Feature Sliced Design)?"
+ },
+ {
+  "id": "architecture-024",
+  "question": "Какие паттерны разработки вы бы рекомендовали для улучшения масштабируемости веб-приложений?"
+ },
+ {
+  "id": "browser-rendering-001",
+  "question": "Назовите критические этапы рендеринга (Critical rendering path)?"
+ },
+ {
+  "id": "browser-rendering-002",
+  "question": "Разница между layout, painting и compositing?"
+ },
+ {
+  "id": "browser-rendering-003",
+  "question": "Почему важно минимизировать количество reflow и repaint в браузере? Как этого достигнуть?"
+ },
+ {
+  "id": "browser-rendering-004",
+  "question": "Расскажите о `IntersectionObserver`?"
+ },
+ {
+  "id": "browser-rendering-005",
+  "question": "Расскажите о методе `requestAnimationFrame()`?"
+ },
+ {
+  "id": "browser-rendering-006",
+  "question": "Расскажите про координаты в браузере?"
+ },
+ {
+  "id": "browser-rendering-007",
+  "question": "Разница между \"Render Blocking\" и \"Layout Thrashing\"?"
+ },
+ {
+  "id": "css-001",
+  "question": "Что такое CSS? И для чего он используется?"
+ },
+ {
+  "id": "css-002",
+  "question": "Что такое CSS-правило?"
+ },
+ {
+  "id": "css-003",
+  "question": "Варианты добавления CSS-стилей на страницу?"
+ },
+ {
+  "id": "css-004",
+  "question": "Как работают каскадность и наследование в CSS?"
+ },
+ {
+  "id": "css-005",
+  "question": "Что такое селектор? И какие селекторы существуют?"
+ },
+ {
+  "id": "css-006",
+  "question": "Что такое специфичность селектора? Как считать вес селектора?"
+ },
+ {
+  "id": "css-007",
+  "question": "Что такое перечисление селекторов?"
+ },
+ {
+  "id": "css-008",
+  "question": "Разница между классом и идентификатором в CSS?"
+ },
+ {
+  "id": "css-009",
+  "question": "Что такое псевдоэлементы? И для чего они используются?"
+ },
+ {
+  "id": "css-010",
+  "question": "Разница между псевдоклассами и псевдоэлементами?"
+ },
+ {
+  "id": "css-011",
+  "question": "Для чего используется псевдокласс `:invalid`?"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "angular-050",
+  "question": "Приведите хороший пример использования `NgZone` сервиса?"
+ },
+ {
+  "id": "angular-051",
+  "question": "Почему импортировать сервис из SharedModule в lazy loaded модуль считается плохой практикой?"
+ },
+ {
+  "id": "angular-052",
+  "question": "Жизненный цикл в Angular Router?"
+ },
+ {
+  "id": "angular-053",
+  "question": "Разница между `BehaviorSubject`, `ReplaySubject` и `AsyncSubject`?"
+ },
+ {
+  "id": "angular-054",
+  "question": "Как улучшить производительность Angular приложения?"
+ },
+ {
+  "id": "angular-055",
+  "question": "Преимущества использования сервис-воркеров в Angular приложении?"
+ },
+ {
+  "id": "angular-056",
+  "question": "Что такое платформа в Angular?"
+ },
+ {
+  "id": "angular-057",
+  "question": "Лучшие практики безопасности в Angular?"
+ },
+ {
+  "id": "architecture-001",
+  "question": "Что такое MVC (Model-View-Controller)?"
+ },
+ {
+  "id": "architecture-002",
+  "question": "Разница между однонаправленным потоком данных и двусторонней связью данных?"
+ },
+ {
+  "id": "architecture-003",
+  "question": "Что такое MVVM (Model-View-ViewModel)?"
+ },
+ {
+  "id": "architecture-004",
+  "question": "Что такое MVP (Model-View-Presenter)?"
+ },
+ {
+  "id": "architecture-005",
+  "question": "Разница между монолитной и микросервисной архитектурами?"
+ },
+ {
+  "id": "architecture-006",
+  "question": "Плюсы и минусы монолитной и микросервисной архитектур?"
+ },
+ {
+  "id": "architecture-007",
+  "question": "Что такое \"Server-less\" архитектура?"
+ },
+ {
+  "id": "architecture-008",
+  "question": "Что такое Flux?"
+ },
+ {
+  "id": "architecture-009",
+  "question": "Что такое Inversion of control?"
+ },
+ {
+  "id": "architecture-010",
+  "question": "Что такое Dependency injection?"
+ },
+ {
+  "id": "architecture-011",
+  "question": "Что такое Declarative UI? Какие фреймворки поддерживают этот подход?"
+ },
+ {
+  "id": "architecture-012",
+  "question": "Разница между горизонтальным и вертикальным масштабированием?"
+ },
+ {
+  "id": "architecture-013",
+  "question": "Что такое гексагональная архитектура (Hexagonal architecture)?"
+ },
+ {
+  "id": "architecture-014",
+  "question": "Разница между оркестрацией (Orchestration) и хореографией (Choreography) в микросервисах?"
+ },
+ {
+  "id": "architecture-015",
+  "question": "Недостатки паттерна MVW (Model-View-Whatever)?"
+ },
+ {
+  "id": "architecture-016",
+  "question": "Виды архитектур приложений и их основные идеи?"
+ },
+ {
+  "id": "architecture-017",
+  "question": "Всегда ли в сервис-ориентированной архитектуре (SOA) используется шина данных?"
+ }
+]

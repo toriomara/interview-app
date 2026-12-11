@@ -1,0 +1,102 @@
+[
+ {
+  "id": "soft-skills-007",
+  "question": "Методологии разработки ПО?"
+ },
+ {
+  "id": "soft-skills-008",
+  "question": "Разница между POC (Proof of Concept), Prototype и MVP (Minimum Viable Product)?"
+ },
+ {
+  "id": "soft-skills-009",
+  "question": "Разница между DoD (Definition of Done) и DoR (Definition of Ready)?"
+ },
+ {
+  "id": "soft-skills-010",
+  "question": "Почему критерии DoD (Definition of Done) и DoR (Definition of Ready) важны для проекта?"
+ },
+ {
+  "id": "soft-skills-011",
+  "question": "Что такое технический долг?"
+ },
+ {
+  "id": "soft-skills-012",
+  "question": "Какие подходы к оформлению кода и документированию вы считаете лучшими для JavaScript проектов?"
+ },
+ {
+  "id": "soft-skills-013",
+  "question": "Опишите суть методологии GitFlow?"
+ },
+ {
+  "id": "soft-skills-014",
+  "question": "Как оценивается сложность задач и планируются сроки их выполнения?"
+ },
+ {
+  "id": "soft-skills-015",
+  "question": "Основные виды документаций в проекте?"
+ },
+ {
+  "id": "soft-skills-016",
+  "question": "Что такое эстимация (Estimation)? Какие техники оценки задач вы знаете?"
+ },
+ {
+  "id": "soft-skills-017",
+  "question": "Как проводить эффективное code review?"
+ },
+ {
+  "id": "soft-skills-018",
+  "question": "Кто такой стейкхолдер (Stakeholder)? Расскажите о матрице RACI (Responsible, Accountable, Consulted, Informed)?"
+ },
+ {
+  "id": "soft-skills-019",
+  "question": "Разница между менторингом и коучингом?"
+ },
+ {
+  "id": "soft-skills-020",
+  "question": "Как приоритизировать эпики и истории (Story)?"
+ },
+ {
+  "id": "state-management-001",
+  "question": "Что такое Redux? Ключевые принципы Redux?"
+ },
+ {
+  "id": "state-management-002",
+  "question": "Ключевые концепции Redux?"
+ },
+ {
+  "id": "state-management-003",
+  "question": "Что такое \"единственный источник истины\" (Single source of truth)?"
+ },
+ {
+  "id": "state-management-004",
+  "question": "Что такое редьюсер (Reducer)?"
+ },
+ {
+  "id": "state-management-005",
+  "question": "Как выглядит поток данных в Redux-приложении?"
+ },
+ {
+  "id": "state-management-006",
+  "question": "Разница между React State и Redux State?"
+ },
+ {
+  "id": "state-management-007",
+  "question": "Разница между Redux и Flux?"
+ },
+ {
+  "id": "state-management-008",
+  "question": "Плюсы и минусы Redux?"
+ },
+ {
+  "id": "state-management-009",
+  "question": "Какие библиотеки для управления состоянием вы знаете, кроме Redux?"
+ },
+ {
+  "id": "state-management-010",
+  "question": "Разница между Vuex и Redux?"
+ },
+ {
+  "id": "state-management-011",
+  "question": "Разница между Zustand и Redux?"
+ }
+]

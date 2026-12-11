@@ -1,0 +1,102 @@
+[
+ {
+  "id": "web-technologies-001",
+  "question": "Что такое HTTP?"
+ },
+ {
+  "id": "web-technologies-002",
+  "question": "Из чего состоит HTTP-запрос?"
+ },
+ {
+  "id": "web-technologies-003",
+  "question": "Какие методы может иметь HTTP-запрос?"
+ },
+ {
+  "id": "web-technologies-004",
+  "question": "Разница между `GET` и `POST` запросами?"
+ },
+ {
+  "id": "web-technologies-005",
+  "question": "Разница между HTTP и HTTPS?"
+ },
+ {
+  "id": "web-technologies-006",
+  "question": "Что такое HTTP cookie? Для чего они используются?"
+ },
+ {
+  "id": "web-technologies-007",
+  "question": "Что такое IP-адрес?"
+ },
+ {
+  "id": "web-technologies-008",
+  "question": "Разница между URI (Uniform Resource Identifier) и URL?"
+ },
+ {
+  "id": "web-technologies-009",
+  "question": "Что такое REST (Representational State Transfer)?"
+ },
+ {
+  "id": "web-technologies-010",
+  "question": "Что такое REST (Representational State Transfer) и RESTful API?"
+ },
+ {
+  "id": "web-technologies-011",
+  "question": "Что такое API?"
+ },
+ {
+  "id": "web-technologies-012",
+  "question": "Разница между JSON и XML?"
+ },
+ {
+  "id": "web-technologies-013",
+  "question": "Что такое веб-хранилище (Web storage)?"
+ },
+ {
+  "id": "web-technologies-014",
+  "question": "Разница между `cookie`, `sessionStorage` и `localStorage`?"
+ },
+ {
+  "id": "web-technologies-015",
+  "question": "Что такое CSR (Client-Side Rendering)?"
+ },
+ {
+  "id": "web-technologies-016",
+  "question": "Что такое SSR (Server-Side Rendering)?"
+ },
+ {
+  "id": "web-technologies-017",
+  "question": "SSR (Server-Side Rendering) и CSR (Client-Side Rendering) плюсы и минусы?"
+ },
+ {
+  "id": "web-technologies-018",
+  "question": "Что такое SSG (Static Site Generation)?"
+ },
+ {
+  "id": "web-technologies-019",
+  "question": "Почему очищать кэш важно? Как это можно сделать?"
+ },
+ {
+  "id": "web-technologies-020",
+  "question": "Что такое кроссбраузерность?"
+ },
+ {
+  "id": "web-technologies-021",
+  "question": "Разница между `PUT` и `POST` запросами?"
+ },
+ {
+  "id": "web-technologies-022",
+  "question": "Разница между HTTP/1 и HTTP/2?"
+ },
+ {
+  "id": "web-technologies-023",
+  "question": "Что такое \"трёхстороннее рукопожатие\" (Triple handshake)?"
+ },
+ {
+  "id": "web-technologies-024",
+  "question": "Разница между протоколами TCP (Transmission Control Protocol) и UDP (User Datagram Protocol)?"
+ },
+ {
+  "id": "web-technologies-025",
+  "question": "Что такое OSI-модель?"
+ }
+]

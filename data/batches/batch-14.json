@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-core-018",
+  "question": "Что такое поднятие (Hoisting)?"
+ },
+ {
+  "id": "js-core-019",
+  "question": "Что такое необъявленная переменная?"
+ },
+ {
+  "id": "js-core-020",
+  "question": "Правила задания имён для переменных и функций в JavaScript?"
+ },
+ {
+  "id": "js-core-021",
+  "question": "Разница между параметром и аргументом функции?"
+ },
+ {
+  "id": "js-core-022",
+  "question": "Разница между function declaration и function expression?"
+ },
+ {
+  "id": "js-core-023",
+  "question": "Что такое IIFE (Immediately Invoked Function Expression)?"
+ },
+ {
+  "id": "js-core-024",
+  "question": "Что такое псевдомассив `arguments`?"
+ },
+ {
+  "id": "js-core-025",
+  "question": "Что такое функции высшего порядка (Higher order functions)?"
+ },
+ {
+  "id": "js-core-026",
+  "question": "Что такое чистая функция?"
+ },
+ {
+  "id": "js-core-027",
+  "question": "Что обозначает `this` в JavaScript?"
+ },
+ {
+  "id": "js-core-028",
+  "question": "Разница между `.call()`, `.apply()` и `.bind()`?"
+ },
+ {
+  "id": "js-core-029",
+  "question": "Что такое замыкание (Closure)?"
+ },
+ {
+  "id": "js-core-030",
+  "question": "Как в JavaScript создать объект?"
+ },
+ {
+  "id": "js-core-031",
+  "question": "Для чего используется ключевое слово `new`?"
+ },
+ {
+  "id": "js-core-032",
+  "question": "Типы объектов JavaScript?"
+ },
+ {
+  "id": "js-core-033",
+  "question": "Что такое прототип (Prototype) объекта в JavaScript?"
+ },
+ {
+  "id": "js-core-034",
+  "question": "Как определить наличие свойства в объекте?"
+ },
+ {
+  "id": "js-core-035",
+  "question": "Разница между оператором `in` и методом `.hasOwnProperty()`?"
+ },
+ {
+  "id": "js-core-036",
+  "question": "Разница между `typeof` и `instanceof`?"
+ },
+ {
+  "id": "js-core-037",
+  "question": "Почему результат сравнения двух объектов это `false`?"
+ },
+ {
+  "id": "js-core-038",
+  "question": "Методы строк в JavaScript?"
+ },
+ {
+  "id": "js-core-039",
+  "question": "Методы массивов в JavaScript?"
+ },
+ {
+  "id": "js-core-040",
+  "question": "Разница между `.forEach()` и `.map()`?"
+ },
+ {
+  "id": "js-core-041",
+  "question": "Разница между `.some()` и `.every()`?"
+ },
+ {
+  "id": "js-core-042",
+  "question": "Разница между методами `.slice()` и `.splice()`?"
+ }
+]

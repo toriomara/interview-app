@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "highlight.js/styles/github-dark.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f8fafc;
+  --fg: #0f172a;
+}
+.dark {
+  --bg: #0b1120;
+  --fg: #e2e8f0;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+.prose pre {
+  background: #0d1117;
+  border-radius: 0.75rem;
+}
+.prose pre code {
+  background: transparent;
+  padding: 0;
+}
+.prose code::before,
+.prose code::after {
+  content: none;
+}
+.prose :not(pre) > code {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.3rem;
+}

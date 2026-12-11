@@ -1,0 +1,102 @@
+[
+ {
+  "id": "state-management-012",
+  "question": "Разница между Pinia и Vuex?"
+ },
+ {
+  "id": "state-management-013",
+  "question": "Как работает Redux Toolkit? Разница между Redux Toolkit и чистым Redux?"
+ },
+ {
+  "id": "state-management-014",
+  "question": "Что такое MobX и как работает принцип observable/reaction?"
+ },
+ {
+  "id": "testing-001",
+  "question": "Какие бывают виды тестирования?"
+ },
+ {
+  "id": "testing-002",
+  "question": "Что такое White/Black/Grey Box-тестирование?"
+ },
+ {
+  "id": "testing-003",
+  "question": "Что такое Fake в unit тестировании?"
+ },
+ {
+  "id": "testing-004",
+  "question": "Что такое Stub в unit тестировании?"
+ },
+ {
+  "id": "testing-005",
+  "question": "Что такое Mock в unit тестировании?"
+ },
+ {
+  "id": "testing-006",
+  "question": "Разница между Mock и Stub?"
+ },
+ {
+  "id": "testing-007",
+  "question": "Какие инструменты тестирования вы знаете?"
+ },
+ {
+  "id": "testing-008",
+  "question": "Как тестировать асинхронный код?"
+ },
+ {
+  "id": "testing-009",
+  "question": "Что такое Testing Trophy?"
+ },
+ {
+  "id": "testing-010",
+  "question": "Что такое принцип FIRST (Fast, Independent, Repeatable, Self-validating, Timely) в тестировании?"
+ },
+ {
+  "id": "testing-011",
+  "question": "Как можно оценить качество тестирования?"
+ },
+ {
+  "id": "testing-012",
+  "question": "Что такое UI-тестирование? Назовите подходы UI-тестирования?"
+ },
+ {
+  "id": "testing-013",
+  "question": "Что такое snapshot тестирование?"
+ },
+ {
+  "id": "testing-014",
+  "question": "Разница между shallow и mount рендерингом в тестах?"
+ },
+ {
+  "id": "testing-015",
+  "question": "Как тестировать кастомные хуки в React?"
+ },
+ {
+  "id": "testing-016",
+  "question": "Как тестировать компоненты с контекстом (Context)?"
+ },
+ {
+  "id": "testing-017",
+  "question": "Разница между TDD (Test-Driven Development) и BDD (Behavior-Driven Development)?"
+ },
+ {
+  "id": "testing-018",
+  "question": "Что такое Quality Gates?"
+ },
+ {
+  "id": "tools-001",
+  "question": "Какие основные задачи выполняет Webpack при сборке проекта?"
+ },
+ {
+  "id": "tools-002",
+  "question": "Что такое бандл (Bundle)? Как он используется во Frontend разработке?"
+ },
+ {
+  "id": "tools-003",
+  "question": "Что такое Babel? Для чего он используется?"
+ },
+ {
+  "id": "tools-004",
+  "question": "Что такое статический анализ кода?"
+ }
+]

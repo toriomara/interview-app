@@ -1,0 +1,102 @@
+[
+ {
+  "id": "tools-005",
+  "question": "Что такое Git CLI?"
+ },
+ {
+  "id": "tools-006",
+  "question": "Какие проблемы могут возникнуть при работе с Git?"
+ },
+ {
+  "id": "tools-007",
+  "question": "Что такое пулреквест и как его сделать на GitHub?"
+ },
+ {
+  "id": "tools-008",
+  "question": "Разница между `git pull` и `git merge`?"
+ },
+ {
+  "id": "tools-009",
+  "question": "Что такое ESLint и как его настроить?"
+ },
+ {
+  "id": "tools-010",
+  "question": "Как строится работа с системами контроля версий, например Git?"
+ },
+ {
+  "id": "tools-011",
+  "question": "Разница между `git pull` и `git fetch`?"
+ },
+ {
+  "id": "tools-012",
+  "question": "Как работает Webpack? Какие основные концепции в нем существуют?"
+ },
+ {
+  "id": "tools-013",
+  "question": "Что такое tree shaking? Для чего используется tree shaking?"
+ },
+ {
+  "id": "tools-014",
+  "question": "Что такое stylelint? Назовите особенности stylelint?"
+ },
+ {
+  "id": "tools-015",
+  "question": "Как объединить несколько последних коммитов в один?"
+ },
+ {
+  "id": "tools-016",
+  "question": "Разница между Vite и Webpack?"
+ },
+ {
+  "id": "tools-017",
+  "question": "Как работает `git bisect`?"
+ },
+ {
+  "id": "tools-018",
+  "question": "Что такое Module Federation?"
+ },
+ {
+  "id": "typescript-001",
+  "question": "Что такое TypeScript?"
+ },
+ {
+  "id": "typescript-002",
+  "question": "Основные компоненты TypeScript?"
+ },
+ {
+  "id": "typescript-003",
+  "question": "Назовите особенности TypeScript?"
+ },
+ {
+  "id": "typescript-004",
+  "question": "Плюсы использования TypeScript?"
+ },
+ {
+  "id": "typescript-005",
+  "question": "Минусы использования TypeScript?"
+ },
+ {
+  "id": "typescript-006",
+  "question": "Можно ли использовать TypeScript в серверной разработке?"
+ },
+ {
+  "id": "typescript-007",
+  "question": "Типы в TypeScript?"
+ },
+ {
+  "id": "typescript-008",
+  "question": "Разница между типом (`type`) и интерфейсом (`interface`)?"
+ },
+ {
+  "id": "typescript-009",
+  "question": "Разница между типами \"Объединение\" (`|`) и \"Пересечение\" (`&`)?"
+ },
+ {
+  "id": "typescript-010",
+  "question": "Что такое общие типы (`generic`) в TypeScript?"
+ },
+ {
+  "id": "typescript-011",
+  "question": "Что такое утилитарные типы в TypeScript (Utility types)?"
+ }
+]

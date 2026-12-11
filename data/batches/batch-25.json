@@ -1,0 +1,102 @@
+[
+ {
+  "id": "react-051",
+  "question": "Как использовать `React.lazy()` и `React.Suspense` для запуска кода приложения?"
+ },
+ {
+  "id": "react-052",
+  "question": "Что такое синтетические события (SyntheticEvent) в React?"
+ },
+ {
+  "id": "react-053",
+  "question": "Что такое события указателя (Pointer events)?"
+ },
+ {
+  "id": "react-054",
+  "question": "Что такое \"опрос\" (Polling)? Как его реализовать в React?"
+ },
+ {
+  "id": "react-055",
+  "question": "Какие хуки были добавлены в React Router версии 5?"
+ },
+ {
+  "id": "react-056",
+  "question": "Как передавать пропсы в React Router?"
+ },
+ {
+  "id": "react-057",
+  "question": "Техники оптимизации перформанса React?"
+ },
+ {
+  "id": "react-058",
+  "question": "Для чего предназначен метод `registerServiceWorker()` в React?"
+ },
+ {
+  "id": "react-059",
+  "question": "Что такое Reselect и как он работает?"
+ },
+ {
+  "id": "react-060",
+  "question": "Как создать и использовать кастомные хуки (Custom hooks)?"
+ },
+ {
+  "id": "react-061",
+  "question": "Что значит \"статичность массива\" в контексте ключей React?"
+ },
+ {
+  "id": "react-062",
+  "question": "Можно ли хранить в ref данные, помимо ссылок на DOM-элементы?"
+ },
+ {
+  "id": "react-063",
+  "question": "Что такое React Reconciliation?"
+ },
+ {
+  "id": "react-064",
+  "question": "Что такое React Fiber?"
+ },
+ {
+  "id": "react-065",
+  "question": "Назовите основную цель React Fiber?"
+ },
+ {
+  "id": "react-066",
+  "question": "Что такое инверсия наследования (Inheritance inversion)?"
+ },
+ {
+  "id": "react-067",
+  "question": "Что такое распределённый компонент?"
+ },
+ {
+  "id": "react-068",
+  "question": "Что такое \"Hydration\" в контексте серверного рендеринга React-приложений?"
+ },
+ {
+  "id": "react-069",
+  "question": "Лучшие практики безопасности в React?"
+ },
+ {
+  "id": "react-070",
+  "question": "Что такое `ReactDOMServer`?"
+ },
+ {
+  "id": "react-071",
+  "question": "Как изменилась мемоизация в React 19?"
+ },
+ {
+  "id": "react-072",
+  "question": "Как работает алгоритм Fiber?"
+ },
+ {
+  "id": "react-073",
+  "question": "Как работает `useTransition()`?"
+ },
+ {
+  "id": "react-074",
+  "question": "Что такое серверные компоненты в React?"
+ },
+ {
+  "id": "react-075",
+  "question": "Что такое Concurrent Mode в React?"
+ }
+]

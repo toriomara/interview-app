@@ -1,0 +1,102 @@
+[
+ {
+  "id": "angular-025",
+  "question": "Что такое пайп (Pipe) в Angular? Разница между чистыми и нечистыми пайпами?"
+ },
+ {
+  "id": "angular-026",
+  "question": "Что такое Change Detection, как работает механизм Change Detection?"
+ },
+ {
+  "id": "angular-027",
+  "question": "Стратегии обнаружения изменений в Angular?"
+ },
+ {
+  "id": "angular-028",
+  "question": "Принцип работы `ChangeDetectionStrategy.onPush`?"
+ },
+ {
+  "id": "angular-029",
+  "question": "Разница между AOT (Ahead-of-Time) и JIT (Just-in-Time)?"
+ },
+ {
+  "id": "angular-030",
+  "question": "Назовите преимущества AOT-компиляции?"
+ },
+ {
+  "id": "angular-031",
+  "question": "Что такое Shared модуль?"
+ },
+ {
+  "id": "angular-032",
+  "question": "Разница между `declarations`, `providers` и `import` в NgModule?"
+ },
+ {
+  "id": "angular-033",
+  "question": "Типы стратегий загрузки в Angular?"
+ },
+ {
+  "id": "angular-034",
+  "question": "Разница между `RouterModule.forRoot()` и `RouterModule.forChild()`?"
+ },
+ {
+  "id": "angular-035",
+  "question": "Как защитить компонент активируемый через роутер?"
+ },
+ {
+  "id": "angular-036",
+  "question": "Когда нужно использовать стандартные (Template driven), а когда реактивные (Reactive) формы?"
+ },
+ {
+  "id": "angular-037",
+  "question": "Разница между `NgForm`, `FormGroup`, и `FormControl`?"
+ },
+ {
+  "id": "angular-038",
+  "question": "Как сделать компонент для показа сообщений об ошибках?"
+ },
+ {
+  "id": "angular-039",
+  "question": "Что такое реактивное программирование? Как оно используется в Angular?"
+ },
+ {
+  "id": "angular-040",
+  "question": "Разница между `Promise` и `Observable` в Angular?"
+ },
+ {
+  "id": "angular-041",
+  "question": "Разница между `BehaviorSubject` и `Observable`?"
+ },
+ {
+  "id": "angular-042",
+  "question": "Разница между `switchMap()`, `concatMap()` и `mergeMap()`?"
+ },
+ {
+  "id": "angular-043",
+  "question": "Когда нужно использовать `ngrx/store`?"
+ },
+ {
+  "id": "angular-044",
+  "question": "Как можно хранить данные в Angular?"
+ },
+ {
+  "id": "angular-045",
+  "question": "Что такое динамические компоненты в Angular?"
+ },
+ {
+  "id": "angular-046",
+  "question": "Назовите последовательность действий для отображения динамического компонента?"
+ },
+ {
+  "id": "angular-047",
+  "question": "Что такое пользовательский элемент (Custom element)? Как он работает?"
+ },
+ {
+  "id": "angular-048",
+  "question": "Как трансформировать Angular-компоненты в пользовательские элементы?"
+ },
+ {
+  "id": "angular-049",
+  "question": "Что такое `ngZone`?"
+ }
+]

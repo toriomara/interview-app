@@ -1,0 +1,102 @@
+[
+ {
+  "id": "typescript-012",
+  "question": "Что такое сужение типов (Type narrowing)?"
+ },
+ {
+  "id": "typescript-013",
+  "question": "Что такое перечисление (`enum`)?"
+ },
+ {
+  "id": "typescript-014",
+  "question": "Какие элементы ООП поддерживаются в TypeScript?"
+ },
+ {
+  "id": "typescript-015",
+  "question": "Модификаторы доступа в TypeScript?"
+ },
+ {
+  "id": "typescript-016",
+  "question": "Как TypeScript поддерживает необязательные и дефолтные параметры в функции?"
+ },
+ {
+  "id": "typescript-017",
+  "question": "Какие области видимости доступны в TypeScript?"
+ },
+ {
+  "id": "typescript-018",
+  "question": "Как вы отлавливаете ошибки в TypeScript коде?"
+ },
+ {
+  "id": "typescript-019",
+  "question": "Как работает type guards в TypeScript?"
+ },
+ {
+  "id": "typescript-020",
+  "question": "Разница между абстрактным классом (Abstract class) и интерфейсом (Interface)?"
+ },
+ {
+  "id": "typescript-021",
+  "question": "Разница между типами `void`, `never` и `unknown`?"
+ },
+ {
+  "id": "typescript-022",
+  "question": "Разница между `any` и `unknown` в TypeScript?"
+ },
+ {
+  "id": "typescript-023",
+  "question": "Для чего в TypeScript используется `NoImplicitAny`?"
+ },
+ {
+  "id": "typescript-024",
+  "question": "Что такое декораторы в TypeScript?"
+ },
+ {
+  "id": "typescript-025",
+  "question": "Поддерживает ли TypeScript перегрузку функций?"
+ },
+ {
+  "id": "typescript-026",
+  "question": "Разница между внутренним (Internal module) и внешним модулями (External module)?"
+ },
+ {
+  "id": "typescript-027",
+  "question": "Для чего в TypeScript используют ключевое слово `declare`?"
+ },
+ {
+  "id": "typescript-028",
+  "question": "Что такое внешние объявления переменных (Ambient declaration) в TypeScript?"
+ },
+ {
+  "id": "typescript-029",
+  "question": "Что такое `.map` файл, как и зачем его использовать?"
+ },
+ {
+  "id": "typescript-030",
+  "question": "Что такое JSX (JavaScript XML) в TypeScript? Какие режимы JSX поддерживает TypeScript?"
+ },
+ {
+  "id": "typescript-031",
+  "question": "Как работает TypeScript в браузере?"
+ },
+ {
+  "id": "typescript-032",
+  "question": "Для чего нужны `d.ts` файлы?"
+ },
+ {
+  "id": "typescript-033",
+  "question": "Что такое `satisfies` оператор в TypeScript?"
+ },
+ {
+  "id": "typescript-034",
+  "question": "Что такое const assertion (`as const`)?"
+ },
+ {
+  "id": "typescript-035",
+  "question": "Что такое шаблонные литеральные типы (Template literal types)?"
+ },
+ {
+  "id": "typescript-036",
+  "question": "Что такое дискриминируемые объединения (Discriminated unions)?"
+ }
+]

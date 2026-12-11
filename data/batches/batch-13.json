@@ -1,0 +1,102 @@
+[
+ {
+  "id": "js-browser-031",
+  "question": "Что такое frame budget и почему важно укладываться в 16ms?"
+ },
+ {
+  "id": "js-browser-032",
+  "question": "Разница между методами `.submit()` и `.requestSubmit()`?"
+ },
+ {
+  "id": "js-browser-033",
+  "question": "Разница между feature detection, feature inference и анализом строки user-agent?"
+ },
+ {
+  "id": "js-browser-034",
+  "question": "Что такое Shadow DOM? Как он связан с веб-компонентами (Web components)?"
+ },
+ {
+  "id": "js-browser-035",
+  "question": "Как браузер строит CSSOM (CSS Object Model)?"
+ },
+ {
+  "id": "js-browser-036",
+  "question": "Разница между compositor thread и main thread?"
+ },
+ {
+  "id": "js-browser-037",
+  "question": "Как работает GPU acceleration в браузере?"
+ },
+ {
+  "id": "js-browser-038",
+  "question": "Как работает prerender в браузере?"
+ },
+ {
+  "id": "js-core-001",
+  "question": "Типы данных в JavaScript?"
+ },
+ {
+  "id": "js-core-002",
+  "question": "Разница между примитивом и объектом?"
+ },
+ {
+  "id": "js-core-003",
+  "question": "JavaScript статически, или динамически типизированный язык?"
+ },
+ {
+  "id": "js-core-004",
+  "question": "Разница между `null` и `undefined`?"
+ },
+ {
+  "id": "js-core-005",
+  "question": "Что такое `NaN`? Как определить, что значение равно `NaN`?"
+ },
+ {
+  "id": "js-core-006",
+  "question": "Разница между `==` и `===` (нестрогое/строгое равенство)?"
+ },
+ {
+  "id": "js-core-007",
+  "question": "Разница между явным и неявным преобразованием (Implicit and explicit coercion)?"
+ },
+ {
+  "id": "js-core-008",
+  "question": "Как превратить любой тип данных в булевый? Перечислите ложные значения в JavaScript?"
+ },
+ {
+  "id": "js-core-009",
+  "question": "Для чего используется оператор двойного отрицания (`!!`)?"
+ },
+ {
+  "id": "js-core-010",
+  "question": "Почему в JavaScript `0.1 + 0.2 !== 0.3`?"
+ },
+ {
+  "id": "js-core-011",
+  "question": "Типы операторов в JavaScript?"
+ },
+ {
+  "id": "js-core-012",
+  "question": "Операторы \"И\" и \"ИЛИ\" (`&&` и `||`)?"
+ },
+ {
+  "id": "js-core-013",
+  "question": "Для чего используется оператор остатка (`%`)?"
+ },
+ {
+  "id": "js-core-014",
+  "question": "Что такое выражения (Expression) и инструкции (Statement) в JavaScript?"
+ },
+ {
+  "id": "js-core-015",
+  "question": "Что такое `switch/case`? Правила использования `switch/case`?"
+ },
+ {
+  "id": "js-core-016",
+  "question": "Что такое Strict mode в JavaScript?"
+ },
+ {
+  "id": "js-core-017",
+  "question": "Что такое область видимости (Scope)?"
+ }
+]
