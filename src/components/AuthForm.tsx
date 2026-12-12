@@ -9,11 +9,11 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
     undefined,
   );
   const input =
-    "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900";
+    "w-full rounded-lg border border-line bg-surface px-3 py-2";
   return (
     <form
       action={action}
-      className="mx-auto max-w-sm space-y-4 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900"
+      className="mx-auto max-w-sm space-y-4 rounded-2xl border border-line bg-surface p-6"
     >
       <h1 className="text-xl font-bold">{mode === "login" ? "Вход" : "Регистрация"}</h1>
       {mode === "register" && <input name="name" placeholder="Имя (необязательно)" className={input} />}
@@ -22,11 +22,11 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
       {state?.error && <p className="text-sm text-rose-500">{state.error}</p>}
       <button
         disabled={pending}
-        className="w-full rounded-lg bg-indigo-600 py-2 text-white hover:bg-indigo-500 disabled:opacity-60"
+        className="w-full rounded-lg bg-accent py-2 text-white hover:bg-accent-hover disabled:opacity-60"
       >
         {pending ? "…" : mode === "login" ? "Войти" : "Создать аккаунт"}
       </button>
-      <p className="text-center text-sm text-slate-500">
+      <p className="text-center text-sm text-muted">
         {mode === "login" ? (
           <>
             Нет аккаунта? <Link href="/register" className="underline">Регистрация</Link>

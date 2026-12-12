@@ -26,7 +26,7 @@ export default function Filters({ loggedIn }: { loggedIn: boolean }) {
   }, [q]);
 
   const cls =
-    "rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-900";
+    "rounded-lg border border-line bg-surface px-3 py-2 text-sm";
   return (
     <div className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
       <input

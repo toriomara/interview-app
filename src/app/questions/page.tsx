@@ -41,7 +41,7 @@ export default async function QuestionsPage({
   return (
     <>
       <h1 className="mb-1 text-2xl font-bold">Вопросы</h1>
-      <p className="mb-5 text-sm text-slate-500">Найдено: {list.length}</p>
+      <p className="mb-5 text-sm text-muted">Найдено: {list.length}</p>
       <Suspense>
         <Filters loggedIn={!!userId} />
       </Suspense>
@@ -49,7 +49,7 @@ export default async function QuestionsPage({
         {slice.map((q) => (
           <QuestionCard key={q.id} q={q} studied={done.has(q.id)} loggedIn={!!userId} showTopic />
         ))}
-        {!slice.length && <p className="text-slate-500">Ничего не найдено.</p>}
+        {!slice.length && <p className="text-muted">Ничего не найдено.</p>}
       </div>
       {pages > 1 && (
         <nav className="mt-6 flex items-center justify-center gap-4 text-sm">

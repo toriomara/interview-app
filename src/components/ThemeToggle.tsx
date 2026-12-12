@@ -12,7 +12,7 @@ export default function ThemeToggle() {
       aria-label="Переключить тему"
       title={dark ? "Светлая тема" : "Тёмная тема"}
       onClick={() => setTheme(dark ? "light" : "dark")}
-      className="h-9 w-9 rounded-lg border border-slate-300 text-lg hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+      className="h-9 w-9 rounded-lg border border-line text-lg hover:bg-hover"
     >
       {mounted ? (dark ? "☀️" : "🌙") : ""}
     </button>

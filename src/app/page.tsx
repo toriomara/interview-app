@@ -6,8 +6,8 @@ import { questions, topics, LEVELS } from "@/lib/data";
 function Bar({ value, total }: { value: number; total: number }) {
   const pct = total ? Math.round((value / total) * 100) : 0;
   return (
-    <div className="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-      <div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${pct}%` }} />
+    <div className="h-2 w-full overflow-hidden rounded-full bg-track">
+      <div className="h-full rounded-full bg-ok/100 transition-all" style={{ width: `${pct}%` }} />
     </div>
   );
 }
@@ -22,9 +22,9 @@ export default async function Home() {
 
   return (
     <>
-      <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+      <section className="mb-8 rounded-2xl border border-line bg-surface p-6">
         <h1 className="text-2xl font-bold">Подготовка к frontend-собеседованию</h1>
-        <p className="mt-1 text-slate-500">
+        <p className="mt-1 text-muted">
           {questions.length} вопросов по {topics.length} темам с краткими и подробными ответами.
         </p>
         {userId ? (
@@ -56,7 +56,7 @@ export default async function Home() {
           </div>
         ) : (
           <p className="mt-4 text-sm">
-            <Link href="/register" className="text-indigo-600 underline dark:text-indigo-400">
+            <Link href="/register" className="text-link underline">
               Создайте аккаунт
             </Link>
             , чтобы отмечать изученные вопросы и видеть прогресс.
@@ -72,11 +72,11 @@ export default async function Home() {
             <Link
               key={t.slug}
               href={`/questions?topic=${t.slug}`}
-              className="rounded-xl border border-slate-200 bg-white p-4 transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+              className="rounded-xl border border-line bg-surface p-4 transition hover:-translate-y-0.5 hover:shadow-md"
             >
               <div className="mb-3 font-semibold">{t.title}</div>
               <Bar value={d} total={all.length} />
-              <div className="mt-2 text-xs text-slate-500">
+              <div className="mt-2 text-xs text-muted">
                 {userId ? `${d} / ${all.length} изучено` : `${all.length} вопросов`}
               </div>
             </Link>
