@@ -14,7 +14,7 @@ export default function ThemeToggle() {
       onClick={() => setTheme(dark ? "light" : "dark")}
       className="h-9 w-9 rounded-lg border border-line text-lg hover:bg-hover"
     >
-      {mounted ? (dark ? "☀️" : "🌙") : ""}
+      {mounted ? (dark ? "🍊" : "🍌") : ""}
     </button>
   );
 }
