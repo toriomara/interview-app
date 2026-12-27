@@ -91,5 +91,5 @@ console.log(iterativeSum(tree)); // 69`,
     "Итерация использует `pop` (стек), поэтому порядок обхода — справа налево. Для суммы безразлично, для вывода значений в исходном порядке детей нужно класть их в стек в обратном порядке.",
     "Обе реализации дают `69` — результаты совпадают.",
   ],
-  related: ["breadth-first-search", "binary-tree"],
+  related: ["depth-first-search", "breadth-first-search", "binary-tree"],
 };

@@ -1,4 +1,4 @@
-export type AlgoCategory = "Поиск" | "Сортировка" | "Графы" | "Деревья" | "Массивы";
+export type AlgoCategory = "Поиск" | "Сортировка" | "Графы" | "Деревья" | "Массивы" | "Структуры данных";
 
 export type Algorithm = {
   slug: string;

@@ -4,6 +4,8 @@ import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import Markdown from "@/components/Markdown";
 import StudiedToggle from "@/components/StudiedToggle";
+import Visualizer from "@/components/Visualizer";
+import { hasVisualizer } from "@/lib/visualize";
 import { algorithms, getAlgorithm, algoProgressId, REPO_URL } from "@/content/algorithms";
 
 export function generateStaticParams() {
@@ -84,6 +86,12 @@ export default async function AlgorithmPage({ params }: { params: Promise<{ slug
           <div className="mt-1 font-medium">{a.year}</div>
         </div>
       </div>
+
+      {hasVisualizer(a.slug) && (
+        <Card title="Визуализация">
+          <Visualizer slug={a.slug} />
+        </Card>
+      )}
 
       <Card title="Сложность">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
