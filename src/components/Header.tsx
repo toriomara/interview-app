@@ -13,7 +13,10 @@ export default async function Header() {
           📚 Interview Prep
         </Link>
         <Link href="/questions" className="text-sm hover:underline">
-          Все вопросы
+          Вопросы
+        </Link>
+        <Link href="/algorithms" className="text-sm hover:underline">
+          Алгоритмы
         </Link>
         {session?.user ? (
           <>
